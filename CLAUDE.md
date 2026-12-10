@@ -24,7 +24,8 @@ Next.js (App Router) + TypeScript + SCSS Modules, static export, no backend.
 - `git add <file>`, never `git add .`.
 - Run `git diff --stat` first.
 - No `--amend`, no `reset --hard`.
-- No `Co-Authored-By`.
+- No `Co-Authored-By`, `Claude-Session` or "Generated with Claude Code" in commits or PRs (enforced by `.claude/settings.json` and `.githooks/commit-msg`).
+- In every new clone, run once: `git config core.hooksPath .githooks`.
 - No push, PR, merge or deploy without an explicit request.
 
 ## Honesty
