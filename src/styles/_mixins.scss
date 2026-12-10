@@ -1,0 +1,22 @@
+@use "sass:map";
+
+$breakpoints: (
+  md: 768px,
+  lg: 1024px,
+  xl: 1440px,
+);
+
+@mixin from($bp) {
+  @if not map.has-key($breakpoints, $bp) {
+    @error "Unknown breakpoint: #{$bp}. Use md, lg or xl.";
+  }
+  @media (min-width: map.get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+@mixin motion-ok {
+  @media (prefers-reduced-motion: no-preference) {
+    @content;
+  }
+}

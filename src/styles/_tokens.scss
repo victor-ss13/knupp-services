@@ -1,0 +1,81 @@
+@use "mixins" as *;
+
+:root {
+  // Cores
+  --color-bg: #14110d;
+  --color-surface: #1d1914;
+  --color-text: #f1ece4;
+  --color-muted: #b3aa9e; // só sobre bg/surface, nunca sobre foto
+  --color-gold: #c9a45c;
+  --color-gold-soft: #d4b676; // hover e foco
+  --color-gold-hairline: #8f7440; // só decoração, nunca texto
+  --color-line: rgba(241, 236, 228, 0.14); // só divisórias decorativas
+  --color-line-strong: #6c6963; // borda de controles (3,4:1)
+  --color-chip: #2a251e;
+
+  // Tipografia: tamanhos e entrelinhas
+  --text-h1: clamp(48px, 6.67vw, 96px);
+  --text-h2: clamp(36px, 4.45vw, 64px);
+  --text-h3: 28px;
+  --text-body: 18px;
+  --text-label: 13px;
+  --text-numeral: 40px;
+  --leading-h1: 1;
+  --leading-h2: 1.05;
+  --leading-h3: 1.15;
+  --leading-body: 1.6;
+  --leading-label: 1.4;
+  --tracking-heading: -0.02em;
+  --tracking-label: 0.22em;
+  --measure: 65ch; // linha de texto corrido
+
+  // Espaçamento: SÓ a escala do DESIGN.md
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+  --space-128: 128px;
+
+  // Formas
+  --radius-sm: 2px; // imagens e cards
+  --radius-md: 4px; // botões
+  --hairline: 1px;
+
+  // Movimento
+  --duration-fast: 200ms; // hover, lightbox
+  --duration-base: 400ms; // tiles da galeria
+  --duration-slow: 500ms; // entrada de seção
+  --stagger: 80ms;
+  --ease-out: ease-out;
+  --ease-emphasis: cubic-bezier(0.22, 1, 0.36, 1);
+
+  // Fontes (--font-newsreader e --font-inter vêm do next/font)
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  // Foco por teclado (DESIGN.md: 2px gold-soft, offset 3px)
+  --focus-width: 2px;
+  --focus-offset: 3px;
+
+  // Header fixo: 12 + botão 48 + 12
+  --header-h: 72px;
+
+  // Layout (mobile)
+  --container-max: 1360px;
+  --gutter: var(--space-24);
+  --section-pad: var(--space-96);
+
+  // A partir de 1024px: gutter 40 e seção 128
+  @include from(lg) {
+    --gutter: var(--space-40);
+    --section-pad: var(--space-128);
+    --header-h: 96px; // 24 + botão 48 + 24
+  }
+}
