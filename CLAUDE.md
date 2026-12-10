@@ -38,3 +38,6 @@ Next.js (App Router) + TypeScript + SCSS Modules, static export, no backend.
 - `design/assets/` and `design/*.png` are not tracked.
 - Originals in `images/work/` are not committed until EXIF is stripped (decision pending).
 - Explore branches (direction B Black Marble and direction C photo-first) come later from the same base commit.
+
+## Next.js agent rules
+@AGENTS.md
