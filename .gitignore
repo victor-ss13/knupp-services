@@ -1,9 +1,32 @@
+# dependencies
 node_modules/
+/.pnp
+.pnp.*
+
+# next.js / build output
 .next/
 out/
-.env*.local
+/build
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+
+# env files: ignore all, keep only the example
+.env
+.env.*
+!.env.example
+
+# misc
 .DS_Store
+*.pem
 *.log
+
+# vercel
 .vercel/
+
+# design: EXIF copies and heavy, regenerable PNGs
 design/assets/
 design/*.png
+
+# original photos with EXIF: not tracked until the sharp script exists
+images/work/
