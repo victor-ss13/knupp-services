@@ -14,9 +14,7 @@ Items marked **TO CONFIRM** are not verified yet.
 - Inter: SIL Open Font License 1.1.
 
 ## Icons
-**TO CONFIRM** (library not chosen yet). Candidates:
-- Lucide: ISC.
-- Simple Icons: CC0.
+- Lucide (https://lucide.dev), ISC License, © Lucide Icons and Contributors. Used: `phone` (lucide-static 1.89.0), copied as inline SVG in `src/components/PhoneIcon.tsx`.
 
 ## Logo and monogram
 - Original Knupp seal: origin **TO CONFIRM**. It appears to be AI-generated.
