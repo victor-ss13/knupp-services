@@ -37,7 +37,7 @@ Next.js (App Router) + TypeScript + SCSS Modules, static export, no backend.
 ## Visual refactor
 - Hero photo is `knupp-floor-pattern-01`; do not repeat it in the gallery.
 - `design/assets/` and `design/*.png` are not tracked.
-- Originals in `images/work/` are not committed until EXIF is stripped (decision pending).
+- Originals in `images/work/` are never committed; the site uses copies from `npm run images` in `public/images/work/` (no metadata).
 - Explore branches (direction B Black Marble and direction C photo-first) come later from the same base commit.
 
 ## Next.js agent rules
