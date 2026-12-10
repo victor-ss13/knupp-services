@@ -72,6 +72,15 @@
   --gutter: var(--space-24);
   --section-pad: var(--space-96);
 
+  // Header fixo: bg a 95% (deixa a foto aparecer só um pouco)
+  --color-header: rgba(20, 17, 13, 0.95);
+  // Véu do hero: começa em bg a 70% no topo e termina em bg sólido
+  --color-veil-top: rgba(20, 17, 13, 0.7);
+
+  // Tamanhos que não são de texto corrido
+  --text-monogram: 24px; // letra "K" do monograma (placeholder do logo)
+  --icon-sm: 16px; // ícone de telefone
+
   // A partir de 1024px: gutter 40 e seção 128
   @include from(lg) {
     --gutter: var(--space-40);

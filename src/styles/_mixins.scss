@@ -20,3 +20,12 @@ $breakpoints: (
     @content;
   }
 }
+
+@mixin label {
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  font-weight: 600;
+  line-height: var(--leading-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
