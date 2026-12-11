@@ -1,0 +1,132 @@
+@use "../../styles/mixins" as *;
+
+.reviews {
+  padding-block: var(--section-pad); // 96 / 128
+}
+
+// Frase + nota, empilhadas abaixo do título (o espaço de 24 vem do SectionHeading)
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+// "4.7": numeral gold (permitido: numeral)
+.score {
+  color: var(--color-gold);
+  font-family: var(--font-serif);
+  font-size: var(--text-numeral);
+  line-height: 1;
+}
+
+.ratingLabel {
+  @include label;
+  color: var(--color-muted); // permitido: fundo sólido
+}
+
+// Mobile: 1 coluna. A partir de 1024: 3 colunas
+.list {
+  display: grid;
+  gap: var(--space-16);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include from(lg) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-24);
+  }
+}
+
+// O <li> estica até a altura da linha do grid; o cartão ocupa o <li> inteiro
+// (resultado: os 3 cartões ficam com a mesma altura)
+.item {
+  display: flex;
+}
+
+.card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-24);
+  margin: 0; // zera a margem padrão do <figure>
+  padding: var(--space-24);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+
+  @include from(lg) {
+    padding: var(--space-40);
+  }
+}
+
+.stars {
+  display: flex;
+  gap: var(--space-4);
+}
+
+// Aspas desenhadas por CSS: o texto dos dados fica sem aspas
+.quote {
+  max-width: var(--measure); // em 1 coluna a linha não passa de 65 caracteres
+  margin: 0; // zera a margem padrão do <blockquote>
+  quotes: "“" "”";
+
+  p::before {
+    content: open-quote;
+  }
+
+  p::after {
+    content: close-quote;
+  }
+}
+
+// margin-top: auto empurra o rodapé para baixo: os 3 autores alinham na base
+.byline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-top: auto;
+  padding-top: var(--space-24);
+  border-top: var(--hairline) solid var(--color-line); // divisória decorativa
+}
+
+.author {
+  font-weight: 600;
+}
+
+.source {
+  @include label;
+  color: var(--color-muted);
+}
+
+// Mesmo padrão do link do Instagram na galeria
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: var(--space-48);
+  margin-top: var(--space-48);
+  color: var(--color-text);
+  font-weight: 500;
+  text-underline-offset: 4px;
+  transition: color var(--duration-fast) var(--ease-out);
+
+  @include from(lg) {
+    margin-top: var(--space-64);
+  }
+
+  &:hover {
+    color: var(--color-gold-soft);
+  }
+}
+
+// A seta fica gold (ícone); o texto do link fica em text
+.arrow {
+  display: inline-flex;
+  color: var(--color-gold);
+}

@@ -2,6 +2,7 @@ import { Header } from "@/components/Header/Header";
 import { Hero } from "@/components/Hero/Hero";
 import { Work } from "@/components/Work/Work";
 import { Services } from "@/components/Services/Services";
+import { Reviews } from "@/components/Reviews/Reviews";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
         <Hero />
         <Work />
         <Services />
+        <Reviews />
       </main>
     </>
   );
