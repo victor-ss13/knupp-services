@@ -61,7 +61,7 @@ export const en = {
       },
     },
   },
-    services: {
+  services: {
     number: "02",
     eyebrow: "Services",
     titleStart: "What we",
@@ -76,5 +76,20 @@ export const en = {
       { title: "Backsplashes", text: "The detail that ties a kitchen together." },
       { title: "Baseboards", text: "The clean finish at the edge of every floor." },
     ],
+  },
+  reviews: {
+    number: "03",
+    eyebrow: "Reviews",
+    // Título em 3 partes. O espaço de " words." é de propósito: depois do <em> não há espaço automático
+    titleStart: "In",
+    titleEmphasis: "their",
+    titleEnd: " words.",
+    intro: "Real reviews from Google.",
+    // Linha da nota: "4.7" + "ON GOOGLE · 3 REVIEWS" (o número e a contagem vêm de reviewsSummary)
+    ratingSource: "on Google",
+    ratingCount: "reviews",
+    source: "Google review", // rodapé do cartão: "GOOGLE REVIEW · 4 OF 5"
+    outOf: "of", // montado no componente: `${rating} ${outOf} 5`
+    readAll: "Read all reviews on Google",
   },
 } as const;

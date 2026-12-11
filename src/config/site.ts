@@ -9,4 +9,7 @@ export const site = {
     handle: "@knuppservices",
     href: "https://www.instagram.com/knuppservices/",
   },
+  google: {
+    href: "https://www.google.com/maps/place/Knupp+Services/@26.873965,-80.4301795,9z/data=!3m1!4b1!4m6!3m5!1s0xa006344799546251:0x9b4aa070f1dc9977!8m2!3d26.873965!4d-80.4301795!16s%2Fg%2F11z_sshh7k",
+  },
 } as const; // "as const": tudo vira readonly e os tipos ficam literais
