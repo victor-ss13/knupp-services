@@ -54,7 +54,7 @@ export function Work() {
         {/* Logo depois de ver as obras: ligar (principal) ou ver mais no Instagram */}
         <div className={styles.actions}>
           <CallButton />
-          <a className={styles.instagram} href={site.instagram.href}>
+          <a className={styles.instagram} href={site.instagram.href} target="_blank" rel="noopener noreferrer">
             {t.instagramLink}
           </a>
         </div>
