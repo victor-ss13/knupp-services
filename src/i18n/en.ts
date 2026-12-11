@@ -62,4 +62,20 @@ export const en = {
       },
     },
   },
+    services: {
+    number: "02",
+    eyebrow: "Services",
+    titleStart: "What we",
+    titleEmphasis: "tile",
+    titleEnd: ", lay and finish.",
+    // Ordem = numeração na tela (01 a 06). "Flooring" sem "commercial" até o primo confirmar
+    items: [
+      { title: "Showers & bathrooms", text: "Walk-in showers, tub surrounds, niches and floors." },
+      { title: "Kitchen transformations", text: "New surfaces that change how the room feels." },
+      { title: "Tile & marble", text: "Natural stone and tile, cut and set with care." },
+      { title: "Flooring", text: "LVP and tile floors." },
+      { title: "Backsplashes", text: "The detail that ties a kitchen together." },
+      { title: "Baseboards", text: "The clean finish at the edge of every floor." },
+    ],
+  },
 } as const;
