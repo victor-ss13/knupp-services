@@ -1,4 +1,4 @@
-import { Eyebrow } from "@/components/Eyebrow/Eyebrow";
+import { SectionHeading } from "@/components/SectionHeading/SectionHeading";
 import { site } from "@/config/site";
 import { workPhotos } from "@/data/work";
 import { en } from "@/i18n/en";
@@ -14,14 +14,17 @@ export function Work() {
     // id="work": destino do "See the work" do hero
     <section id="work" className={styles.work} aria-labelledby="work-title">
       <div className="container">
-        <div className={styles.heading}>
-          <Eyebrow number={t.number} label={t.eyebrow} />
-          <h2 id="work-title">
-            {t.titleStart} <em>{t.titleEmphasis}</em>
-            {t.titleEnd}
-          </h2>
+        {/* Mesmo cabeçalho do Services. O <p> vira o `children` (como <ng-content> no Angular) */}
+        <SectionHeading
+          id="work-title"
+          number={t.number}
+          label={t.eyebrow}
+          titleStart={t.titleStart}
+          titleEmphasis={t.titleEmphasis}
+          titleEnd={t.titleEnd}
+        >
           <p className={styles.intro}>{t.intro}</p>
-        </div>
+        </SectionHeading>
 
         <ul className={styles.grid}>
           {/* map = *ngFor; key = trackBy (identifica cada item) */}
@@ -48,7 +51,7 @@ export function Work() {
           ))}
         </ul>
 
-                {/* Logo depois de ver as obras: ligar (principal) ou ver mais no Instagram */}
+        {/* Logo depois de ver as obras: ligar (principal) ou ver mais no Instagram */}
         <div className={styles.actions}>
           <CallButton />
           <a className={styles.instagram} href={site.instagram.href}>
