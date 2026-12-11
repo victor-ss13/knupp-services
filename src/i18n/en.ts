@@ -8,6 +8,9 @@ export const en = {
   a11y: {
     skipToContent: "Skip to content",
   },
+  common: {
+    call: "Call",
+  },
   header: {
     brand: "Knupp Services", // maiúsculas via CSS (leitor de tela lê normal)
     call: "Call", // botão do mobile; o número vem do site.ts
