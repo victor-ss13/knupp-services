@@ -1,0 +1,50 @@
+import { PhoneIcon } from "@/components/PhoneIcon";
+import { site } from "@/config/site";
+import { en } from "@/i18n/en";
+import styles from "./Hero.module.scss";
+
+// Larguras geradas pelo script de imagens (a maior é a largura real da foto recortada)
+const HERO_WIDTHS = [480, 828, 1200, 1600, 1780] as const;
+const heroSrc = (w: number) => `/images/work/knupp-floor-pattern-01-${w}.webp`;
+// "arquivo 480w, arquivo 828w, ...": o navegador escolhe o menor que basta
+const heroSrcSet = HERO_WIDTHS.map((w) => `${heroSrc(w)} ${w}w`).join(", ");
+
+// Server Component: só HTML e CSS, nenhum JavaScript no navegador.
+export function Hero() {
+  return (
+    <section className={styles.hero} aria-labelledby="hero-title">
+      {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: o next/image não gera srcSet, e esta foto é o LCP */}
+      <img
+        className={styles.photo}
+        src={heroSrc(1200)} // reserva para navegador sem srcSet
+        srcSet={heroSrcSet}
+        sizes="100vw"
+        width={1780}
+        height={1335}
+        alt={en.hero.imageAlt}
+        fetchPriority="high" // é o LCP: baixa antes do resto
+      />
+
+      <div className={`container ${styles.content}`}>
+        <h1 id="hero-title">
+          {en.hero.titleStart} <em>{en.hero.titleEmphasis}</em>
+          {en.hero.titleEnd}
+        </h1>
+
+        <p className={styles.subtitle}>{en.hero.subtitle}</p>
+        <p className={styles.proof}>{en.hero.proof}</p>
+
+        <div className={styles.actions}>
+          <a className={styles.primary} href={site.phone.href}>
+            <PhoneIcon />
+            {`${en.hero.primaryCta} ${site.phone.display}`}
+          </a>
+          {/* #work: a galeria, que entra logo depois do hero */}
+          <a className={styles.secondary} href="#work">
+            {en.hero.secondaryCta}
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
