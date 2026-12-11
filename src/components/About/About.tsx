@@ -4,7 +4,7 @@ import { en } from "@/i18n/en";
 import styles from "./About.module.scss";
 
 // Seção "04 — About". Server Component: só HTML e CSS.
-// Sobre a faixa surface, sem o slogan (ele fica só no Footer).
+// Sem faixa surface e sem o slogan (ele fica só no Footer).
 export function About() {
   const t = en.about;
 
