@@ -25,4 +25,38 @@ export const en = {
     secondaryCta: "See the work",
     imageAlt: "Patterned tile floor set by Knupp Services",
   },
+  work: {
+    number: "01",
+    eyebrow: "The work", // maiúsculas via CSS
+    // Título em 3 partes, como no hero
+    titleStart: "Finished work,",
+    titleEmphasis: "up close",
+    titleEnd: ".",
+    intro: "Showers, kitchens, floors and details from recent jobs.",
+    instagramLink: "More on Instagram",
+    // Legenda (só o tipo de obra) e texto alternativo de cada foto.
+    // Os alts são rascunho feito pelas miniaturas: revisar com o primo.
+    photos: {
+      bathroom: {
+        caption: "Bathroom",
+        alt: "Bathroom with a freestanding tub and large-format floor tile",
+      },
+      shower: {
+        caption: "Shower",
+        alt: "Walk-in shower with marble-look wall tile and a linear drain",
+      },
+      niche: {
+        caption: "Niche",
+        alt: "Shower niche lined with mosaic tile",
+      },
+      marble: {
+        caption: "Marble",
+        alt: "Marble-look tile floor with gray veining",
+      },
+      kitchen: {
+        caption: "Kitchen",
+        alt: "Kitchen with a tile backsplash and plank flooring",
+      },
+    },
+  },
 } as const;
