@@ -1,5 +1,4 @@
-import { PhoneIcon } from "@/components/PhoneIcon";
-import { site } from "@/config/site";
+import { CallButton } from "@/components/CallButton/CallButton";
 import { en } from "@/i18n/en";
 import styles from "./Hero.module.scss";
 
@@ -35,10 +34,7 @@ export function Hero() {
         <p className={styles.proof}>{en.hero.proof}</p>
 
         <div className={styles.actions}>
-          <a className={styles.primary} href={site.phone.href}>
-            <PhoneIcon />
-            {`${en.hero.primaryCta} ${site.phone.display}`}
-          </a>
+          <CallButton />
           {/* #work: a galeria, que entra logo depois do hero */}
           <a className={styles.secondary} href="#work">
             {en.hero.secondaryCta}

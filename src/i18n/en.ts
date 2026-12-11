@@ -24,7 +24,6 @@ export const en = {
     subtitle:
       "Tile, marble and flooring for South Florida homes — from preparation to the final detail.",
     proof: "Free estimates · Over 10 years of experience",
-    primaryCta: "Call", // vira "Call 772-985-2631" no componente
     secondaryCta: "See the work",
     imageAlt: "Patterned tile floor set by Knupp Services",
   },

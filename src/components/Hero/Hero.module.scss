@@ -85,16 +85,6 @@
   }
 }
 
-.primary {
-  @include button;
-  background: var(--color-gold);
-  color: var(--color-bg); // 8,0:1
-
-  &:hover {
-    background: var(--color-gold-soft);
-  }
-}
-
 // Sobre foto a borda é text, não line-strong (DESIGN.md)
 .secondary {
   @include button;
