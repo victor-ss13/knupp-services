@@ -1,0 +1,54 @@
+@use "../../styles/mixins" as *;
+
+.services {
+  padding-block: var(--section-pad);
+}
+
+// Mobile: lista de uma coluna. 768: 2 colunas. 1024: 3 colunas (mockup)
+.list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include from(md) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-48) var(--space-40); // linhas / colunas
+  }
+
+  @include from(lg) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// Mobile: número à esquerda do texto. A partir de 768: número em cima
+.item {
+  display: flex;
+  gap: var(--space-20);
+  padding-block: var(--space-24);
+  border-top: var(--hairline) solid var(--color-gold-hairline); // linha decorativa
+
+  @include from(md) {
+    flex-direction: column;
+    gap: var(--space-24);
+    padding-block: var(--space-32) 0;
+  }
+}
+
+.numeral {
+  flex: none;
+  color: var(--color-gold); // gold/bg 8,0:1
+  font-family: var(--font-serif);
+  font-size: var(--text-numeral);
+  line-height: 1;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.line {
+  color: var(--color-muted); // permitido: fundo sólido
+}

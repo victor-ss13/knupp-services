@@ -1,6 +1,7 @@
 import { Header } from "@/components/Header/Header";
 import { Hero } from "@/components/Hero/Hero";
 import { Work } from "@/components/Work/Work";
+import { Services } from "@/components/Services/Services";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Work />
+        <Services />
       </main>
     </>
   );
