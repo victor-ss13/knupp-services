@@ -29,3 +29,16 @@ $breakpoints: (
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
+
+@mixin button {
+  @include label;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  min-height: var(--space-48);
+  padding-inline: var(--space-24);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
+}
