@@ -1,0 +1,56 @@
+import { Eyebrow } from "@/components/Eyebrow/Eyebrow";
+import { site } from "@/config/site";
+import { workPhotos } from "@/data/work";
+import { en } from "@/i18n/en";
+import { workSrc, workSrcSet } from "@/lib/images";
+import styles from "./Work.module.scss";
+
+// Seção "01 — The work". Server Component: só HTML e CSS.
+export function Work() {
+  const t = en.work; // atalho para os textos desta seção
+
+  return (
+    // id="work": destino do "See the work" do hero
+    <section id="work" className={styles.work} aria-labelledby="work-title">
+      <div className="container">
+        <div className={styles.heading}>
+          <Eyebrow number={t.number} label={t.eyebrow} />
+          <h2 id="work-title">
+            {t.titleStart} <em>{t.titleEmphasis}</em>
+            {t.titleEnd}
+          </h2>
+          <p className={styles.intro}>{t.intro}</p>
+        </div>
+
+        <ul className={styles.grid}>
+          {/* map = *ngFor; key = trackBy (identifica cada item) */}
+          {workPhotos.map((photo) => (
+            <li key={photo.key} className={styles.item}>
+              <figure className={styles.figure}>
+                {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: srcSet montado à mão */}
+                <img
+                  className={styles.photo}
+                  src={workSrc(photo.file, 1200)}
+                  srcSet={workSrcSet(photo.file)}
+                  sizes={photo.sizes}
+                  width={photo.width}
+                  height={photo.height}
+                  alt={t.photos[photo.key].alt}
+                  loading="lazy" // abaixo da dobra: só baixa perto de aparecer
+                  decoding="async"
+                />
+                <figcaption className={styles.chip}>
+                  {t.photos[photo.key].caption}
+                </figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
+
+        <a className={styles.instagram} href={site.instagram.href}>
+          {t.instagramLink}
+        </a>
+      </div>
+    </section>
+  );
+}
