@@ -23,5 +23,6 @@ export const en = {
     proof: "Free estimates · Over 10 years of experience",
     primaryCta: "Call", // vira "Call 772-985-2631" no componente
     secondaryCta: "See the work",
+    imageAlt: "Patterned tile floor set by Knupp Services",
   },
 } as const;
