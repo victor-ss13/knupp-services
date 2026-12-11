@@ -92,4 +92,20 @@ export const en = {
     outOf: "of", // montado no componente: `${rating} ${outOf} 5`
     readAll: "Read all reviews on Google",
   },
+  about: {
+    number: "04",
+    eyebrow: "About",
+    // Título em 3 partes. O espaço no início de " to detail." é de propósito (como em " words.")
+    titleStart: "Over ten years of",
+    titleEmphasis: "attention",
+    titleEnd: " to detail.",
+    text: "Knupp Services is a tile and transformation company serving South Florida. Our work starts long before the first tile is set — with preparation — and ends only when the final detail is right.",
+    // Os 4 valores da bio pública do Instagram. O slogan NÃO entra aqui: fica só no Footer
+    values: [
+      "Quality craftsmanship",
+      "Attention to detail",
+      "Reliable & professional",
+      "Honest communication",
+    ],
+  },
 } as const;
