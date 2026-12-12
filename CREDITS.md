@@ -14,7 +14,7 @@ Items marked **TO CONFIRM** are not verified yet.
 - Inter: SIL Open Font License 1.1.
 
 ## Icons
-- Lucide (https://lucide.dev), ISC License, © Lucide Icons and Contributors. Used (lucide-static 1.89.0, copied as inline SVG): `phone` in `src/components/PhoneIcon.tsx`, `star` in `src/components/StarIcon.tsx`, `arrow-up-right` in `src/components/ArrowUpRightIcon.tsx`, `check` in `src/components/CheckIcon.tsx`.
+- Lucide (https://lucide.dev), ISC License, © Lucide Icons and Contributors. Used (lucide-static 1.89.0, copied as inline SVG): `phone` in `src/components/PhoneIcon.tsx`, `star` in `src/components/StarIcon.tsx`, `arrow-up-right` in `src/components/ArrowUpRightIcon.tsx`, `check` in `src/components/CheckIcon.tsx`, `clock-4` in `src/components/ClockIcon.tsx`, `map` in `src/components/MapIcon.tsx`.
 ## Logo and monogram
 - Original Knupp seal: origin **TO CONFIRM**. It appears to be AI-generated.
 - The "K" monogram in the mockup is a text placeholder.
