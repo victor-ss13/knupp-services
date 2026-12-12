@@ -5,6 +5,7 @@ import { Services } from "@/components/Services/Services";
 import { Reviews } from "@/components/Reviews/Reviews";
 import { About } from "@/components/About/About";
 import { ServiceArea } from "@/components/ServiceArea/ServiceArea";
+import { Contact } from "@/components/Contact/Contact";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
         <Reviews />
         <About />
         <ServiceArea />
+        <Contact />
       </main>
     </>
   );
