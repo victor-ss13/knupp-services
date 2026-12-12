@@ -5,6 +5,7 @@ import { en } from "@/i18n/en";
 import { workSrc, workSrcSet } from "@/lib/images";
 import styles from "./Work.module.scss";
 import { CallButton } from "@/components/CallButton/CallButton";
+import { ExternalLink } from "@/components/ExternalLink";
 
 // Seção "01 — The work". Server Component: só HTML e CSS.
 export function Work() {
@@ -54,9 +55,9 @@ export function Work() {
         {/* Logo depois de ver as obras: ligar (principal) ou ver mais no Instagram */}
         <div className={styles.actions}>
           <CallButton />
-          <a className={styles.instagram} href={site.instagram.href} target="_blank" rel="noopener noreferrer">
+          <ExternalLink className={styles.instagram} href={site.instagram.href}>
             {t.instagramLink}
-          </a>
+          </ExternalLink>
         </div>
       </div>
     </section>

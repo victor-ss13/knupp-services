@@ -5,6 +5,7 @@ import { site } from "@/config/site";
 import { reviews, reviewsSummary } from "@/data/reviews";
 import { en } from "@/i18n/en";
 import styles from "./Reviews.module.scss";
+import { ExternalLink } from "@/components/ExternalLink";
 
 // As 5 posições das estrelas. "as const" trava os valores (1 a 5) como tipos literais
 const STARS = [1, 2, 3, 4, 5] as const;
@@ -65,12 +66,12 @@ export function Reviews() {
           ))}
         </ul>
 
-        <a className={styles.link} href={site.google.href} target="_blank" rel="noopener noreferrer">
+        <ExternalLink className={styles.link} href={site.google.href}>
           {t.readAll}
           <span className={styles.arrow}>
             <ArrowUpRightIcon />
           </span>
-        </a>
+        </ExternalLink>
       </div>
     </section>
   );
