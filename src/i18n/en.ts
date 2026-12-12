@@ -10,6 +10,7 @@ export const en = {
   },
   common: {
     call: "Call",
+    newTab: "(opens in a new tab)",
   },
   header: {
     brand: "Knupp Services", // maiúsculas via CSS (leitor de tela lê normal)
@@ -107,5 +108,14 @@ export const en = {
       "Reliable & professional",
       "Honest communication",
     ],
+  },
+  serviceArea: {
+    number: "05",
+    eyebrow: "Service area",
+    titleStart: "Serving South",
+    titleEmphasis: "Florida",
+    titleEnd: ".",
+    hours: "Open every day, 9 AM to 5 PM.",
+    mapsLink: "View on Google Maps",
   },
 } as const;
