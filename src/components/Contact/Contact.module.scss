@@ -1,0 +1,65 @@
+@use "../../styles/mixins" as *;
+
+.contact {
+  padding-block: var(--section-pad); // 96 / 128
+}
+
+// Linha fina gold-hairline no topo (decoração, como no mockup) e depois o conteúdo
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+  padding-top: var(--space-48);
+  border-top: var(--hairline) solid var(--color-gold-hairline);
+
+  @include from(lg) {
+    padding-top: var(--space-64);
+  }
+}
+
+.text {
+  color: var(--color-muted); // 8,2:1 sobre bg
+}
+
+// Mobile: botão na largura toda e links embaixo (como na galeria). A partir de 768: lado a lado
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+
+  @include from(md) {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-40);
+  }
+}
+
+.links {
+  display: flex;
+  gap: var(--space-32);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+// Mesmo padrão dos links do Instagram (galeria) e do Google (avaliações)
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: var(--space-48);
+  color: var(--color-text);
+  font-weight: 500;
+  text-underline-offset: 4px;
+  transition: color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    color: var(--color-gold-soft);
+  }
+}
+
+// A seta fica gold (ícone); o texto do link fica em text
+.arrow {
+  display: inline-flex;
+  color: var(--color-gold);
+}
