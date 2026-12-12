@@ -1,6 +1,7 @@
 .drawing {
   display: block; // SVG é inline por padrão: sem isso sobra um vão embaixo
   width: 100%;
+  max-width: 560px; // medida do desenho no mockup; sem isso ele incha no tablet
   height: auto; // a altura vem da proporção do viewBox (560×480)
 }
 
