@@ -118,4 +118,14 @@ export const en = {
     hours: "Open every day, 9 AM to 5 PM.",
     mapsLink: "View on Google Maps",
   },
+    contact: {
+    // Título em 3 partes. O "?" cola na palavra em itálico, então não leva espaço.
+    // Sem eyebrow numerado: é o fechamento da página
+    titleStart: "Ready to talk about your",
+    titleEmphasis: "project",
+    titleEnd: "?",
+    text: "Call for a free estimate.",
+    instagram: "Instagram",
+    google: "Google",
+  },
 } as const;
