@@ -1,0 +1,26 @@
+.drawing {
+  display: block; // SVG é inline por padrão: sem isso sobra um vão embaixo
+  width: 100%;
+  height: auto; // a altura vem da proporção do viewBox (560×480)
+}
+
+// Traço de 1px que não engorda quando o desenho escala (non-scaling-stroke)
+.coast,
+.contour,
+.latitude {
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.coast {
+  stroke: var(--color-gold);
+}
+
+// gold-hairline é só decoração (nunca texto), como permite o DESIGN.md
+.contour {
+  stroke: var(--color-gold-hairline);
+}
+
+.latitude {
+  stroke: var(--color-line);
+}
