@@ -2,7 +2,6 @@ import { PhoneIcon } from "@/components/PhoneIcon";
 import { site } from "@/config/site";
 import { en } from "@/i18n/en";
 import styles from "./Header.module.scss";
-import Link from "next/link"; // <a> do Next: navegação interna (como o routerLink do Angular)
 import { BrandMark } from "@/components/BrandMark";
 
 // Server Component (sem "use client"): sem estado e sem eventos, então vira
@@ -12,12 +11,12 @@ export function Header() {
     <header className={styles.header}>
       {/* "container" é a classe global; styles.inner é só deste módulo */}
       <div className={`container ${styles.inner}`}>
-        <Link className={styles.brand} href="/">
+        {/* #top: âncora nativa do HTML, volta ao topo sem JavaScript */}
+        <a className={styles.brand} href="#top">
           {/* A marca é decorativa: o leitor de tela lê só "Knupp Services" */}
           <BrandMark className={styles.mark} />
-          
           <span className={styles.wordmark}>{en.header.brand}</span>
-        </Link>
+        </a>
 
         {/* A partir de 768px: o número por extenso */}
         <a className={styles.phone} href={site.phone.href}>
