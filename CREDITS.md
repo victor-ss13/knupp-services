@@ -19,7 +19,7 @@ Items marked **TO CONFIRM** are not verified yet.
 
 ## Logo and monogram
 - Original Knupp seal: origin **TO CONFIRM**. It appears to be AI-generated.
-- The "K" monogram in the mockup is a text placeholder.
+- Brand mark (`src/components/BrandMark.tsx`, `src/app/icon.svg`, `src/app/apple-icon.png`): vector redraw made by Claude from the Knupp seal used on the company's Instagram. The favicon is a simplified variant. The owner has not approved it yet (TO CONFIRM).
 
 ## AI-generated material
 - The Instagram artwork made with AI is not used as a site photo.

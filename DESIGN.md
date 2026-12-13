@@ -119,7 +119,7 @@ Radius: 2px images/cards, 4px buttons. No pills.
 - Eyebrow: "01 ── THE WORK" (number gold, 40px hairline gold-hairline, label muted).
 - Primary button: gold fill, bg-colored label, 4px radius, min height 48px. Hover: gold-soft.
 - Secondary button: 1px line-strong border, text label; hover: border gold. Over a photo, the secondary button border uses text (#f1ece4) instead of line-strong, because line-strong drops below 3:1 over a darkened photo (2.2 on #3a352d).
-- Header: "K" monogram (placeholder) + "KNUPP SERVICES" left; desktop phone right; mobile fixed header with gold "Call" button only (min height 48px). No bottom bar. A dark scrim also covers the top of the hero so the header stays legible.
+- Header: brand mark (gold "K" with a ruler stem, 40px tall on mobile, 48px from 768px; no border) + "KNUPP SERVICES" left; desktop phone right; mobile fixed header with gold "Call" button only (min height 48px). No bottom bar. A dark scrim also covers the top of the hero so the header stays legible.
 - Gallery tile: sharp 2px corners, bottom-left chip with job type only (e.g. SHOWER).
 - Chip: background bg at 85% or #2a251e.
 - Hero: full-bleed photo; veil from rgba(20,17,13,0.70) at top to bg at the bottom; text lower-left.
