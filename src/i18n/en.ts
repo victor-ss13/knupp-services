@@ -36,6 +36,13 @@ export const en = {
     titleEnd: ".",
     intro: "Showers, kitchens, floors and details from recent jobs.",
     instagramLink: "More on Instagram",
+    lightbox: {
+      title: "Photo viewer", // nome do diálogo para leitor de tela
+      open: "View larger photo:", // + a legenda, ex.: "View larger photo: Shower"
+      close: "Close",
+      previous: "Previous photo",
+      next: "Next photo",
+    },
     // Legenda (só o tipo de obra) e texto alternativo de cada foto.
     // Os alts são rascunho feito pelas miniaturas: revisar com o primo.
     photos: {
