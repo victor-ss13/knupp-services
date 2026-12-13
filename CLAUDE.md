@@ -9,7 +9,7 @@ Knupp Services one-page site (tile, marble, flooring; South Florida).
 ## Stack (planned)
 Next.js (App Router) + TypeScript + SCSS Modules, static export, no backend.
 - Copy lives in `src/i18n/en.ts`, never inside components.
-- Reviews are data (text, author, rating, date, link).
+- Reviews are data (text, author, rating, date); the section links to the Google profile.
 
 ## Source of truth
 `DESIGN.md` wins over the mockups in `design/`.
