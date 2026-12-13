@@ -1,8 +1,8 @@
-import { en } from "@/i18n/en";
+import type { Dictionary } from "@/i18n/en";
 
-// Só as chaves que existem em en.work.photos ("bathroom" | "shower" | ...).
+// Só as chaves que existem em work.photos do dicionário ("bathroom" | "shower" | ...).
 // Se uma chave for digitada errada, o TypeScript acusa.
-type PhotoKey = keyof typeof en.work.photos;
+type PhotoKey = keyof Dictionary["work"]["photos"];
 
 export type WorkPhoto = {
   key: PhotoKey;

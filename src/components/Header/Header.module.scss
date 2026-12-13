@@ -16,6 +16,11 @@
   justify-content: space-between;
   gap: var(--space-16);
   height: 100%;
+
+  // Celular estreito: menos espaço para a marca caber em 2 linhas ao lado do seletor
+  @media (width < 26.25em) {
+    gap: var(--space-8);
+  }
 }
 
 .brand {
@@ -26,6 +31,10 @@
   min-height: var(--space-48);
   color: var(--color-text);
   text-decoration: none;
+
+  @media (width < 26.25em) {
+    gap: var(--space-4);
+  }
 }
 
 // Marca "K": 40px de altura no mobile, 48px a partir de 768. A largura segue a proporção
@@ -41,8 +50,36 @@
   }
 }
 
+// Abaixo de 360px fica só o "K"; o nome continua para o leitor de tela.
+// Em em: com a fonte do navegador maior, o nome também some antes de apertar
 .wordmark {
   @include label;
+
+  @media (width < 22.5em) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+// Seletor de idioma + telefone (ou botão "Call")
+.actions {
+  position: relative; // referência da lista de idiomas
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-8);
+
+  @media (width < 26.25em) {
+    gap: var(--space-4);
+  }
+
+  @include from(md) {
+    gap: var(--space-24);
+  }
 }
 
 // Número por extenso: escondido no mobile
@@ -81,6 +118,15 @@
 
   &:hover {
     background: var(--color-gold-soft);
+  }
+
+  // Abaixo de 420px o ícone sai: o texto "Call" basta e sobra espaço para a marca
+  @media (width < 26.25em) {
+    padding-inline: var(--space-8);
+
+    svg {
+      display: none;
+    }
   }
 
   @include from(md) {

@@ -1,13 +1,11 @@
 import { CheckIcon } from "@/components/CheckIcon";
 import { SectionHeading } from "@/components/SectionHeading/SectionHeading";
-import { en } from "@/i18n/en";
+import type { Dictionary } from "@/i18n/en";
 import styles from "./About.module.scss";
 
 // Seção "04 — About". Server Component: só HTML e CSS.
 // Sem faixa surface e sem o slogan (ele fica só no Footer).
-export function About() {
-  const t = en.about;
-
+export function About({ t }: { t: Dictionary["about"] }) {
   return (
     <section id="about" className={styles.about} aria-labelledby="about-title">
       <div className="container">

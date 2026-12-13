@@ -7,6 +7,7 @@ export const en = {
   },
   a11y: {
     skipToContent: "Skip to content",
+    language: "Language", // nome do seletor para leitor de tela
   },
   common: {
     call: "Call",
@@ -98,6 +99,8 @@ export const en = {
     source: "Google review", // rodapé do cartão: "GOOGLE REVIEW · 4 OF 5"
     outOf: "of", // montado no componente: `${rating} ${outOf} 5`
     readAll: "Read all reviews on Google",
+    originalNote: "", // só PT e ES avisam que as avaliações estão no original em inglês
+    decimalSeparator: ".", // usado na nota "4.7"
   },
   about: {
     number: "04",
@@ -149,4 +152,7 @@ export const en = {
     text: "The link may be old or mistyped. Head back to the home page or give us a call.",
     home: "Back to home",
   },
-} as const;
+};
+
+// Formato de todo dicionário: se faltar uma chave em outro idioma, o build quebra
+export type Dictionary = typeof en;

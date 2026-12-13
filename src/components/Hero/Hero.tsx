@@ -1,5 +1,5 @@
 import { CallButton } from "@/components/CallButton/CallButton";
-import { en } from "@/i18n/en";
+import type { Dictionary } from "@/i18n/en";
 import styles from "./Hero.module.scss";
 
 // Larguras geradas pelo script de imagens (a maior é a largura real da foto recortada)
@@ -9,7 +9,7 @@ const heroSrc = (w: number) => `/images/work/knupp-floor-pattern-01-${w}.webp`;
 const heroSrcSet = HERO_WIDTHS.map((w) => `${heroSrc(w)} ${w}w`).join(", ");
 
 // Server Component: só HTML e CSS, nenhum JavaScript no navegador.
-export function Hero() {
+export function Hero({ t, common }: { t: Dictionary["hero"]; common: Dictionary["common"] }) {
   return (
     <section className={styles.hero} aria-labelledby="hero-title">
       {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: o next/image não gera srcSet, e esta é a maior imagem da primeira tela */}
@@ -22,24 +22,24 @@ export function Hero() {
         sizes="(max-aspect-ratio: 4/3) 134vh, 100vw"
         width={1780}
         height={1335}
-        alt={en.hero.imageAlt}
+        alt={t.imageAlt}
         fetchPriority="high" // maior imagem da primeira tela: baixa antes do resto
       />
 
       <div className={`container ${styles.content}`}>
         <h1 id="hero-title">
-          {en.hero.titleStart} <em>{en.hero.titleEmphasis}</em>
-          {en.hero.titleEnd}
+          {t.titleStart} <em>{t.titleEmphasis}</em>
+          {t.titleEnd}
         </h1>
 
-        <p className={styles.subtitle}>{en.hero.subtitle}</p>
-        <p className={styles.proof}>{en.hero.proof}</p>
+        <p className={styles.subtitle}>{t.subtitle}</p>
+        <p className={styles.proof}>{t.proof}</p>
 
         <div className={styles.actions}>
-          <CallButton />
+          <CallButton label={common.call} />
           {/* #work: a galeria, que entra logo depois do hero */}
           <a className={styles.secondary} href="#work">
-            {en.hero.secondaryCta}
+            {t.secondaryCta}
           </a>
         </div>
       </div>
