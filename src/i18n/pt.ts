@@ -32,7 +32,7 @@ export const pt: Dictionary = {
   work: {
     number: en.work.number,
     eyebrow: "Trabalhos",
-    titleStart: "Trabalhos prontos,",
+    titleStart: "Trabalhos concluídos,",
     titleEmphasis: "de perto",
     titleEnd: ".",
     intro: "Boxes, cozinhas, pisos e detalhes das nossas obras.",
@@ -47,7 +47,7 @@ export const pt: Dictionary = {
     photos: {
       bathroom: {
         caption: "Banheiro",
-        alt: "Banheiro com banheira solta e piso de peças grandes",
+        alt: "Banheiro com banheira independente e piso de peças grandes",
       },
       shower: {
         caption: "Box",
@@ -63,7 +63,7 @@ export const pt: Dictionary = {
       },
       kitchen: {
         caption: "Cozinha",
-        alt: "Cozinha com parede da pia em azulejo de metrô azul e coifa de inox",
+        alt: "Cozinha com parede da pia em azulejo metrô azul e coifa de inox",
       },
     },
   },
@@ -84,16 +84,16 @@ export const pt: Dictionary = {
         text: "Pedra natural e revestimento, cortados e assentados com cuidado.",
       },
       { title: "Pisos", text: "Pisos vinílicos (LVP) e de cerâmica ou porcelanato." },
-      { title: "Revestimento de pia", text: "O detalhe que dá unidade à cozinha." },
+      { title: "Parede da pia", text: "O detalhe que dá unidade à cozinha." },
       { title: "Rodapés", text: "O acabamento limpo na borda de cada piso." },
     ],
   },
   reviews: {
     number: en.reviews.number,
     eyebrow: "Avaliações",
-    titleStart: "Com as",
-    titleEmphasis: "próprias",
-    titleEnd: " palavras.",
+    titleStart: "Nas palavras",
+    titleEmphasis: "deles",
+    titleEnd: ".",
     intro: "Avaliações reais do Google.",
     ratingSource: "no Google",
     ratingCount: "avaliações",
