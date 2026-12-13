@@ -146,3 +146,16 @@
     }
   }
 }
+
+// Hover: zoom leve na foto. Só para quem tem mouse e não pediu menos movimento
+@include motion-ok {
+  @media (hover: hover) {
+    .photo {
+      transition: transform var(--duration-base) var(--ease-emphasis);
+    }
+
+    .figure:hover .photo {
+      transform: scale(1.02); // o overflow: hidden do .figure corta a sobra
+    }
+  }
+}
