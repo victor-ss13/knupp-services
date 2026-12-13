@@ -15,7 +15,6 @@ export const en = {
   header: {
     brand: "Knupp Services", // maiúsculas via CSS (leitor de tela lê normal)
     call: "Call", // botão do mobile; o número vem do site.ts
-    monogram: "K", // placeholder do logo, até a origem do selo ser confirmada
   },
   hero: {
     // Título em 3 partes para a palavra em itálico virar um <em>

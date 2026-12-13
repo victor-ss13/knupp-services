@@ -28,18 +28,17 @@
   text-decoration: none;
 }
 
-.monogram {
-  display: grid;
+// Marca "K": 40px de altura no mobile, 48px a partir de 768. A largura segue a proporção
+.mark {
   flex: none;
-  place-items: center;
-  width: var(--space-40);
+  width: auto;
   height: var(--space-40);
-  border: var(--hairline) solid var(--color-gold);
-  border-radius: var(--radius-sm);
+  aspect-ratio: 1870 / 1345; // a mesma do viewBox
   color: var(--color-gold);
-  font-family: var(--font-serif);
-  font-size: var(--text-monogram);
-  line-height: 1;
+
+  @include from(md) {
+    height: var(--space-48);
+  }
 }
 
 .wordmark {
