@@ -28,5 +28,8 @@ next-env.d.ts
 design/assets/
 design/*.png
 
-# original photos with EXIF: not tracked until the sharp script exists
-images/work/
+# internal material: kept locally, never tracked
+images/
+knupp-instagram.png
+CONSIDERACOES.txt
+Claude outputs/
