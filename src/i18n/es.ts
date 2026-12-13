@@ -51,7 +51,7 @@ export const es: Dictionary = {
       },
       shower: {
         caption: "Ducha",
-        alt: "Ducha sin bordillo con azulejo tipo mármol en la pared y desagüe lineal",
+        alt: "Ducha abierta con azulejo tipo mármol en la pared y desagüe lineal",
       },
       niche: {
         caption: "Nicho",
@@ -74,7 +74,7 @@ export const es: Dictionary = {
     titleEmphasis: "revestimos",
     titleEnd: ", instalamos y terminamos.",
     items: [
-      { title: "Duchas y baños", text: "Duchas sin bordillo, paredes de tina, nichos y pisos." },
+      { title: "Duchas y baños", text: "Duchas abiertas, paredes de tina, nichos y pisos." },
       {
         title: "Transformación de cocinas",
         text: "Superficies nuevas que cambian cómo se siente el espacio.",

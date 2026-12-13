@@ -74,7 +74,7 @@ export const pt: Dictionary = {
     titleEmphasis: "revestimos",
     titleEnd: ", assentamos e finalizamos.",
     items: [
-      { title: "Boxes e banheiros", text: "Box sem degrau, paredes de banheira, nichos e pisos." },
+      { title: "Boxes e banheiros", text: "Box aberto, paredes de banheira, nichos e pisos." },
       {
         title: "Transformação de cozinhas",
         text: "Novas superfícies que mudam a cara do ambiente.",
