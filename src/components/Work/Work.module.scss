@@ -125,7 +125,6 @@
 
 // Entrada: fotos da mesma linha entram com 80ms de intervalo
 .item[data-reveal-state="visible"] {
-
   // Abaixo de 1024 (2 colunas): só a foto da direita espera
   &:nth-child(3),
   &:nth-child(5) {
@@ -267,7 +266,6 @@
 
 // Desktop: as setas saem da linha e vão para as laterais
 @include from(lg) {
-
   // No desktop o contador volta para baixo da legenda
   .nav {
     position: static;

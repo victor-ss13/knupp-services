@@ -13,7 +13,7 @@
   --color-line-strong: #6c6963; // borda de controles (3,4:1)
   --color-chip: #2a251e;
 
-   // Em rem: quem aumenta a fonte padrão vê o texto crescer.
+  // Em rem: quem aumenta a fonte padrão vê o texto crescer.
   // O teto em vw impede que, no celular, o texto estoure a largura da tela
   --text-h1: clamp(min(3rem, 16vw), 6.67vw, 6rem); // 48px a 96px
   --text-h2: clamp(min(2.25rem, 12vw), 4.45vw, 4rem); // 36px a 64px

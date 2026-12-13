@@ -20,7 +20,9 @@ export function Contact() {
             {t.titleEnd}
           </h2>
 
-          <p className={styles.text} data-reveal>{t.text}</p>
+          <p className={styles.text} data-reveal>
+            {t.text}
+          </p>
 
           <div className={styles.actions}>
             <CallButton />

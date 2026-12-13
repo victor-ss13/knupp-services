@@ -11,9 +11,9 @@ export function RevealOnScroll() {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     // Só o que está abaixo da tela; o que já aparece nunca é escondido
-    const targets = Array.from(
-      document.querySelectorAll<HTMLElement>("[data-reveal]"),
-    ).filter((el) => el.getBoundingClientRect().top >= window.innerHeight);
+    const targets = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]")).filter(
+      (el) => el.getBoundingClientRect().top >= window.innerHeight,
+    );
 
     const show = (el: HTMLElement) => {
       observer.unobserve(el); // anima uma vez só

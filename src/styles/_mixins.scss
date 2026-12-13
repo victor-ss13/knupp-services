@@ -40,5 +40,7 @@ $breakpoints: (
   padding-inline: var(--space-24);
   border-radius: var(--radius-md);
   text-decoration: none;
-  transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out);
 }

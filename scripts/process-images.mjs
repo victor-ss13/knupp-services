@@ -19,13 +19,7 @@ const ADJUSTMENTS = {
 };
 
 // Marcadores que não podem sobrar no arquivo final
-const FORBIDDEN = [
-  "Exif",
-  "c2pa",
-  "jumb",
-  "http://ns.adobe.com/xap",
-  "ICC_PROFILE",
-];
+const FORBIDDEN = ["Exif", "c2pa", "jumb", "http://ns.adobe.com/xap", "ICC_PROFILE"];
 
 // NOVO: gira a foto e recorta o maior retângulo, na mesma proporção, sem bordas.
 async function straighten(source, angle) {
@@ -61,9 +55,7 @@ async function centerOn(source, center, aspect) {
   const { width, height } = await sharp(source).metadata();
   const halfWidth = Math.min(center.x, width - center.x);
   const halfHeight = Math.min(center.y, height - center.y);
-  const cropWidth = Math.floor(
-    Math.min(2 * halfWidth, 2 * halfHeight * aspect),
-  );
+  const cropWidth = Math.floor(Math.min(2 * halfWidth, 2 * halfHeight * aspect));
   const cropHeight = Math.floor(cropWidth / aspect);
 
   return sharp(source)
@@ -93,9 +85,7 @@ async function processFile(fileName) {
   // NOVO: o nome usa a largura REAL gerada (o recorte pode deixar a foto
   // menor que 2048), para o srcSet da Fase 6 ficar exato.
   const { width: sourceWidth } = await sharp(source).metadata();
-  const widths = [
-    ...new Set(WIDTHS.map((width) => Math.min(width, sourceWidth))),
-  ];
+  const widths = [...new Set(WIDTHS.map((width) => Math.min(width, sourceWidth)))];
 
   for (const width of widths) {
     const target = path.join(OUTPUT_DIR, `${baseName}-${width}.webp`);
@@ -115,9 +105,7 @@ async function processFile(fileName) {
       throw new Error(`${target} still has metadata: ${found.join(", ")}`);
     }
 
-    results.push(
-      `${info.width}x${info.height} ${Math.round(info.size / 1024)}KB`,
-    );
+    results.push(`${info.width}x${info.height} ${Math.round(info.size / 1024)}KB`);
   }
 
   console.log(`${baseName}: ${results.join(" | ")}`);
@@ -125,9 +113,7 @@ async function processFile(fileName) {
 
 async function main() {
   await mkdir(OUTPUT_DIR, { recursive: true });
-  const files = (await readdir(INPUT_DIR)).filter((name) =>
-    /\.jpe?g$/i.test(name),
-  );
+  const files = (await readdir(INPUT_DIR)).filter((name) => /\.jpe?g$/i.test(name));
 
   for (const fileName of files) {
     await processFile(fileName);
