@@ -7,6 +7,7 @@ import { About } from "@/components/About/About";
 import { ServiceArea } from "@/components/ServiceArea/ServiceArea";
 import { Contact } from "@/components/Contact/Contact";
 import { Footer } from "@/components/Footer/Footer";
+import { RevealOnScroll } from "@/components/RevealOnScroll";
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <RevealOnScroll />
     </>
   );
 }
