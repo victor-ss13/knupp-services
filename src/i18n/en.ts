@@ -38,7 +38,7 @@ export const en = {
     instagramLink: "More on Instagram",
     lightbox: {
       title: "Photo viewer", // nome do diálogo para leitor de tela
-      open: "View larger photo:", // + a legenda, ex.: "View larger photo: Shower"
+      open: "View larger photo:", // + o alt da foto
       close: "Close",
       previous: "Previous photo",
       next: "Next photo",
