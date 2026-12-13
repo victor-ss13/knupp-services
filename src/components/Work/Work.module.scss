@@ -121,3 +121,28 @@
     color: var(--color-gold-soft);
   }
 }
+
+// Entrada: fotos da mesma linha entram com 80ms de intervalo
+.item[data-reveal-state="visible"] {
+  // Abaixo de 1024 (2 colunas): só a foto da direita espera
+  &:nth-child(3),
+  &:nth-child(5) {
+    transition-delay: var(--stagger);
+  }
+
+  // A partir de 1024: linha 1 = fotos 1 e 2; linha 2 = fotos 3, 4 e 5
+  @include from(lg) {
+    &:nth-child(3) {
+      transition-delay: 0s;
+    }
+
+    &:nth-child(2),
+    &:nth-child(4) {
+      transition-delay: var(--stagger);
+    }
+
+    &:nth-child(5) {
+      transition-delay: calc(var(--stagger) * 2);
+    }
+  }
+}

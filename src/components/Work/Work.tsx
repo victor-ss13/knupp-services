@@ -30,7 +30,7 @@ export function Work() {
         <ul className={styles.grid}>
           {/* map = *ngFor; key = trackBy (identifica cada item) */}
           {workPhotos.map((photo) => (
-            <li key={photo.key} className={styles.item}>
+            <li key={photo.key} className={styles.item} data-reveal="fade">
               <figure className={styles.figure}>
                 {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: srcSet montado à mão */}
                 <img

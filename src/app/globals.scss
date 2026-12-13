@@ -131,4 +131,13 @@ img {
       opacity var(--duration-slow) var(--ease-emphasis),
       transform var(--duration-slow) var(--ease-emphasis);
   }
+
+  // Fotos da galeria: só fade, sem subida
+  [data-reveal="fade"][data-reveal-state="hidden"] {
+    transform: none;
+  }
+
+  [data-reveal="fade"][data-reveal-state="visible"] {
+    transition: opacity var(--duration-slow) var(--ease-out);
+  }
 }

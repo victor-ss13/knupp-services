@@ -16,8 +16,20 @@ export function RevealOnScroll() {
     ).filter((el) => el.getBoundingClientRect().top >= window.innerHeight);
 
     const show = (el: HTMLElement) => {
-      el.dataset.revealState = "visible"; // vira data-reveal-state="visible"
       observer.unobserve(el); // anima uma vez só
+
+      const reveal = () => {
+        el.dataset.revealState = "visible";
+      };
+
+      // Foto ainda baixando: espera, senão o fade acontece numa moldura vazia
+      const img = el.querySelector("img");
+      if (img && !img.complete) {
+        img.addEventListener("load", reveal, { once: true });
+        img.addEventListener("error", reveal, { once: true }); // nunca fica escondido
+      } else {
+        reveal();
+      }
     };
 
     // O navegador avisa quando um elemento observado entra na área visível
