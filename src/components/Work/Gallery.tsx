@@ -1,6 +1,8 @@
 "use client"; // o lightbox precisa de estado e eventos
 
-import { useRef, useState, type MouseEvent } from "react";
+import { useRef, useState, type KeyboardEvent, type MouseEvent } from "react";
+import { ChevronLeftIcon } from "@/components/ChevronLeftIcon";
+import { ChevronRightIcon } from "@/components/ChevronRightIcon";
 import { CloseIcon } from "@/components/CloseIcon";
 import type { WorkPhoto } from "@/data/work";
 import { workSrc, workSrcSet } from "@/lib/images";
@@ -22,6 +24,16 @@ export function Gallery({ photos, labels }: GalleryProps) {
   function openPhoto(position: number) {
     setIndex(position);
     dialogRef.current?.showModal(); // modal: o resto da página fica inerte
+  }
+
+  // step = -1 (anterior) ou 1 (próxima). O % faz a volta: da última vai para a primeira
+  function go(step: number) {
+    setIndex((value) => (value + step + photos.length) % photos.length);
+  }
+
+  function handleKeyDown(event: KeyboardEvent<HTMLDialogElement>) {
+    if (event.key === "ArrowLeft") go(-1);
+    if (event.key === "ArrowRight") go(1);
   }
 
   // Só fecha se o clique foi no próprio diálogo (fora da foto e dos botões)
@@ -63,10 +75,11 @@ export function Gallery({ photos, labels }: GalleryProps) {
         className={styles.lightbox}
         aria-label={labels.title}
         onClick={closeOnOutside}
+        onKeyDown={handleKeyDown}
       >
         <button
           type="button"
-          className={styles.close}
+          className={`${styles.control} ${styles.close}`}
           onClick={() => dialogRef.current?.close()}
           aria-label={labels.close}
         >
@@ -85,6 +98,29 @@ export function Gallery({ photos, labels }: GalleryProps) {
           loading="lazy" // com o diálogo fechado, não baixa
         />
         <p>{current.caption}</p>
+        <div className={styles.nav}>
+          <button
+            type="button"
+            className={`${styles.control} ${styles.previous}`}
+            onClick={() => go(-1)}
+            aria-label={labels.previous}
+          >
+            <ChevronLeftIcon />
+          </button>
+          {/* aria-live: o leitor de tela anuncia a troca de foto */}
+          <p aria-live="polite">
+            {index + 1} / {photos.length}
+            <span className="sr-only">: {current.alt}</span>
+          </p>
+          <button
+            type="button"
+            className={`${styles.control} ${styles.next}`}
+            onClick={() => go(1)}
+            aria-label={labels.next}
+          >
+            <ChevronRightIcon />
+          </button>
+        </div>
       </dialog>
     </>
   );
