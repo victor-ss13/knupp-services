@@ -192,6 +192,7 @@
   border: 0;
   background: var(--color-bg);
   color: var(--color-text);
+  touch-action: pan-y pinch-zoom; // o arrasto horizontal fica para o nosso código
 
   // display só quando aberto, senão o diálogo fechado aparece
   &[open] {
@@ -247,6 +248,7 @@
 
 // Desktop: as setas saem da linha e vão para as laterais
 @include from(lg) {
+
   // No desktop o contador volta para baixo da legenda
   .nav {
     position: static;

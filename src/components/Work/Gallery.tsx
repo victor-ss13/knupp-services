@@ -1,6 +1,6 @@
 "use client"; // o lightbox precisa de estado e eventos
 
-import { useRef, useState, type KeyboardEvent, type MouseEvent } from "react";
+import { useRef, useState, type KeyboardEvent, type MouseEvent, type TouchEvent } from "react";
 import { ChevronLeftIcon } from "@/components/ChevronLeftIcon";
 import { ChevronRightIcon } from "@/components/ChevronRightIcon";
 import { CloseIcon } from "@/components/CloseIcon";
@@ -16,8 +16,12 @@ type GalleryProps = {
   labels: { title: string; open: string; close: string; previous: string; next: string };
 };
 
+const SWIPE_MIN = 48; // px: abaixo disso é só um toque
+
 export function Gallery({ photos, labels }: GalleryProps) {
   const [index, setIndex] = useState(0); // qual foto o diálogo mostra
+  // Onde o dedo encostou. useRef porque mudar isto não precisa redesenhar a tela
+  const swipeStart = useRef<{ x: number; y: number } | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null); // como um @ViewChild
   const current = photos[index];
 
@@ -34,6 +38,25 @@ export function Gallery({ photos, labels }: GalleryProps) {
   function handleKeyDown(event: KeyboardEvent<HTMLDialogElement>) {
     if (event.key === "ArrowLeft") go(-1);
     if (event.key === "ArrowRight") go(1);
+  }
+
+  function handleTouchStart(event: TouchEvent<HTMLDialogElement>) {
+    const { clientX, clientY } = event.touches[0];
+    // 2 dedos = pinça (zoom), não é swipe
+    swipeStart.current = event.touches.length === 1 ? { x: clientX, y: clientY } : null;
+  }
+
+  function handleTouchEnd(event: TouchEvent<HTMLDialogElement>) {
+    const start = swipeStart.current;
+    swipeStart.current = null;
+    // Com zoom, arrastar serve para andar pela foto
+    if (!start || (window.visualViewport?.scale ?? 1) > 1) return;
+
+    const dx = event.changedTouches[0].clientX - start.x;
+    const dy = event.changedTouches[0].clientY - start.y;
+    if (Math.abs(dx) >= SWIPE_MIN && Math.abs(dx) > Math.abs(dy)) {
+      go(dx < 0 ? 1 : -1);
+    }
   }
 
   // Só fecha se o clique foi no próprio diálogo (fora da foto e dos botões)
@@ -76,6 +99,8 @@ export function Gallery({ photos, labels }: GalleryProps) {
         aria-label={labels.title}
         onClick={closeOnOutside}
         onKeyDown={handleKeyDown}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
       >
         <button
           type="button"
