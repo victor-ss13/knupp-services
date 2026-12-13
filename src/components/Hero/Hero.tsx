@@ -12,16 +12,18 @@ const heroSrcSet = HERO_WIDTHS.map((w) => `${heroSrc(w)} ${w}w`).join(", ");
 export function Hero() {
   return (
     <section className={styles.hero} aria-labelledby="hero-title">
-      {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: o next/image não gera srcSet, e esta foto é o LCP */}
+      {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: o next/image não gera srcSet, e esta é a maior imagem da primeira tela */}
       <img
         className={styles.photo}
         src={heroSrc(1200)} // reserva para navegador sem srcSet
         srcSet={heroSrcSet}
-        sizes="100vw"
+        // Em tela mais "em pé" que 4:3, o cover amplia a foto pela altura:
+        // a largura desenhada é altura x 4/3 (≈ 134vh), maior que a da tela
+        sizes="(max-aspect-ratio: 4/3) 134vh, 100vw"
         width={1780}
         height={1335}
         alt={en.hero.imageAlt}
-        fetchPriority="high" // é o LCP: baixa antes do resto
+        fetchPriority="high" // maior imagem da primeira tela: baixa antes do resto
       />
 
       <div className={`container ${styles.content}`}>
