@@ -23,7 +23,7 @@ export function Services() {
 
         <ul className={styles.list}>
           {t.items.map((item, index) => (
-            <li key={item.title} className={styles.item}>
+            <li key={item.title} className={styles.item} data-reveal>
               {/* Decorativo: a ordem da lista já existe para o leitor de tela */}
               <span className={styles.numeral} aria-hidden="true">
                 {numeral(index)}

@@ -15,7 +15,7 @@ export function ServiceArea() {
       <div className="container">
         <div className={styles.body}>
           <div>
-            <SectionHeading 
+            <SectionHeading
               id="service-area-title"
               number={t.number}
               label={t.eyebrow}
@@ -24,17 +24,19 @@ export function ServiceArea() {
               titleEnd={t.titleEnd}
             />
 
-            <p className={styles.hours}>
-              <span className={styles.clock}>
-                <ClockIcon />
-              </span>
-              {t.hours}
-            </p>
+            <div data-reveal>
+              <p className={styles.hours}>
+                <span className={styles.clock}>
+                  <ClockIcon />
+                </span>
+                {t.hours}
+              </p>
 
-            <ExternalLink className={styles.maps} href={site.google.href}>
-              <MapIcon />
-              {t.mapsLink}
-            </ExternalLink>
+              <ExternalLink className={styles.maps} href={site.google.href}>
+                <MapIcon />
+                {t.mapsLink}
+              </ExternalLink>
+            </div>
           </div>
 
           <CoastDrawing />

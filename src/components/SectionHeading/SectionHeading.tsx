@@ -23,7 +23,7 @@ export function SectionHeading({
   children,
 }: SectionHeadingProps) {
   return (
-    <div className={styles.heading}>
+    <div className={styles.heading} data-reveal>
       <Eyebrow number={number} label={label} />
       <h2 id={id}>
         {titleStart} <em>{titleEmphasis}</em>

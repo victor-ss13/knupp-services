@@ -15,12 +15,12 @@ export function Contact() {
       <div className="container">
         <div className={styles.body}>
           {/* Título com uma só palavra em itálico; o "?" cola nela, sem espaço */}
-          <h2 id="contact-title">
+          <h2 id="contact-title" data-reveal>
             {t.titleStart} <em>{t.titleEmphasis}</em>
             {t.titleEnd}
           </h2>
 
-          <p className={styles.text}>{t.text}</p>
+          <p className={styles.text} data-reveal>{t.text}</p>
 
           <div className={styles.actions}>
             <CallButton />

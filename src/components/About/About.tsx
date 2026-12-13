@@ -22,7 +22,7 @@ export function About() {
             titleEnd={t.titleEnd}
           />
 
-          <div className={styles.copy}>
+          <div className={styles.copy} data-reveal>
             <p className={styles.text}>{t.text}</p>
 
             <ul className={styles.values}>

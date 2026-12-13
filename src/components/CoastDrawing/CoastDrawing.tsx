@@ -19,6 +19,7 @@ export function CoastDrawing() {
       aria-hidden="true"
       focusable="false"
       className={styles.drawing}
+      data-reveal
     >
       <path className={styles.coast} d={COAST} />
       {LATITUDES.map((y) => (

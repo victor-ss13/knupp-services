@@ -40,7 +40,7 @@ export function Reviews() {
         <ul className={styles.list}>
           {/* map = *ngFor; key = trackBy */}
           {reviews.map((review) => (
-            <li key={review.id} className={styles.item}>
+            <li key={review.id} className={styles.item} data-reveal>
               {/* <figure> + <blockquote> + <figcaption>: a marcação certa para uma citação com autor */}
               <figure className={styles.card}>
                 {/* Estrelas só decoram: a nota está em texto no figcaption ("4 of 5") */}
@@ -66,12 +66,14 @@ export function Reviews() {
           ))}
         </ul>
 
-        <ExternalLink className={styles.link} href={site.google.href}>
-          {t.readAll}
-          <span className={styles.arrow}>
-            <ArrowUpRightIcon />
-          </span>
-        </ExternalLink>
+        <div data-reveal>
+          <ExternalLink className={styles.link} href={site.google.href}>
+            {t.readAll}
+            <span className={styles.arrow}>
+              <ArrowUpRightIcon />
+            </span>
+          </ExternalLink>
+        </div>
       </div>
     </section>
   );
