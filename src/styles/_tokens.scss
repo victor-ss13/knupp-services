@@ -13,13 +13,14 @@
   --color-line-strong: #6c6963; // borda de controles (3,4:1)
   --color-chip: #2a251e;
 
-  // Tipografia: tamanhos e entrelinhas
-  --text-h1: clamp(48px, 6.67vw, 96px);
-  --text-h2: clamp(36px, 4.45vw, 64px);
-  --text-h3: 28px;
-  --text-body: 18px;
-  --text-label: 13px;
-  --text-numeral: 40px;
+   // Em rem: quem aumenta a fonte padrão vê o texto crescer.
+  // O teto em vw impede que, no celular, o texto estoure a largura da tela
+  --text-h1: clamp(min(3rem, 16vw), 6.67vw, 6rem); // 48px a 96px
+  --text-h2: clamp(min(2.25rem, 12vw), 4.45vw, 4rem); // 36px a 64px
+  --text-h3: min(1.75rem, 9vw); // 28px
+  --text-body: 1.125rem; // 18px (sem teto: o corpo cresce por inteiro)
+  --text-label: clamp(13px, 4vw, 0.8125rem); // nunca abaixo de 13px
+  --text-numeral: min(2.5rem, 13vw); // 40px
   --leading-h1: 1;
   --leading-h2: 1.05;
   --leading-h3: 1.15;
