@@ -141,4 +141,12 @@ export const en = {
     instagram: "Instagram",
     google: "Google",
   },
+  notFound: {
+    metaTitle: "Page not found — Knupp Services",
+    titleStart: "This page isn't",
+    titleEmphasis: "here",
+    titleEnd: ".",
+    text: "The link may be old or mistyped. Head back to the home page or give us a call.",
+    home: "Back to home",
+  },
 } as const;
