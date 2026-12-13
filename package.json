@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "images": "node scripts/process-images.mjs"
   },
   "dependencies": {
@@ -20,6 +22,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
+    "prettier": "^3.10.2",
     "sass": "^1.109.0",
     "sharp": "^0.35.6",
     "typescript": "^5"

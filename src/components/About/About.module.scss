@@ -9,7 +9,8 @@
 .body {
   @include from(lg) {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr)); // minmax(0, …): a coluna nunca estoura por causa de uma palavra longa
+    // minmax(0, …): a coluna nunca estoura por causa de uma palavra longa
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: var(--space-96);
     align-items: start; // as duas colunas começam no mesmo topo
   }
