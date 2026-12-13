@@ -125,25 +125,27 @@ img {
 
 // Entrada no scroll: quem liga os estados é o RevealOnScroll.
 // Sem o atributo (sem JS ou já visível na tela) nada muda.
-@include motion-ok {
-  [data-reveal-state="hidden"] {
-    opacity: 0;
-    transform: translateY(var(--space-12)); // sobe 12px ao entrar
-  }
+@media screen {
+  @include motion-ok {
+    [data-reveal-state="hidden"] {
+      opacity: 0;
+      transform: translateY(var(--space-12)); // sobe 12px ao entrar
+    }
 
-  // A transição fica só aqui: esconder é instantâneo, revelar é suave
-  [data-reveal-state="visible"] {
-    transition:
-      opacity var(--duration-slow) var(--ease-emphasis),
-      transform var(--duration-slow) var(--ease-emphasis);
-  }
+    // A transição fica só aqui: esconder é instantâneo, revelar é suave
+    [data-reveal-state="visible"] {
+      transition:
+        opacity var(--duration-slow) var(--ease-emphasis),
+        transform var(--duration-slow) var(--ease-emphasis);
+    }
 
-  // Fotos da galeria: só fade, sem subida
-  [data-reveal="fade"][data-reveal-state="hidden"] {
-    transform: none;
-  }
+    // Fotos da galeria: só fade, sem subida
+    [data-reveal="fade"][data-reveal-state="hidden"] {
+      transform: none;
+    }
 
-  [data-reveal="fade"][data-reveal-state="visible"] {
-    transition: opacity var(--duration-slow) var(--ease-out);
+    [data-reveal="fade"][data-reveal-state="visible"] {
+      transition: opacity var(--duration-slow) var(--ease-out);
+    }
   }
 }
