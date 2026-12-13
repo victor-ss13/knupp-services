@@ -1,0 +1,82 @@
+@use "../../styles/mixins" as *;
+
+.footer {
+  padding-block: var(--space-48);
+  border-top: var(--hairline) solid var(--color-line);
+}
+
+// Bloco principal em cima, aviso embaixo
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+// Até 1023px: marca em cima dos itens. A partir de 1024: lado a lado
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+
+  @include from(lg) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.name {
+  @include label;
+}
+
+.slogan {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+// Mobile: coluna sem gap (cada item já tem 48px). A partir de 768: linha que quebra
+.items {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; // o link não estica na largura toda
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include from(md) {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: var(--space-32);
+  }
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--space-48);
+}
+
+.btr {
+  color: var(--color-muted);
+}
+
+.link {
+  color: var(--color-text);
+  text-underline-offset: 4px;
+  transition: color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    color: var(--color-gold-soft);
+  }
+}
+
+.notice {
+  padding-top: var(--space-16);
+  border-top: var(--hairline) solid var(--color-line);
+}
