@@ -1,0 +1,40 @@
+import { PhoneIcon } from "@/components/PhoneIcon";
+import { site } from "@/config/site";
+import { en } from "@/i18n/en";
+import styles from "./Header.module.scss";
+import { BrandMark } from "@/components/BrandMark";
+
+// Server Component (sem "use client"): sem estado e sem eventos, então vira
+// HTML puro no build. Nenhum JavaScript vai para o navegador por causa dele.
+export function Header({ homeHref = "#top" }: { homeHref?: string }) {
+  return (
+    <header className={styles.header}>
+      {/* "container" é a classe global; styles.inner é só deste módulo */}
+      <div className={`container ${styles.inner}`}>
+        {/* #top (padrão): âncora nativa, volta ao topo sem JavaScript.
+            A 404 passa "/", porque lá o logo leva para a home */}
+        <a className={styles.brand} href={homeHref}>
+          {/* A marca é decorativa: o leitor de tela lê só "Knupp Services" */}
+          <BrandMark className={styles.mark} />
+          <span className={styles.wordmark}>{en.header.brand}</span>
+        </a>
+
+        {/* A partir de 768px: o número por extenso */}
+        <a className={styles.phone} href={site.phone.href}>
+          {site.phone.display}
+        </a>
+
+        {/* Abaixo de 768px: botão "Call". O aria-label começa pelo texto visível
+            e acrescenta o número (WCAG 2.5.3: o nome acessível contém o rótulo) */}
+        <a
+          className={styles.call}
+          href={site.phone.href}
+          aria-label={`${en.header.call} ${site.phone.display}`}
+        >
+          <PhoneIcon />
+          {en.header.call}
+        </a>
+      </div>
+    </header>
+  );
+}

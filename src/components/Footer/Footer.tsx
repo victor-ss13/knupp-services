@@ -1,0 +1,47 @@
+import { ExternalLink } from "@/components/ExternalLink";
+import { site } from "@/config/site";
+import { en } from "@/i18n/en";
+import styles from "./Footer.module.scss";
+
+// Rodapé: dados do negócio, links e aviso de prévia. Server Component.
+export function Footer() {
+  const t = en.footer;
+
+  return (
+    <footer className={styles.footer}>
+      <div className={`container ${styles.inner}`}>
+        <div className={styles.main}>
+          <div className={styles.brand}>
+            {/* Maiúsculas via CSS */}
+            <p className={styles.name}>{site.legalName}</p>
+            <p className={styles.slogan}>{t.slogan}</p>
+          </div>
+
+          <ul className={styles.items}>
+            <li>
+              {/* Só texto, mas com a mesma altura dos links para alinhar */}
+              <span className={`${styles.item} ${styles.btr}`}>{site.btr}</span>
+            </li>
+            <li>
+              <a className={`${styles.item} ${styles.link}`} href={site.phone.href}>
+                {site.phone.display}
+              </a>
+            </li>
+            <li>
+              <ExternalLink className={`${styles.item} ${styles.link}`} href={site.instagram.href}>
+                {t.instagram}
+              </ExternalLink>
+            </li>
+            <li>
+              <ExternalLink className={`${styles.item} ${styles.link}`} href={site.google.href}>
+                {t.google}
+              </ExternalLink>
+            </li>
+          </ul>
+        </div>
+
+        <p className={styles.notice}>{t.previewNotice}</p>
+      </div>
+    </footer>
+  );
+}

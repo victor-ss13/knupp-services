@@ -1,0 +1,4589 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Ri7ew",
+          "x": 0,
+          "y": 0,
+          "name": "Sections — Desktop 1440",
+          "clip": true,
+          "width": 1440,
+          "fill": "#14110d",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "M8Nuuf",
+              "name": "Services Section",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "layout": "vertical",
+              "gap": 64,
+              "padding": [
+                128,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "iefqb",
+                  "name": "Section Intro",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "E7dLCi",
+                      "name": "Eyebrow",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lBsJA",
+                          "name": "Eyebrow Number",
+                          "fill": "#c9a45c",
+                          "content": "02",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "letterSpacing": 2.86
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wFrDL",
+                          "name": "Eyebrow Rule",
+                          "width": 40,
+                          "height": 1,
+                          "fill": "#8f7440"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zcjik",
+                          "name": "Eyebrow Label",
+                          "fill": "#b3aa9e",
+                          "content": "SERVICES",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "letterSpacing": 2.86
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FYxjY",
+                      "name": "Heading",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gClo8",
+                          "name": "Heading Line",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lmyzp",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "What we ",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 64,
+                              "fontWeight": "normal",
+                              "letterSpacing": -1.28
+                            },
+                            {
+                              "type": "text",
+                              "id": "bGnxm",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "tile",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 64,
+                              "fontWeight": "normal",
+                              "letterSpacing": -1.28,
+                              "fontStyle": "italic"
+                            },
+                            {
+                              "type": "text",
+                              "id": "YuKLA",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": ", lay and finish.",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 64,
+                              "fontWeight": "normal",
+                              "letterSpacing": -1.28
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GcjNA",
+                  "name": "Services List",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iTrhg",
+                      "name": "Services Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QU5gF",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": [
+                            32,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QLcQ2",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "01",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "bM6fL",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nVVlY",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Showers & bathrooms",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "hbInl",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Walk-in showers, tub surrounds, niches and floors.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PZO3T",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": [
+                            32,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "w6uoW",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "02",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "uSuPZ",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "WIaIa",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Kitchen transformations",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XabnK",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "New surfaces that change how the room feels.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CccD7",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": [
+                            32,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZEYBX",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "03",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "e1teiN",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LMOmi",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Tile & marble",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "a8r2ql",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Natural stone and tile, cut and set with care.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "R67ly",
+                      "name": "Services Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "U4xkN",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": [
+                            32,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "HfxnN",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "04",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jpWtT",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LMKNG",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Flooring",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "i9hL1q",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "LVP and tile floors.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bvENj",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": [
+                            32,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gFK0U",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "05",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "EP5uH",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ROJjm",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Backsplashes",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "F55WUJ",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "The detail that ties a kitchen together.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MPwqp",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 24,
+                          "padding": [
+                            32,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "oC0uy",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "06",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "CNvW8",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "JSJrU",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Baseboards",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "zm9ID",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "The clean finish at the edge of every floor.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mSypY",
+              "name": "Reviews Section",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "layout": "vertical",
+              "gap": 64,
+              "padding": [
+                128,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B1mVw",
+                  "name": "Reviews Top",
+                  "width": "fill_container",
+                  "gap": 40,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "IIV5M",
+                      "name": "Section Intro",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "lMdOl",
+                          "name": "Eyebrow",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Rbp5A",
+                              "name": "Eyebrow Number",
+                              "fill": "#c9a45c",
+                              "content": "03",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Wd5ll",
+                              "name": "Eyebrow Rule",
+                              "width": 40,
+                              "height": 1,
+                              "fill": "#8f7440"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Hps8e",
+                              "name": "Eyebrow Label",
+                              "fill": "#b3aa9e",
+                              "content": "REVIEWS",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "IOK5U",
+                          "name": "Heading",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "V1wWAj",
+                              "name": "Heading Line",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "O5CbF4",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "In ",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 64,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -1.28
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ErR3Q",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "their",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 64,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -1.28,
+                                  "fontStyle": "italic"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "jHJc4",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": " words.",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 64,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -1.28
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h0A0UB",
+                      "name": "Reviews Meta",
+                      "width": 480,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iTkML",
+                          "name": "Reviews Sub",
+                          "fill": "#f1ece4",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Real reviews from Google.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XTuum",
+                          "name": "Rating Line",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YXhWH",
+                              "name": "Rating Value",
+                              "fill": "#c9a45c",
+                              "content": "4.7",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "k0dJYF",
+                              "name": "Rating Label",
+                              "fill": "#b3aa9e",
+                              "content": "ON GOOGLE · 3 REVIEWS",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eUTlg",
+                  "name": "Review Cards",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "P2eSFL",
+                      "name": "Review Card",
+                      "width": "fill_container",
+                      "fill": "#1d1914",
+                      "cornerRadius": 2,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "l7Cbn0",
+                          "name": "Stars",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "oTbds",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "Z4dmz",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "MhCVP",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "j5RjCm",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "B7Yvz",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#6c6963"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "M2dcvP",
+                          "name": "Quote Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zMag3",
+                              "name": "Review Text",
+                              "fill": "#f1ece4",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "“Knupp Services. They did an awesome job with my kitchen. They did the black splash on the wall. It was beautiful. They worked very clean and efficient. I would recommend them to anyone. Good price too. 🙏”",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "R5w3oy",
+                          "name": "Review Byline",
+                          "width": "fill_container",
+                          "stroke": "#f1ece424",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FTO0C",
+                              "name": "Reviewer Name",
+                              "fill": "#f1ece4",
+                              "content": "Natalie Roberts",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BLlk3",
+                              "name": "Review Source",
+                              "fill": "#b3aa9e",
+                              "content": "GOOGLE REVIEW · 4 OF 5",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W90IS",
+                      "name": "Review Card",
+                      "width": "fill_container",
+                      "fill": "#1d1914",
+                      "cornerRadius": 2,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wjdT4",
+                          "name": "Stars",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "qziYz",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "TRPZX",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "yjjJX",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "q8qYcX",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "s7Lnk6",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "c6iGQy",
+                          "name": "Quote Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UOaid",
+                              "name": "Review Text",
+                              "fill": "#f1ece4",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "“Knupp Services is a very professional and reliable company. Great communication, very organized, and always focused on doing things the right way. Highly recommend!”",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PWFPH",
+                          "name": "Review Byline",
+                          "width": "fill_container",
+                          "stroke": "#f1ece424",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xsldy",
+                              "name": "Reviewer Name",
+                              "fill": "#f1ece4",
+                              "content": "Cheyenne Crum",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "E4Yfr",
+                              "name": "Review Source",
+                              "fill": "#b3aa9e",
+                              "content": "GOOGLE REVIEW · 5 OF 5",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Rvm94",
+                      "name": "Review Card",
+                      "width": "fill_container",
+                      "fill": "#1d1914",
+                      "cornerRadius": 2,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Yb05o",
+                          "name": "Stars",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "Pq5te",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "Pbpaz",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "jwno2",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "C9zDu0",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "P3MRd",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hF095",
+                          "name": "Quote Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zQCPj",
+                              "name": "Review Text",
+                              "fill": "#f1ece4",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "“Top tier service, handled all the paperwork, very open with communication throughout the process, job was done the same day, would recommend them again for a future job.”",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "E7rmmv",
+                          "name": "Review Byline",
+                          "width": "fill_container",
+                          "stroke": "#f1ece424",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tDrwQ",
+                              "name": "Reviewer Name",
+                              "fill": "#f1ece4",
+                              "content": "Realmysan",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OZzH2",
+                              "name": "Review Source",
+                              "fill": "#b3aa9e",
+                              "content": "GOOGLE REVIEW · 5 OF 5",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DTeup",
+                  "name": "Text Link",
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t7TTK",
+                      "name": "Link Text",
+                      "fill": "#f1ece4",
+                      "content": "Read all reviews on Google",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "pfbkV",
+                      "name": "Link Arrow",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "arrow-up-right",
+                      "library": "lucide",
+                      "fill": "#c9a45c"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sFEbG",
+              "name": "About Section",
+              "width": "fill_container",
+              "fill": "#1d1914",
+              "layout": "vertical",
+              "gap": 64,
+              "padding": [
+                128,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lsnBG",
+                  "name": "About Body",
+                  "width": "fill_container",
+                  "gap": 96,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SeELH",
+                      "name": "Section Intro",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "J9V6Ex",
+                          "name": "Eyebrow",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RWA9q",
+                              "name": "Eyebrow Number",
+                              "fill": "#c9a45c",
+                              "content": "04",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            },
+                            {
+                              "type": "frame",
+                              "id": "v9N0Rn",
+                              "name": "Eyebrow Rule",
+                              "width": 40,
+                              "height": 1,
+                              "fill": "#8f7440"
+                            },
+                            {
+                              "type": "text",
+                              "id": "mYYRA",
+                              "name": "Eyebrow Label",
+                              "fill": "#b3aa9e",
+                              "content": "ABOUT",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "c5tiBv",
+                          "name": "Heading",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "x3gHsT",
+                              "name": "Heading Line",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Wa4JF",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Over ten years",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 64,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -1.28
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pg7T3",
+                              "name": "Heading Line",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "eawiD",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "of ",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 64,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -1.28
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "UHsya",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "attention",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 64,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -1.28,
+                                  "fontStyle": "italic"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MEYRk",
+                              "name": "Heading Line",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cJSKW",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "to detail.",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 64,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -1.28
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "G8GrNh",
+                      "name": "About Copy",
+                      "width": 600,
+                      "layout": "vertical",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DT0Ld",
+                          "name": "About Text",
+                          "fill": "#f1ece4",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Knupp Services is a tile and transformation company serving South Florida. Our work starts long before the first tile is set — with preparation — and ends only when the final detail is right.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Xn1ik",
+                          "name": "Values List",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "K2T71P",
+                              "name": "Value Row",
+                              "width": "fill_container",
+                              "stroke": "#f1ece424",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "gap": 16,
+                              "padding": [
+                                16,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "e6wwd",
+                                  "name": "Value Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XaccK",
+                                  "name": "Value Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Quality craftsmanship",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "wnrXt",
+                              "name": "Value Row",
+                              "width": "fill_container",
+                              "stroke": "#f1ece424",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "gap": 16,
+                              "padding": [
+                                16,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "FX0Vl",
+                                  "name": "Value Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "gVT0A",
+                                  "name": "Value Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Attention to detail",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Ep1o6",
+                              "name": "Value Row",
+                              "width": "fill_container",
+                              "stroke": "#f1ece424",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "gap": 16,
+                              "padding": [
+                                16,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "NlGVy",
+                                  "name": "Value Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "GikKi",
+                                  "name": "Value Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Reliable & professional",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "cTAvF",
+                              "name": "Value Row",
+                              "width": "fill_container",
+                              "stroke": "#f1ece424",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "gap": 16,
+                              "padding": [
+                                16,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "a4w8wa",
+                                  "name": "Value Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "aizOz",
+                                  "name": "Value Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Honest communication",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "xwtw5",
+                          "name": "Closing Line",
+                          "fill": "#c9a45c",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Driven by Dedication. Focused on Results.",
+                          "lineHeight": 1.15,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 28,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.56,
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "G75CT",
+              "name": "Service Area Section",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "layout": "vertical",
+              "gap": 64,
+              "padding": [
+                128,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "knuNN",
+                  "name": "Area Body",
+                  "width": "fill_container",
+                  "gap": 96,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "h6zZLI",
+                      "name": "Area Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 32,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rhJxm",
+                          "name": "Section Intro",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "EjUc3",
+                              "name": "Eyebrow",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cxPwJ",
+                                  "name": "Eyebrow Number",
+                                  "fill": "#c9a45c",
+                                  "content": "05",
+                                  "lineHeight": 1.4,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 2.86
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "LpAiu",
+                                  "name": "Eyebrow Rule",
+                                  "width": 40,
+                                  "height": 1,
+                                  "fill": "#8f7440"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "wfwCY",
+                                  "name": "Eyebrow Label",
+                                  "fill": "#b3aa9e",
+                                  "content": "SERVICE AREA",
+                                  "lineHeight": 1.4,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 2.86
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "biVMH",
+                              "name": "Heading",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ERq1u",
+                                  "name": "Heading Line",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "LSqGd",
+                                      "name": "Heading Text",
+                                      "fill": "#f1ece4",
+                                      "content": "Serving South ",
+                                      "lineHeight": 1.05,
+                                      "fontFamily": "Newsreader",
+                                      "fontSize": 64,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": -1.28
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Z6Fian",
+                                      "name": "Heading Text",
+                                      "fill": "#f1ece4",
+                                      "content": "Florida",
+                                      "lineHeight": 1.05,
+                                      "fontFamily": "Newsreader",
+                                      "fontSize": 64,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": -1.28,
+                                      "fontStyle": "italic"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "nbepr",
+                                      "name": "Heading Text",
+                                      "fill": "#f1ece4",
+                                      "content": ".",
+                                      "lineHeight": 1.05,
+                                      "fontFamily": "Newsreader",
+                                      "fontSize": 64,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": -1.28
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RGbNA",
+                          "name": "Hours Row",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "w2m5KP",
+                              "name": "Clock Icon",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "clock-4",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gVMZB",
+                              "name": "Hours Text",
+                              "fill": "#f1ece4",
+                              "content": "Open every day, 9 AM to 5 PM.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gQFZK",
+                          "name": "Secondary Button",
+                          "height": 48,
+                          "cornerRadius": 4,
+                          "stroke": "#6c6963",
+                          "strokeWidth": 1,
+                          "gap": 12,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "br7oJ",
+                              "name": "Button Icon",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "map",
+                              "library": "lucide",
+                              "fill": "#f1ece4"
+                            },
+                            {
+                              "type": "text",
+                              "id": "FBljC",
+                              "name": "Button Label",
+                              "fill": "#f1ece4",
+                              "content": "VIEW ON GOOGLE MAPS",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "owHiU",
+                      "name": "Coastline Drawing",
+                      "clip": true,
+                      "width": 560,
+                      "height": 480,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "Osswr",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Coastline",
+                          "geometry": "M120 0c10 60 30 110 40 170 12 70 40 120 65 180 25 60 45 110 65 170 15 50 30 90 28 140-2 40-18 80-50 110",
+                          "viewBox": [
+                            0,
+                            0,
+                            400,
+                            800
+                          ],
+                          "width": 392,
+                          "height": 480,
+                          "stroke": "#c9a45c",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "path",
+                          "id": "DmCUT",
+                          "x": 26,
+                          "y": 0,
+                          "name": "Contour Line",
+                          "opacity": 0.65,
+                          "geometry": "M120 0c10 60 30 110 40 170 12 70 40 120 65 180 25 60 45 110 65 170 15 50 30 90 28 140-2 40-18 80-50 110",
+                          "viewBox": [
+                            0,
+                            0,
+                            400,
+                            800
+                          ],
+                          "width": 392,
+                          "height": 480,
+                          "stroke": "#8f7440",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "path",
+                          "id": "p9AVn",
+                          "x": 52,
+                          "y": 0,
+                          "name": "Contour Line",
+                          "opacity": 0.4,
+                          "geometry": "M120 0c10 60 30 110 40 170 12 70 40 120 65 180 25 60 45 110 65 170 15 50 30 90 28 140-2 40-18 80-50 110",
+                          "viewBox": [
+                            0,
+                            0,
+                            400,
+                            800
+                          ],
+                          "width": 392,
+                          "height": 480,
+                          "stroke": "#8f7440",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "path",
+                          "id": "zVk2R",
+                          "x": 78,
+                          "y": 0,
+                          "name": "Contour Line",
+                          "opacity": 0.15000000000000002,
+                          "geometry": "M120 0c10 60 30 110 40 170 12 70 40 120 65 180 25 60 45 110 65 170 15 50 30 90 28 140-2 40-18 80-50 110",
+                          "viewBox": [
+                            0,
+                            0,
+                            400,
+                            800
+                          ],
+                          "width": 392,
+                          "height": 480,
+                          "stroke": "#8f7440",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "gjW8n",
+                          "x": 0,
+                          "y": 80,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 560,
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "oPlzg",
+                          "x": 0,
+                          "y": 160,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 560,
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "B1m2lq",
+                          "x": 0,
+                          "y": 240,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 560,
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "bhoJX",
+                          "x": 0,
+                          "y": 320,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 560,
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "VJzA3",
+                          "x": 0,
+                          "y": 400,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 560,
+                          "height": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Pb3rE",
+              "name": "Contact Section",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "layout": "vertical",
+              "gap": 64,
+              "padding": [
+                128,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ChgfF",
+                  "name": "Contact Body",
+                  "width": "fill_container",
+                  "stroke": "#8f7440",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    64,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PSjEB",
+                      "name": "Heading",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Rua6j",
+                          "name": "Heading Line",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "C6idT6",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "Ready to talk about your ",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 80,
+                              "fontWeight": "normal",
+                              "letterSpacing": -1.6
+                            },
+                            {
+                              "type": "text",
+                              "id": "quCBa",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "project",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 80,
+                              "fontWeight": "normal",
+                              "letterSpacing": -1.6,
+                              "fontStyle": "italic"
+                            },
+                            {
+                              "type": "text",
+                              "id": "M00c0H",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "?",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 80,
+                              "fontWeight": "normal",
+                              "letterSpacing": -1.6
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "erbJ4",
+                      "name": "Contact Text",
+                      "fill": "#b3aa9e",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Call for a free estimate.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "g1DL5",
+                      "name": "Contact Actions",
+                      "gap": 40,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ToByz",
+                          "name": "Primary Button",
+                          "height": 48,
+                          "fill": "#c9a45c",
+                          "cornerRadius": 4,
+                          "gap": 12,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "GyLSG",
+                              "name": "Button Icon",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "phone",
+                              "library": "lucide",
+                              "fill": "#14110d"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Vqi9W",
+                              "name": "Button Label",
+                              "fill": "#14110d",
+                              "content": "CALL 772-985-2631",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LRbMB",
+                          "name": "Contact Links",
+                          "gap": 32,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "u0ODqo",
+                              "name": "Text Link",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "v8Afgs",
+                                  "name": "Link Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Instagram",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "iPeKT",
+                                  "name": "Link Arrow",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "arrow-up-right",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Ctdks",
+                              "name": "Text Link",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "r1hFZ",
+                                  "name": "Link Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Google",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "a0KpQ",
+                                  "name": "Link Arrow",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "arrow-up-right",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vFCeo",
+              "name": "Footer",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "stroke": "#f1ece424",
+              "strokeWidth": {
+                "top": 1
+              },
+              "layout": "vertical",
+              "gap": 32,
+              "padding": [
+                48,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qPmIJ",
+                  "name": "Footer Main",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mVk6t",
+                      "name": "Footer Brand",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "AgPEK",
+                          "name": "Footer Name",
+                          "fill": "#f1ece4",
+                          "content": "KNUPP SERVICES LLC",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "letterSpacing": 2.86
+                        },
+                        {
+                          "type": "text",
+                          "id": "y9LpO",
+                          "name": "Footer Slogan",
+                          "fill": "#b3aa9e",
+                          "content": "Driven by Dedication. Focused on Results.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pA9Gi",
+                      "name": "Footer Links",
+                      "gap": 32,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DqzyO",
+                          "name": "Footer Item",
+                          "fill": "#b3aa9e",
+                          "content": "BTR #153118",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nm1s4",
+                          "name": "Footer Item",
+                          "fill": "#f1ece4",
+                          "content": "772-985-2631",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xteks",
+                          "name": "Footer Item",
+                          "fill": "#f1ece4",
+                          "content": "Instagram",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hcN6O",
+                          "name": "Footer Item",
+                          "fill": "#f1ece4",
+                          "content": "Google",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WliYX",
+                  "name": "Preview Notice",
+                  "width": "fill_container",
+                  "stroke": "#f1ece424",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tkDEi",
+                      "name": "Preview Notice Text",
+                      "fill": "#f1ece4",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Preview version — not yet published by Knupp Services.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nzsrA",
+          "x": 1560,
+          "y": 0,
+          "name": "Sections — Mobile 390",
+          "clip": true,
+          "width": 390,
+          "fill": "#14110d",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "yzBpf",
+              "name": "Services Section",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "layout": "vertical",
+              "gap": 48,
+              "padding": [
+                96,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "z5U3k2",
+                  "name": "Section Intro",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rInSw",
+                      "name": "Eyebrow",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "E4ZGA",
+                          "name": "Eyebrow Number",
+                          "fill": "#c9a45c",
+                          "content": "02",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "letterSpacing": 2.86
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Atp3f",
+                          "name": "Eyebrow Rule",
+                          "width": 40,
+                          "height": 1,
+                          "fill": "#8f7440"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dAUqt",
+                          "name": "Eyebrow Label",
+                          "fill": "#b3aa9e",
+                          "content": "SERVICES",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "letterSpacing": 2.86
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "s0Nvl4",
+                      "name": "Heading",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hjy3F",
+                          "name": "Heading Line",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZDhhs",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "What we ",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 36,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.72
+                            },
+                            {
+                              "type": "text",
+                              "id": "TOqam",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "tile",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 36,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.72,
+                              "fontStyle": "italic"
+                            },
+                            {
+                              "type": "text",
+                              "id": "p7xQEy",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": ",",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 36,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.72
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TeFok",
+                          "name": "Heading Line",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TRMDG",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "lay and finish.",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 36,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.72
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Lrc6Q",
+                  "name": "Services List",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "r3bUM",
+                      "name": "Services Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uTkNK",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "gap": 20,
+                          "padding": [
+                            24,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "uQkfW",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "01",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PRKyV",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "UyBnk",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Showers & bathrooms",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Gbwi9",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Walk-in showers, tub surrounds, niches and floors.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QQ4Ym",
+                      "name": "Services Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YdpKQ",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "gap": 20,
+                          "padding": [
+                            24,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qp3LH",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "02",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "aolgk",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "R33EA2",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Kitchen transformations",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "T2nDL",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "New surfaces that change how the room feels.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h9nfH",
+                      "name": "Services Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "eLvJU",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "gap": 20,
+                          "padding": [
+                            24,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "BfTb7",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "03",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "H7RDp6",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "w8Hab",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Tile & marble",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "a8TPX",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Natural stone and tile, cut and set with care.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fVYaJ",
+                      "name": "Services Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BxqgF",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "gap": 20,
+                          "padding": [
+                            24,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Fukii",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "04",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "onhVp",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Haz58",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Flooring",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "TWKGv",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "LVP and tile floors.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Jkkf4",
+                      "name": "Services Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "oDCAx",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "gap": 20,
+                          "padding": [
+                            24,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QqsHJ",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "05",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "k1JVu9",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "AtJAm",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Backsplashes",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "theMo",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "The detail that ties a kitchen together.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GkWmL",
+                      "name": "Services Row",
+                      "width": "fill_container",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OKXwW",
+                          "name": "Service Item",
+                          "width": "fill_container",
+                          "stroke": "#8f7440",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "gap": 20,
+                          "padding": [
+                            24,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TLOpd",
+                              "name": "Service Numeral",
+                              "fill": "#c9a45c",
+                              "content": "06",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XQcr1",
+                              "name": "Service Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "VtBTj",
+                                  "name": "Service Title",
+                                  "fill": "#f1ece4",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Baseboards",
+                                  "lineHeight": 1.15,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 28,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.56
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZzRp0",
+                                  "name": "Service Line",
+                                  "fill": "#b3aa9e",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "The clean finish at the edge of every floor.",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Aa4tj",
+              "name": "Reviews Section",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "layout": "vertical",
+              "gap": 48,
+              "padding": [
+                96,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "As3z5",
+                  "name": "Reviews Top",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "w8lxmG",
+                      "name": "Section Intro",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Rdi8C",
+                          "name": "Eyebrow",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sqdPr",
+                              "name": "Eyebrow Number",
+                              "fill": "#c9a45c",
+                              "content": "03",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            },
+                            {
+                              "type": "frame",
+                              "id": "VnoQb",
+                              "name": "Eyebrow Rule",
+                              "width": 40,
+                              "height": 1,
+                              "fill": "#8f7440"
+                            },
+                            {
+                              "type": "text",
+                              "id": "m5aeG",
+                              "name": "Eyebrow Label",
+                              "fill": "#b3aa9e",
+                              "content": "REVIEWS",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U2S5I9",
+                          "name": "Heading",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "iD40q",
+                              "name": "Heading Line",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hAFVI",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "In ",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 36,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.72
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "IHQ12",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "their",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 36,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.72,
+                                  "fontStyle": "italic"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "MxAy5",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": " words.",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 36,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.72
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Msuhy",
+                      "name": "Reviews Meta",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Je7Ac",
+                          "name": "Reviews Sub",
+                          "fill": "#f1ece4",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Real reviews from Google.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Fw23O",
+                          "name": "Rating Line",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "H7ISGd",
+                              "name": "Rating Value",
+                              "fill": "#c9a45c",
+                              "content": "4.7",
+                              "lineHeight": 1,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "KgUah",
+                              "name": "Rating Label",
+                              "fill": "#b3aa9e",
+                              "content": "ON GOOGLE · 3 REVIEWS",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gEzFH",
+                  "name": "Review Cards",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "N9ZeCa",
+                      "name": "Review Card",
+                      "width": "fill_container",
+                      "fill": "#1d1914",
+                      "cornerRadius": 2,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ewB6m",
+                          "name": "Stars",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "rmxDt",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "FFRXb",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "e4H9jl",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "vqWBP",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "r09eAh",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#6c6963"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "H1ruUV",
+                          "name": "Quote Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OJjNe",
+                              "name": "Review Text",
+                              "fill": "#f1ece4",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "“Knupp Services. They did an awesome job with my kitchen. They did the black splash on the wall. It was beautiful. They worked very clean and efficient. I would recommend them to anyone. Good price too. 🙏”",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "a6hmRI",
+                          "name": "Review Byline",
+                          "width": "fill_container",
+                          "stroke": "#f1ece424",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "a2ioHc",
+                              "name": "Reviewer Name",
+                              "fill": "#f1ece4",
+                              "content": "Natalie Roberts",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "s1uweZ",
+                              "name": "Review Source",
+                              "fill": "#b3aa9e",
+                              "content": "GOOGLE REVIEW · 4 OF 5",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U6Iy2C",
+                      "name": "Review Card",
+                      "width": "fill_container",
+                      "fill": "#1d1914",
+                      "cornerRadius": 2,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QS1Px",
+                          "name": "Stars",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "rOhIt",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "W8L3fu",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "kRBTP",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "Zu3vl",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "Rgr8J",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kpf5R",
+                          "name": "Quote Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KZUxM",
+                              "name": "Review Text",
+                              "fill": "#f1ece4",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "“Knupp Services is a very professional and reliable company. Great communication, very organized, and always focused on doing things the right way. Highly recommend!”",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aIItR",
+                          "name": "Review Byline",
+                          "width": "fill_container",
+                          "stroke": "#f1ece424",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DisbX",
+                              "name": "Reviewer Name",
+                              "fill": "#f1ece4",
+                              "content": "Cheyenne Crum",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZEK6o",
+                              "name": "Review Source",
+                              "fill": "#b3aa9e",
+                              "content": "GOOGLE REVIEW · 5 OF 5",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LGdDg",
+                      "name": "Review Card",
+                      "width": "fill_container",
+                      "fill": "#1d1914",
+                      "cornerRadius": 2,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "eV9V4",
+                          "name": "Stars",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "X64rJ",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "laM4G",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "e8k86",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "XthTz",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "teYws",
+                              "name": "Star",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "star",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dmxvw",
+                          "name": "Quote Body",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "iDEqw",
+                              "name": "Review Text",
+                              "fill": "#f1ece4",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "“Top tier service, handled all the paperwork, very open with communication throughout the process, job was done the same day, would recommend them again for a future job.”",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CzV7q",
+                          "name": "Review Byline",
+                          "width": "fill_container",
+                          "stroke": "#f1ece424",
+                          "strokeWidth": {
+                            "top": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            24,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yl4V0",
+                              "name": "Reviewer Name",
+                              "fill": "#f1ece4",
+                              "content": "Realmysan",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "RcsMy",
+                              "name": "Review Source",
+                              "fill": "#b3aa9e",
+                              "content": "GOOGLE REVIEW · 5 OF 5",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IoWSS",
+                  "name": "Text Link",
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "h6Cqd",
+                      "name": "Link Text",
+                      "fill": "#f1ece4",
+                      "content": "Read all reviews on Google",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "O6pSZ",
+                      "name": "Link Arrow",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "arrow-up-right",
+                      "library": "lucide",
+                      "fill": "#c9a45c"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NCpgS",
+              "name": "About Section",
+              "width": "fill_container",
+              "fill": "#1d1914",
+              "layout": "vertical",
+              "gap": 48,
+              "padding": [
+                96,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Y3sWyU",
+                  "name": "About Body",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "g2ArIr",
+                      "name": "Section Intro",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MXrkz",
+                          "name": "Eyebrow",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yNqMz",
+                              "name": "Eyebrow Number",
+                              "fill": "#c9a45c",
+                              "content": "04",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fCdUe",
+                              "name": "Eyebrow Rule",
+                              "width": 40,
+                              "height": 1,
+                              "fill": "#8f7440"
+                            },
+                            {
+                              "type": "text",
+                              "id": "n6VWK",
+                              "name": "Eyebrow Label",
+                              "fill": "#b3aa9e",
+                              "content": "ABOUT",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GUCiO",
+                          "name": "Heading",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "AiOMf",
+                              "name": "Heading Line",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "A7ht9",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Over ten years of",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 36,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.72
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "r5Tdiy",
+                              "name": "Heading Line",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "J3c4C",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": "attention",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 36,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.72,
+                                  "fontStyle": "italic"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "YaJbF",
+                                  "name": "Heading Text",
+                                  "fill": "#f1ece4",
+                                  "content": " to detail.",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Newsreader",
+                                  "fontSize": 36,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -0.72
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Et62h",
+                      "name": "About Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 40,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Z0TAT",
+                          "name": "About Text",
+                          "fill": "#f1ece4",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Knupp Services is a tile and transformation company serving South Florida. Our work starts long before the first tile is set — with preparation — and ends only when the final detail is right.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EJ8y4",
+                          "name": "Values List",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "zYxtk",
+                              "name": "Value Row",
+                              "width": "fill_container",
+                              "stroke": "#f1ece424",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "gap": 16,
+                              "padding": [
+                                16,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "Uzyie",
+                                  "name": "Value Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "nSmcZ",
+                                  "name": "Value Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Quality craftsmanship",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "g7oDo",
+                              "name": "Value Row",
+                              "width": "fill_container",
+                              "stroke": "#f1ece424",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "gap": 16,
+                              "padding": [
+                                16,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "H80rFD",
+                                  "name": "Value Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "PVooh",
+                                  "name": "Value Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Attention to detail",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "QbcMH",
+                              "name": "Value Row",
+                              "width": "fill_container",
+                              "stroke": "#f1ece424",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "gap": 16,
+                              "padding": [
+                                16,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "HHqCg",
+                                  "name": "Value Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "TEDkB",
+                                  "name": "Value Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Reliable & professional",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IAqYy",
+                              "name": "Value Row",
+                              "width": "fill_container",
+                              "stroke": "#f1ece424",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "gap": 16,
+                              "padding": [
+                                16,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "schck",
+                                  "name": "Value Check",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "pQHOz",
+                                  "name": "Value Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Honest communication",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "MU6RN",
+                          "name": "Closing Line",
+                          "fill": "#c9a45c",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Driven by Dedication. Focused on Results.",
+                          "lineHeight": 1.15,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 28,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.56,
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cd2wa",
+              "name": "Service Area Section",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "layout": "vertical",
+              "gap": 48,
+              "padding": [
+                96,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ejlt7",
+                  "name": "Area Body",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bACPD",
+                      "name": "Area Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 32,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "K87VZ",
+                          "name": "Section Intro",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ZgVex",
+                              "name": "Eyebrow",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "zSJwZ",
+                                  "name": "Eyebrow Number",
+                                  "fill": "#c9a45c",
+                                  "content": "05",
+                                  "lineHeight": 1.4,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 2.86
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "N9ETRc",
+                                  "name": "Eyebrow Rule",
+                                  "width": 40,
+                                  "height": 1,
+                                  "fill": "#8f7440"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "RUuIp",
+                                  "name": "Eyebrow Label",
+                                  "fill": "#b3aa9e",
+                                  "content": "SERVICE AREA",
+                                  "lineHeight": 1.4,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 2.86
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IPIBl",
+                              "name": "Heading",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "yh6kl",
+                                  "name": "Heading Line",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "xjxY7",
+                                      "name": "Heading Text",
+                                      "fill": "#f1ece4",
+                                      "content": "Serving South ",
+                                      "lineHeight": 1.05,
+                                      "fontFamily": "Newsreader",
+                                      "fontSize": 36,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": -0.72
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "QqBMK",
+                                      "name": "Heading Text",
+                                      "fill": "#f1ece4",
+                                      "content": "Florida",
+                                      "lineHeight": 1.05,
+                                      "fontFamily": "Newsreader",
+                                      "fontSize": 36,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": -0.72,
+                                      "fontStyle": "italic"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "w1L5TX",
+                                      "name": "Heading Text",
+                                      "fill": "#f1ece4",
+                                      "content": ".",
+                                      "lineHeight": 1.05,
+                                      "fontFamily": "Newsreader",
+                                      "fontSize": 36,
+                                      "fontWeight": "normal",
+                                      "letterSpacing": -0.72
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q4tFIO",
+                          "name": "Hours Row",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "X1DJt",
+                              "name": "Clock Icon",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "clock-4",
+                              "library": "lucide",
+                              "fill": "#c9a45c"
+                            },
+                            {
+                              "type": "text",
+                              "id": "sWoaC",
+                              "name": "Hours Text",
+                              "fill": "#f1ece4",
+                              "content": "Open every day, 9 AM to 5 PM.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "s40uP",
+                          "name": "Secondary Button",
+                          "height": 48,
+                          "cornerRadius": 4,
+                          "stroke": "#6c6963",
+                          "strokeWidth": 1,
+                          "gap": 12,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "wKN9V",
+                              "name": "Button Icon",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "map",
+                              "library": "lucide",
+                              "fill": "#f1ece4"
+                            },
+                            {
+                              "type": "text",
+                              "id": "UiHnR",
+                              "name": "Button Label",
+                              "fill": "#f1ece4",
+                              "content": "VIEW ON GOOGLE MAPS",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Xr9TO",
+                      "name": "Coastline Drawing",
+                      "clip": true,
+                      "width": 342,
+                      "height": 300,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "eRhJ9",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Coastline",
+                          "geometry": "M120 0c10 60 30 110 40 170 12 70 40 120 65 180 25 60 45 110 65 170 15 50 30 90 28 140-2 40-18 80-50 110",
+                          "viewBox": [
+                            0,
+                            0,
+                            400,
+                            800
+                          ],
+                          "width": 239.39999999999998,
+                          "height": 300,
+                          "stroke": "#c9a45c",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "path",
+                          "id": "h8YZI3",
+                          "x": 16,
+                          "y": 0,
+                          "name": "Contour Line",
+                          "opacity": 0.65,
+                          "geometry": "M120 0c10 60 30 110 40 170 12 70 40 120 65 180 25 60 45 110 65 170 15 50 30 90 28 140-2 40-18 80-50 110",
+                          "viewBox": [
+                            0,
+                            0,
+                            400,
+                            800
+                          ],
+                          "width": 239.39999999999998,
+                          "height": 300,
+                          "stroke": "#8f7440",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "path",
+                          "id": "odGkd",
+                          "x": 32,
+                          "y": 0,
+                          "name": "Contour Line",
+                          "opacity": 0.4,
+                          "geometry": "M120 0c10 60 30 110 40 170 12 70 40 120 65 180 25 60 45 110 65 170 15 50 30 90 28 140-2 40-18 80-50 110",
+                          "viewBox": [
+                            0,
+                            0,
+                            400,
+                            800
+                          ],
+                          "width": 239.39999999999998,
+                          "height": 300,
+                          "stroke": "#8f7440",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "path",
+                          "id": "QImql",
+                          "x": 48,
+                          "y": 0,
+                          "name": "Contour Line",
+                          "opacity": 0.15000000000000002,
+                          "geometry": "M120 0c10 60 30 110 40 170 12 70 40 120 65 180 25 60 45 110 65 170 15 50 30 90 28 140-2 40-18 80-50 110",
+                          "viewBox": [
+                            0,
+                            0,
+                            400,
+                            800
+                          ],
+                          "width": 239.39999999999998,
+                          "height": 300,
+                          "stroke": "#8f7440",
+                          "strokeWidth": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "cbMXl",
+                          "x": 0,
+                          "y": 50,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 342,
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "nFrk2",
+                          "x": 0,
+                          "y": 100,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 342,
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "i4yzN8",
+                          "x": 0,
+                          "y": 150,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 342,
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "CRimf",
+                          "x": 0,
+                          "y": 200,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 342,
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "T1frga",
+                          "x": 0,
+                          "y": 250,
+                          "name": "Latitude Hairline",
+                          "fill": "#f1ece424",
+                          "width": 342,
+                          "height": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nOM6a",
+              "name": "Contact Section",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "layout": "vertical",
+              "gap": 48,
+              "padding": [
+                96,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TDvxP",
+                  "name": "Contact Body",
+                  "width": "fill_container",
+                  "stroke": "#8f7440",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    48,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XhEhR",
+                      "name": "Heading",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Z7FPA",
+                          "name": "Heading Line",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FhYKv",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "Ready to talk about",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.8
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ShsCi",
+                          "name": "Heading Line",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jX5zM",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "your ",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.8
+                            },
+                            {
+                              "type": "text",
+                              "id": "n70Pnz",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "project",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.8,
+                              "fontStyle": "italic"
+                            },
+                            {
+                              "type": "text",
+                              "id": "lhsja",
+                              "name": "Heading Text",
+                              "fill": "#f1ece4",
+                              "content": "?",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Newsreader",
+                              "fontSize": 40,
+                              "fontWeight": "normal",
+                              "letterSpacing": -0.8
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Mh2tI",
+                      "name": "Contact Text",
+                      "fill": "#b3aa9e",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Call for a free estimate.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "P9CD2Z",
+                      "name": "Contact Actions",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "GSJd2",
+                          "name": "Primary Button",
+                          "height": 48,
+                          "fill": "#c9a45c",
+                          "cornerRadius": 4,
+                          "gap": 12,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "qJwWe",
+                              "name": "Button Icon",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "phone",
+                              "library": "lucide",
+                              "fill": "#14110d"
+                            },
+                            {
+                              "type": "text",
+                              "id": "sFbcU",
+                              "name": "Button Label",
+                              "fill": "#14110d",
+                              "content": "CALL 772-985-2631",
+                              "lineHeight": 1.4,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 2.86
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YnAam",
+                          "name": "Contact Links",
+                          "gap": 32,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "OJyaP",
+                              "name": "Text Link",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "QZnpG",
+                                  "name": "Link Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Instagram",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "HL1tr",
+                                  "name": "Link Arrow",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "arrow-up-right",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "e6QXbB",
+                              "name": "Text Link",
+                              "gap": 8,
+                              "padding": [
+                                12,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "TJsZW",
+                                  "name": "Link Text",
+                                  "fill": "#f1ece4",
+                                  "content": "Google",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "500"
+                                },
+                                {
+                                  "type": "icon",
+                                  "id": "Hwt3G",
+                                  "name": "Link Arrow",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "arrow-up-right",
+                                  "library": "lucide",
+                                  "fill": "#c9a45c"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Pg4Ww",
+              "name": "Footer",
+              "width": "fill_container",
+              "fill": "#14110d",
+              "stroke": "#f1ece424",
+              "strokeWidth": {
+                "top": 1
+              },
+              "layout": "vertical",
+              "gap": 32,
+              "padding": [
+                48,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "BnAMr",
+                  "name": "Footer Main",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mkK1q",
+                      "name": "Footer Brand",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yf1hi",
+                          "name": "Footer Name",
+                          "fill": "#f1ece4",
+                          "content": "KNUPP SERVICES LLC",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "letterSpacing": 2.86
+                        },
+                        {
+                          "type": "text",
+                          "id": "ylnQ7",
+                          "name": "Footer Slogan",
+                          "fill": "#b3aa9e",
+                          "content": "Driven by Dedication. Focused on Results.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Newsreader",
+                          "fontSize": 18,
+                          "fontWeight": "normal",
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Gqy8i",
+                      "name": "Footer Links",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "w3Irp",
+                          "name": "Footer Item",
+                          "fill": "#b3aa9e",
+                          "content": "BTR #153118",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Y1M3Br",
+                          "name": "Footer Item",
+                          "fill": "#f1ece4",
+                          "content": "772-985-2631",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UikRS",
+                          "name": "Footer Item",
+                          "fill": "#f1ece4",
+                          "content": "Instagram",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "XeXZR",
+                          "name": "Footer Item",
+                          "fill": "#f1ece4",
+                          "content": "Google",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Bz934",
+                  "name": "Preview Notice",
+                  "width": "fill_container",
+                  "stroke": "#f1ece424",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BS7ZQ",
+                      "name": "Preview Notice Text",
+                      "fill": "#f1ece4",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Preview version — not yet published by Knupp Services.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "28e23a97-8efc-419b-aa01-73cb24cea762"
+}

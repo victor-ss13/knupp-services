@@ -1,0 +1,49 @@
+@use "../../styles/mixins" as *;
+
+.about {
+  padding-block: var(--section-pad); // 96 / 128
+}
+
+// Mobile: 1 coluna (a margem de 48 do SectionHeading separa título e texto).
+// A partir de 1024: 2 colunas iguais, espaço de 96 entre elas
+.body {
+  @include from(lg) {
+    display: grid;
+    // minmax(0, …): a coluna nunca estoura por causa de uma palavra longa
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-96);
+    align-items: start; // as duas colunas começam no mesmo topo
+  }
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-40); // texto → lista
+}
+
+.text {
+  max-width: var(--measure); // linha de no máximo 65 caracteres
+}
+
+.values {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+// Cada valor: check gold + texto, com divisória decorativa embaixo (inclusive na última, como no mockup)
+.value {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  padding-block: var(--space-16);
+  border-bottom: var(--hairline) solid var(--color-line);
+  font-weight: 500;
+}
+
+// Ícone gold (permitido); o texto fica em text
+.check {
+  display: inline-flex;
+  color: var(--color-gold);
+}

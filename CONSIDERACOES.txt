@@ -1,4 +1,0 @@
-Negócio: Serviços de Revestimento e Transformação, renovação e reformas, para um primo que mora em South Florida, estabelecimento real, chamado Knupp Services
-Objetivo principal da página: Apresentar o negócio, um site para apresentar o negócio, galeria de fotos, como entrar em contato, etc
-Já tenho: logo e algumas imagens na pasta "images", além de uma screenshot da bio do instagram com alguns dados | Prazo/restrições: Sem prazo ou restrições, vou fazer o site e mostrar ao meu primo depois. Ele nem sabe que estou fazendo
-Comece pela Fase 0 e não reaproveite paleta, seções ou layout do EverRoof.

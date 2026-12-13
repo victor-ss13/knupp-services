@@ -1,0 +1,18 @@
+// Dados do negócio (não são traduções). Parecido com um environment.ts do
+// Angular, mas versionado: o telefone é público, não é segredo.
+export const site = {
+  phone: {
+    display: "772-985-2631", // como aparece na tela
+    href: "tel:+17729852631", // formato E.164: +1 (EUA) + número sem traços
+  },
+  instagram: {
+    handle: "@knuppservices",
+    href: "https://www.instagram.com/knuppservices/",
+  },
+  google: {
+    href: "https://www.google.com/maps/place/Knupp+Services/@26.873965,-80.4301795,9z/data=!3m1!4b1!4m6!3m5!1s0xa006344799546251:0x9b4aa070f1dc9977!8m2!3d26.873965!4d-80.4301795!16s%2Fg%2F11z_sshh7k",
+  },
+  // Dados legais, exibidos no rodapé (não são traduzidos)
+  legalName: "Knupp Services LLC",
+  btr: "BTR #153118", // Business Tax Receipt: registro local, não é licença de obra
+} as const; // "as const": tudo vira readonly e os tipos ficam literais

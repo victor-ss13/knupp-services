@@ -1,0 +1,53 @@
+@use "../styles/mixins" as *;
+
+// Fundo sólido (o bg do body), ocupando a tela
+.main {
+  display: flex;
+  align-items: center; // bloco centrado na vertical, texto à esquerda
+  min-height: 100svh;
+  padding-top: calc(var(--header-h) + var(--space-48)); // nunca sob o header fixo
+  padding-bottom: var(--space-48);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+
+  // o <em> do título herda a Newsreader e só fica itálico
+  em {
+    font-style: italic;
+  }
+
+  @include from(lg) {
+    gap: var(--space-24);
+  }
+}
+
+.text {
+  max-width: var(--measure);
+  color: var(--color-muted); // permitido: fundo sólido
+}
+
+.actions {
+  display: flex;
+  flex-direction: column; // mobile: empilhados, largura total
+  gap: var(--space-12);
+  padding-top: var(--space-8);
+
+  @include from(md) {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+// Fora de foto a borda é line-strong (DESIGN.md)
+.secondary {
+  @include button;
+  border: var(--hairline) solid var(--color-line-strong);
+  color: var(--color-text);
+
+  &:hover {
+    border-color: var(--color-gold);
+  }
+}

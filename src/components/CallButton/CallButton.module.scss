@@ -1,0 +1,11 @@
+@use "../../styles/mixins" as *;
+
+.button {
+  @include button;
+  background: var(--color-gold);
+  color: var(--color-bg);
+
+  &:hover {
+    background: var(--color-gold-soft);
+  }
+}

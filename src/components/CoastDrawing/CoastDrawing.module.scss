@@ -1,0 +1,22 @@
+.drawing {
+  display: block; // SVG é inline por padrão: sem isso sobra um vão embaixo
+  width: 100%;
+  max-width: 560px; // medida do desenho no mockup; sem isso ele incha no tablet
+  height: auto; // a altura vem da proporção do viewBox (560×480)
+}
+
+// Traço de 1px que não engorda quando o desenho escala (non-scaling-stroke)
+.coast,
+.latitude {
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.coast {
+  stroke: var(--color-gold);
+  stroke-linejoin: round; // cantos suaves na costa simplificada
+}
+
+.latitude {
+  stroke: var(--color-line);
+}

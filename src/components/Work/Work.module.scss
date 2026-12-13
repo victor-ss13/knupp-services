@@ -1,0 +1,357 @@
+@use "../../styles/mixins" as *;
+
+.work {
+  padding-block: var(--section-pad); // 96 / 128 (DESIGN.md)
+}
+
+.intro {
+  max-width: var(--measure);
+  color: var(--color-muted); // permitido: fundo sólido
+}
+
+// Mobile/tablet: 2 colunas; a 1ª foto ocupa a linha inteira
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include from(lg) {
+    // 10 colunas: linha 1 = 6 + 4 / linha 2 = 3 + 4 + 3 (proporções do mockup)
+    grid-template-columns: repeat(10, 1fr);
+    gap: var(--space-16);
+  }
+}
+
+// Mobile: cada foto na proporção natural (4:3 e 3:4), sem corte
+.item {
+  aspect-ratio: 3 / 4;
+
+  &:nth-child(1) {
+    grid-column: 1 / -1;
+    aspect-ratio: 4 / 3;
+  }
+
+  @include from(lg) {
+    // Só uma foto por linha define a altura; as outras esticam até ela
+    aspect-ratio: auto;
+
+    &:nth-child(1) {
+      grid-column: span 6;
+      aspect-ratio: 3 / 2;
+    }
+
+    &:nth-child(2) {
+      grid-column: span 4;
+    }
+
+    &:nth-child(3),
+    &:nth-child(5) {
+      grid-column: span 3;
+    }
+
+    &:nth-child(4) {
+      grid-column: span 4;
+      aspect-ratio: 5 / 4;
+    }
+  }
+}
+
+.figure {
+  position: relative;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface); // cor enquanto a foto carrega
+}
+
+// Fora do fluxo: a foto só preenche a moldura e não influencia a altura da linha
+// (quem define a altura é o aspect-ratio do .item)
+.photo {
+  position: absolute; // o .figure já é position: relative
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+// Legenda: só o tipo de obra, no canto inferior esquerdo
+.chip {
+  @include label;
+  position: absolute;
+  bottom: var(--space-12);
+  left: var(--space-12);
+  padding: var(--space-8) var(--space-12);
+  border-radius: var(--radius-sm);
+  background: var(--color-chip); // opção sólida do DESIGN.md
+  color: var(--color-text);
+  pointer-events: none;
+}
+
+// Mobile: botão na largura toda e link embaixo. A partir de 768: lado a lado
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  margin-top: var(--space-40); // mesmo ritmo de título → fotos
+
+  @include from(md) {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-24);
+  }
+
+  @include from(lg) {
+    margin-top: var(--space-64);
+  }
+}
+
+.instagram {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--space-48);
+  align-self: flex-start; // no mobile o link não estica até a largura toda
+  color: var(--color-text);
+  text-underline-offset: 4px;
+  transition: color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    color: var(--color-gold-soft);
+  }
+}
+
+// Entrada: fotos da mesma linha entram com 80ms de intervalo
+.item[data-reveal-state="visible"] {
+  // Abaixo de 1024 (2 colunas): só a foto da direita espera
+  &:nth-child(3),
+  &:nth-child(5) {
+    transition-delay: var(--stagger);
+  }
+
+  // A partir de 1024: linha 1 = fotos 1 e 2; linha 2 = fotos 3, 4 e 5
+  @include from(lg) {
+    &:nth-child(3) {
+      transition-delay: 0s;
+    }
+
+    &:nth-child(2),
+    &:nth-child(4) {
+      transition-delay: var(--stagger);
+    }
+
+    &:nth-child(5) {
+      transition-delay: calc(var(--stagger) * 2);
+    }
+  }
+}
+
+// Hover: zoom leve na foto. Só para quem tem mouse e não pediu menos movimento
+@include motion-ok {
+  @media (hover: hover) {
+    .photo {
+      transition: transform var(--duration-base) var(--ease-emphasis);
+    }
+
+    .figure:hover .photo {
+      transform: scale(1.02); // o overflow: hidden do .figure corta a sobra
+    }
+  }
+}
+
+// Botão que cobre a foto inteira
+.zoom {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: none; // o anel vai para o .figure (abaixo), que não é cortado
+  }
+}
+
+.figure:has(.zoom:focus-visible) {
+  outline: var(--focus-width) solid var(--color-gold-soft);
+  outline-offset: var(--focus-offset);
+}
+
+// Lightbox: ocupa a tela toda
+.lightbox {
+  position: fixed; // continua cobrindo a tela durante o fade de saída
+  inset: 0;
+  z-index: 100; // acima do header
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-16);
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: var(--space-16);
+  border: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  touch-action: pan-y pinch-zoom; // o arrasto horizontal fica para o nosso código
+
+  // display só quando aberto, senão o diálogo fechado aparece
+  &[open] {
+    display: flex;
+  }
+}
+
+.large {
+  width: auto;
+  max-height: calc(100dvh - var(--space-96) * 2); // sobra para o X e as setas
+
+  @include from(lg) {
+    max-width: calc(100% - var(--space-64) * 2); // não passa por baixo das setas
+  }
+}
+
+.caption {
+  @include label;
+}
+
+.counter {
+  color: var(--color-muted); // permitido: fundo sólido
+  font-variant-numeric: tabular-nums; // todos os números com a mesma largura
+}
+
+// Botões do lightbox: mesmo estilo do botão secundário
+.control {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--space-48);
+  height: var(--space-48);
+  padding: 0;
+  border: var(--hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease-out);
+
+  @media (hover: hover) {
+    &:hover {
+      border-color: var(--color-gold);
+    }
+  }
+}
+
+.close {
+  position: absolute;
+  top: var(--space-16);
+  right: var(--space-16);
+}
+
+// Mobile: seta, contador, seta, presos no rodapé (não mudam de lugar entre fotos)
+.nav {
+  position: absolute;
+  bottom: var(--space-16);
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-24);
+}
+
+// Desktop: as setas saem da linha e vão para as laterais
+@include from(lg) {
+  // No desktop o contador volta para baixo da legenda
+  .nav {
+    position: static;
+  }
+
+  .previous,
+  .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .previous {
+    left: var(--space-16);
+  }
+
+  .next {
+    right: var(--space-16);
+  }
+}
+
+// Celular deitado: a foto usa a altura toda e o resto vai para as laterais
+@media (orientation: landscape) and (max-height: 500px) {
+  .lightbox {
+    gap: 0;
+  }
+
+  .large {
+    max-width: calc(100% - var(--space-96) * 2); // sobra para setas e textos
+    max-height: calc(100dvh - var(--space-32)); // só o padding do diálogo
+  }
+
+  // Legenda no canto de cima, contador no canto de baixo
+  .caption,
+  .counter {
+    position: absolute;
+    left: var(--space-16);
+    display: flex;
+    align-items: center;
+    min-height: var(--space-48);
+  }
+
+  .caption {
+    top: var(--space-16);
+  }
+
+  .counter {
+    bottom: var(--space-16);
+  }
+
+  .nav {
+    position: static;
+  }
+
+  .previous,
+  .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .previous {
+    left: var(--space-16);
+  }
+
+  .next {
+    right: var(--space-16);
+  }
+}
+
+// Fade ao abrir e fechar
+@include motion-ok {
+  .lightbox {
+    opacity: 0; // estado fechado: é para onde o fade de saída vai
+    transition:
+      opacity var(--duration-fast) var(--ease-out),
+      overlay var(--duration-fast) allow-discrete,
+      display var(--duration-fast) allow-discrete; // segura o diálogo até o fade acabar
+
+    &[open] {
+      opacity: 1;
+
+      // De onde o fade de entrada começa
+      @starting-style {
+        opacity: 0;
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+@use "../../styles/mixins" as *;
+
+.area {
+  padding-block: var(--section-pad); // 96 / 128
+}
+
+// Mobile: 1 coluna, texto e depois o desenho, com 48 entre eles.
+// A partir de 1024: 2 colunas iguais, 96 entre elas, alinhadas pelo centro
+.body {
+  display: grid;
+  gap: var(--space-48);
+
+  @include from(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); // minmax(0, …): a coluna nunca estoura
+    column-gap: var(--space-96);
+    align-items: center;
+  }
+}
+
+// O SectionHeading já deixa 48/64 abaixo do título; aqui só o ritmo horário → botão
+.hours {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-bottom: var(--space-32);
+}
+
+// Ícone gold (permitido); o texto fica em text
+.clock {
+  display: inline-flex;
+  color: var(--color-gold);
+}
+
+// Botão secundário do DESIGN.md: borda line-strong, texto em text, borda gold no hover
+.maps {
+  @include button;
+  border: var(--hairline) solid var(--color-line-strong);
+  color: var(--color-text);
+
+  &:hover {
+    border-color: var(--color-gold);
+  }
+}

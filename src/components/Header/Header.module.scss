@@ -1,0 +1,89 @@
+@use "../../styles/mixins" as *;
+
+// Fixo no topo nas duas larguras (DESIGN.md: telefone sempre visível)
+.header {
+  position: fixed;
+  inset: 0 0 auto; // top 0, left 0, right 0
+  z-index: 50; // abaixo do skip link (100)
+  height: var(--header-h);
+  background: var(--color-header);
+  border-bottom: var(--hairline) solid var(--color-line);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  height: 100%;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-12);
+  min-width: 0; // deixa a marca quebrar em 2 linhas numa tela de 320px
+  min-height: var(--space-48);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+// Marca "K": 40px de altura no mobile, 48px a partir de 768. A largura segue a proporção
+.mark {
+  flex: none;
+  width: auto;
+  height: var(--space-40);
+  aspect-ratio: 1870 / 1345; // a mesma do viewBox
+  color: var(--color-gold);
+
+  @include from(md) {
+    height: var(--space-48);
+  }
+}
+
+.wordmark {
+  @include label;
+}
+
+// Número por extenso: escondido no mobile
+.phone {
+  display: none;
+  align-items: center;
+  min-height: var(--space-48);
+  color: var(--color-text);
+  font-weight: 600; // os 18px vêm do body
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    color: var(--color-gold-soft);
+  }
+
+  @include from(md) {
+    display: inline-flex;
+  }
+}
+
+// Botão "Call": só no mobile
+.call {
+  @include label;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: var(--space-48);
+  padding-inline: var(--space-16);
+  border-radius: var(--radius-md);
+  background: var(--color-gold);
+  color: var(--color-bg); // 8,0:1 sobre gold
+  text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    background: var(--color-gold-soft);
+  }
+
+  @include from(md) {
+    display: none;
+  }
+}

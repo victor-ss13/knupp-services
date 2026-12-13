@@ -1,0 +1,4 @@
+*.md
+design/
+.claude/
+package-lock.json
