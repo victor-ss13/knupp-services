@@ -22,8 +22,13 @@ Items marked **TO CONFIRM** are not verified yet.
 - Brand mark (`src/components/BrandMark.tsx`, `src/app/icon.svg`, `src/app/apple-icon.png`): vector redraw made by Claude from the Knupp seal used on the company's Instagram. The favicon is a simplified variant. The owner has not approved it yet (TO CONFIRM).
 
 ## AI-generated material
-- The Instagram artwork made with AI is not used as a site photo.
+- `images/` (kept locally, not tracked): the company's Instagram artwork and flyer (`Gemini_*.jpeg`, `image-1.jpeg`) and the seal (`knupp-logo.png`). Their C2PA metadata declares AI generation. None of these files is used as a site image.
 - Site images that have gone through AI will be listed here.
+
+## Copy sources
+- Phone and opening hours: Google Business profile (collected 2026-12-10). Hours **TO CONFIRM**.
+- Services, "Free estimates", "Over 10 years", values and slogan: the company's public Instagram bio, posts and flyers. **TO CONFIRM** with the owner.
+- Reviews: the 3 Google reviews, original text.
 
 ## Mockups
 `design/` was generated with pen.dev. It is a composition reference; nothing was copied from other sites.
