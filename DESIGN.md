@@ -135,7 +135,7 @@ Only real Knupp photos from images/work (processed copies produced by the image 
 | Section entrance | fade + 12px rise | 500ms | cubic-bezier(0.22, 1, 0.36, 1) |
 | Gallery tile entrance | fade per tile as it enters, 80ms between tiles of the same row | 500ms | ease-out |
 | Button hover | color change | 200ms | ease-out |
-| Gallery tile hover | image scale 1.02 | 400ms | same |
+| Gallery tile hover | image scale 1.02 | 400ms | cubic-bezier(0.22, 1, 0.36, 1) |
 | Lightbox open/close | fade | 200ms | ease-out |
 Rules: all motion respects prefers-reduced-motion (no movement, instant); never hide or delay the hero photo or the phone number (the LCP image never starts at opacity 0); content with animated entrance must show without JavaScript.
 
