@@ -122,7 +122,7 @@ export function Gallery({ photos, labels }: GalleryProps) {
           alt={current.alt}
           loading="lazy" // com o diálogo fechado, não baixa
         />
-        <p>{current.caption}</p>
+        <p className={styles.caption}>{current.caption}</p>
         <div className={styles.nav}>
           <button
             type="button"
@@ -133,7 +133,7 @@ export function Gallery({ photos, labels }: GalleryProps) {
             <ChevronLeftIcon />
           </button>
           {/* aria-live: o leitor de tela anuncia a troca de foto */}
-          <p aria-live="polite">
+          <p className={styles.counter} aria-live="polite">
             {index + 1} / {photos.length}
             <span className="sr-only">: {current.alt}</span>
           </p>

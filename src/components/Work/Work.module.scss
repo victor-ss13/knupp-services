@@ -181,8 +181,15 @@
   outline-offset: var(--focus-offset);
 }
 
-// Lightbox: ocupa a tela toda (acabamento no passo 6)
+// Lightbox: ocupa a tela toda
 .lightbox {
+  position: fixed; // continua cobrindo a tela durante o fade de saída
+  inset: 0;
+  z-index: 100; // acima do header
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-16);
   width: 100%;
   max-width: none;
   height: 100%;
@@ -197,10 +204,6 @@
   // display só quando aberto, senão o diálogo fechado aparece
   &[open] {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-16);
   }
 }
 
@@ -213,7 +216,16 @@
   }
 }
 
-// Botões do lightbox: X, anterior e próxima
+.caption {
+  @include label;
+}
+
+.counter {
+  color: var(--color-muted); // permitido: fundo sólido
+  font-variant-numeric: tabular-nums; // todos os números com a mesma largura
+}
+
+// Botões do lightbox: mesmo estilo do botão secundário
 .control {
   display: grid;
   place-items: center;
@@ -226,6 +238,13 @@
   background: transparent;
   color: var(--color-text);
   cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease-out);
+
+  @media (hover: hover) {
+    &:hover {
+      border-color: var(--color-gold);
+    }
+  }
 }
 
 .close {
@@ -248,7 +267,6 @@
 
 // Desktop: as setas saem da linha e vão para as laterais
 @include from(lg) {
-
   // No desktop o contador volta para baixo da legenda
   .nav {
     position: static;
@@ -267,5 +285,25 @@
 
   .next {
     right: var(--space-16);
+  }
+}
+
+// Fade ao abrir e fechar
+@include motion-ok {
+  .lightbox {
+    opacity: 0; // estado fechado: é para onde o fade de saída vai
+    transition:
+      opacity var(--duration-fast) var(--ease-out),
+      overlay var(--duration-fast) allow-discrete,
+      display var(--duration-fast) allow-discrete; // segura o diálogo até o fade acabar
+
+    &[open] {
+      opacity: 1;
+
+      // De onde o fade de entrada começa
+      @starting-style {
+        opacity: 0;
+      }
+    }
   }
 }
