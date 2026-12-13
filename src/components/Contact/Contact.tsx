@@ -2,14 +2,12 @@ import { ArrowUpRightIcon } from "@/components/ArrowUpRightIcon";
 import { CallButton } from "@/components/CallButton/CallButton";
 import { ExternalLink } from "@/components/ExternalLink";
 import { site } from "@/config/site";
-import { en } from "@/i18n/en";
+import type { Dictionary } from "@/i18n/en";
 import styles from "./Contact.module.scss";
 
 // Seção final: chamada para ligar + Instagram e Google. Sem eyebrow numerado.
 // Server Component: só HTML e CSS.
-export function Contact() {
-  const t = en.contact;
-
+export function Contact({ t, common }: { t: Dictionary["contact"]; common: Dictionary["common"] }) {
   return (
     <section id="contact" className={styles.contact} aria-labelledby="contact-title">
       <div className="container">
@@ -25,11 +23,15 @@ export function Contact() {
           </p>
 
           <div className={styles.actions}>
-            <CallButton />
+            <CallButton label={common.call} />
 
             <ul className={styles.links}>
               <li>
-                <ExternalLink className={styles.link} href={site.instagram.href}>
+                <ExternalLink
+                  className={styles.link}
+                  href={site.instagram.href}
+                  newTabLabel={common.newTab}
+                >
                   {t.instagram}
                   <span className={styles.arrow}>
                     <ArrowUpRightIcon />
@@ -37,7 +39,11 @@ export function Contact() {
                 </ExternalLink>
               </li>
               <li>
-                <ExternalLink className={styles.link} href={site.google.href}>
+                <ExternalLink
+                  className={styles.link}
+                  href={site.google.href}
+                  newTabLabel={common.newTab}
+                >
                   {t.google}
                   <span className={styles.arrow}>
                     <ArrowUpRightIcon />

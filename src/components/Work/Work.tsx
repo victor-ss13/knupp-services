@@ -1,15 +1,14 @@
 import { SectionHeading } from "@/components/SectionHeading/SectionHeading";
 import { site } from "@/config/site";
 import { workPhotos } from "@/data/work";
-import { en } from "@/i18n/en";
+import type { Dictionary } from "@/i18n/en";
 import styles from "./Work.module.scss";
 import { CallButton } from "@/components/CallButton/CallButton";
 import { ExternalLink } from "@/components/ExternalLink";
 import { Gallery } from "@/components/Work/Gallery";
 
 // Seção "01 — The work". Server Component: só HTML e CSS.
-export function Work() {
-  const t = en.work; // atalho para os textos desta seção
+export function Work({ t, common }: { t: Dictionary["work"]; common: Dictionary["common"] }) {
   // Junta cada foto com seus textos (alt e caption) antes de passar ao client
   const photos = workPhotos.map((photo) => ({ ...photo, ...t.photos[photo.key] }));
 
@@ -33,8 +32,12 @@ export function Work() {
 
         {/* Logo depois de ver as obras: ligar (principal) ou ver mais no Instagram */}
         <div className={styles.actions}>
-          <CallButton />
-          <ExternalLink className={styles.instagram} href={site.instagram.href}>
+          <CallButton label={common.call} />
+          <ExternalLink
+            className={styles.instagram}
+            href={site.instagram.href}
+            newTabLabel={common.newTab}
+          >
             {t.instagramLink}
           </ExternalLink>
         </div>

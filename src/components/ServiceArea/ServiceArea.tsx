@@ -4,12 +4,16 @@ import { ExternalLink } from "@/components/ExternalLink";
 import { MapIcon } from "@/components/MapIcon";
 import { SectionHeading } from "@/components/SectionHeading/SectionHeading";
 import { site } from "@/config/site";
-import { en } from "@/i18n/en";
+import type { Dictionary } from "@/i18n/en";
 import styles from "./ServiceArea.module.scss";
 
-export function ServiceArea() {
-  const t = en.serviceArea;
-
+export function ServiceArea({
+  t,
+  common,
+}: {
+  t: Dictionary["serviceArea"];
+  common: Dictionary["common"];
+}) {
   return (
     <section id="service-area" className={styles.area} aria-labelledby="service-area-title">
       <div className="container">
@@ -32,7 +36,11 @@ export function ServiceArea() {
                 {t.hours}
               </p>
 
-              <ExternalLink className={styles.maps} href={site.google.href}>
+              <ExternalLink
+                className={styles.maps}
+                href={site.google.href}
+                newTabLabel={common.newTab}
+              >
                 <MapIcon />
                 {t.mapsLink}
               </ExternalLink>

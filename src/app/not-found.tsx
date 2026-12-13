@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <>
-      <Header homeHref="/" />
+      <Header t={en.header} homeHref="/" />
       <main id="main" className={styles.main}>
         <div className={`container ${styles.content}`}>
           <h1>
@@ -24,7 +24,7 @@ export default function NotFound() {
           <p className={styles.text}>{en.notFound.text}</p>
 
           <div className={styles.actions}>
-            <CallButton />
+            <CallButton label={en.common.call} />
             {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- o <Link> aqui mandaria JavaScript também para a home */}
             <a className={styles.secondary} href="/">
               {en.notFound.home}

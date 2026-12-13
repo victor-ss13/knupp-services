@@ -3,7 +3,7 @@ import { SectionHeading } from "@/components/SectionHeading/SectionHeading";
 import { StarIcon } from "@/components/StarIcon";
 import { site } from "@/config/site";
 import { reviews, reviewsSummary } from "@/data/reviews";
-import { en } from "@/i18n/en";
+import type { Dictionary } from "@/i18n/en";
 import styles from "./Reviews.module.scss";
 import { ExternalLink } from "@/components/ExternalLink";
 
@@ -11,9 +11,7 @@ import { ExternalLink } from "@/components/ExternalLink";
 const STARS = [1, 2, 3, 4, 5] as const;
 
 // Seção "03 — Reviews". Server Component: só HTML e CSS, nenhum JavaScript no navegador.
-export function Reviews() {
-  const t = en.reviews;
-
+export function Reviews({ t, common }: { t: Dictionary["reviews"]; common: Dictionary["common"] }) {
   return (
     <section id="reviews" className={styles.reviews} aria-labelledby="reviews-title">
       <div className="container">
@@ -67,7 +65,7 @@ export function Reviews() {
         </ul>
 
         <div data-reveal>
-          <ExternalLink className={styles.link} href={site.google.href}>
+          <ExternalLink className={styles.link} href={site.google.href} newTabLabel={common.newTab}>
             {t.readAll}
             <span className={styles.arrow}>
               <ArrowUpRightIcon />

@@ -149,4 +149,7 @@ export const en = {
     text: "The link may be old or mistyped. Head back to the home page or give us a call.",
     home: "Back to home",
   },
-} as const;
+};
+
+// Formato de todo dicionário: se faltar uma chave em outro idioma, o build quebra
+export type Dictionary = typeof en;

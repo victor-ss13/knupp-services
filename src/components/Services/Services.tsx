@@ -1,14 +1,12 @@
 import { SectionHeading } from "@/components/SectionHeading/SectionHeading";
-import { en } from "@/i18n/en";
+import type { Dictionary } from "@/i18n/en";
 import styles from "./Services.module.scss";
 
 // "01", "02"...: o número vem da posição na lista
 const numeral = (index: number) => String(index + 1).padStart(2, "0");
 
 // Seção "02 — Services". Server Component.
-export function Services() {
-  const t = en.services;
-
+export function Services({ t }: { t: Dictionary["services"] }) {
   return (
     <section id="services" className={styles.services} aria-labelledby="services-title">
       <div className="container">
