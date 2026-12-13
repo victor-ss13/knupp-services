@@ -7,6 +7,7 @@ export const en = {
   },
   a11y: {
     skipToContent: "Skip to content",
+    language: "Language", // nome do seletor para leitor de tela
   },
   common: {
     call: "Call",

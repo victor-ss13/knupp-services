@@ -1,6 +1,7 @@
 import { PhoneIcon } from "@/components/PhoneIcon";
 import { site } from "@/config/site";
 import type { Dictionary } from "@/i18n/en";
+import type { ReactNode } from "react";
 import styles from "./Header.module.scss";
 import { BrandMark } from "@/components/BrandMark";
 
@@ -9,9 +10,10 @@ import { BrandMark } from "@/components/BrandMark";
 type HeaderProps = {
   t: Dictionary["header"];
   homeHref?: string;
+  children?: ReactNode; // o seletor de idioma (a 404 não tem)
 };
 
-export function Header({ t, homeHref = "#top" }: HeaderProps) {
+export function Header({ t, homeHref = "#top", children }: HeaderProps) {
   return (
     <header className={styles.header}>
       {/* "container" é a classe global; styles.inner é só deste módulo */}
@@ -24,21 +26,25 @@ export function Header({ t, homeHref = "#top" }: HeaderProps) {
           <span className={styles.wordmark}>{t.brand}</span>
         </a>
 
-        {/* A partir de 768px: o número por extenso */}
-        <a className={styles.phone} href={site.phone.href}>
-          {site.phone.display}
-        </a>
+        <div className={styles.actions}>
+          {children}
 
-        {/* Abaixo de 768px: botão "Call". O aria-label começa pelo texto visível
-            e acrescenta o número (WCAG 2.5.3: o nome acessível contém o rótulo) */}
-        <a
-          className={styles.call}
-          href={site.phone.href}
-          aria-label={`${t.call} ${site.phone.display}`}
-        >
-          <PhoneIcon />
-          {t.call}
-        </a>
+          {/* A partir de 768px: o número por extenso */}
+          <a className={styles.phone} href={site.phone.href}>
+            {site.phone.display}
+          </a>
+
+          {/* Abaixo de 768px: botão "Call". O aria-label começa pelo texto visível
+              e acrescenta o número (WCAG 2.5.3: o nome acessível contém o rótulo) */}
+          <a
+            className={styles.call}
+            href={site.phone.href}
+            aria-label={`${t.call} ${site.phone.display}`}
+          >
+            <PhoneIcon />
+            {t.call}
+          </a>
+        </div>
       </div>
     </header>
   );

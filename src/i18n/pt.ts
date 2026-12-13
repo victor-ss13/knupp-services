@@ -9,6 +9,7 @@ export const pt: Dictionary = {
   },
   a11y: {
     skipToContent: "Ir para o conteúdo",
+    language: "Idioma", // nome do seletor para leitor de tela
   },
   common: {
     call: "Ligar",
