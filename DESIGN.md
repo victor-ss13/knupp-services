@@ -123,7 +123,6 @@ Radius: 2px images/cards, 4px buttons. No pills.
 - Gallery tile: sharp 2px corners, bottom-left chip with job type only (e.g. SHOWER).
 - Chip: background bg at 85% or #2a251e.
 - Hero: full-bleed photo; veil from rgba(20,17,13,0.70) at top to bg at the bottom; text lower-left.
-- Grid texture: ~96px cells at 4% opacity, hero only.
 - Keyboard focus: every interactive element uses :focus-visible with a 2px outline in gold-soft (#d4b676) and 3px offset, including over photos.
 
 ## Imagery
