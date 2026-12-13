@@ -12,7 +12,9 @@ export function Footer({ t, common }: { t: Dictionary["footer"]; common: Diction
           <div className={styles.brand}>
             {/* Maiúsculas via CSS */}
             <p className={styles.name}>{site.legalName}</p>
-            <p className={styles.slogan}>{t.slogan}</p>
+            <p className={styles.slogan} lang="en">
+              {t.slogan}
+            </p>
           </div>
 
           <ul className={styles.items}>

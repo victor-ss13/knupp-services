@@ -1,18 +1,20 @@
 import type { Metadata } from "next";
 import { CallButton } from "@/components/CallButton/CallButton";
 import { Header } from "@/components/Header/Header";
+import { RootDocument } from "@/components/RootDocument";
 import { en } from "@/i18n/en";
-import styles from "./not-found.module.scss";
+import styles from "./global-not-found.module.scss";
 
-// Troca só o título; o resto da metadata vem do layout
 export const metadata: Metadata = {
   title: en.notFound.metaTitle,
+  robots: { index: false, follow: false },
 };
 
-// Vira o out/404.html no build. Server Component, como a home.
-export default function NotFound() {
+// Vira o out/404.html no build. Com um root layout por idioma, a 404 não usa layout
+// nenhum: monta o próprio <html>. Server Component, como a home.
+export default function GlobalNotFound() {
   return (
-    <>
+    <RootDocument lang="en" skipLabel={en.a11y.skipToContent}>
       <Header t={en.header} homeHref="/" />
       <main id="main" className={styles.main}>
         <div className={`container ${styles.content}`}>
@@ -32,6 +34,6 @@ export default function NotFound() {
           </div>
         </div>
       </main>
-    </>
+    </RootDocument>
   );
 }

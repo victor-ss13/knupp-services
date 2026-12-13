@@ -98,6 +98,8 @@ export const en = {
     source: "Google review", // rodapé do cartão: "GOOGLE REVIEW · 4 OF 5"
     outOf: "of", // montado no componente: `${rating} ${outOf} 5`
     readAll: "Read all reviews on Google",
+    originalNote: "", // só PT e ES avisam que as avaliações estão no original em inglês
+    decimalSeparator: ".", // usado na nota "4.7"
   },
   about: {
     number: "04",

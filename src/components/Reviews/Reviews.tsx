@@ -26,8 +26,11 @@ export function Reviews({ t, common }: { t: Dictionary["reviews"]; common: Dicti
           {/* children (como <ng-content>): frase + nota agregada, abaixo do título */}
           <div className={styles.meta}>
             <p>{t.intro}</p>
+            {t.originalNote && <p>{t.originalNote}</p>}
             <p className={styles.rating}>
-              <span className={styles.score}>{reviewsSummary.score}</span>
+              <span className={styles.score}>
+                {reviewsSummary.score.replace(".", t.decimalSeparator)}
+              </span>
               <span className={styles.ratingLabel}>
                 {`${t.ratingSource} · ${reviewsSummary.count} ${t.ratingCount}`}
               </span>
@@ -49,7 +52,7 @@ export function Reviews({ t, common }: { t: Dictionary["reviews"]; common: Dicti
                 </span>
 
                 {/* Texto exatamente como no Google; as aspas vêm do CSS */}
-                <blockquote className={styles.quote}>
+                <blockquote className={styles.quote} lang="en">
                   <p>{review.text}</p>
                 </blockquote>
 
