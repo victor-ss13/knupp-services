@@ -88,6 +88,7 @@
   border-radius: var(--radius-sm);
   background: var(--color-chip); // opção sólida do DESIGN.md
   color: var(--color-text);
+  pointer-events: none;
 }
 
 // Mobile: botão na largura toda e link embaixo. A partir de 768: lado a lado
@@ -124,6 +125,7 @@
 
 // Entrada: fotos da mesma linha entram com 80ms de intervalo
 .item[data-reveal-state="visible"] {
+
   // Abaixo de 1024 (2 colunas): só a foto da direita espera
   &:nth-child(3),
   &:nth-child(5) {
@@ -158,4 +160,66 @@
       transform: scale(1.02); // o overflow: hidden do .figure corta a sobra
     }
   }
+}
+
+// Botão que cobre a foto inteira
+.zoom {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: none; // o anel vai para o .figure (abaixo), que não é cortado
+  }
+}
+
+.figure:has(.zoom:focus-visible) {
+  outline: var(--focus-width) solid var(--color-gold-soft);
+  outline-offset: var(--focus-offset);
+}
+
+// Lightbox: ocupa a tela toda (acabamento no passo 6)
+.lightbox {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: var(--space-16);
+  border: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+
+  // display só quando aberto, senão o diálogo fechado aparece
+  &[open] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-16);
+  }
+}
+
+.large {
+  width: auto;
+  max-height: calc(100dvh - var(--space-96) * 2); // sobra para o X e a legenda
+}
+
+.close {
+  position: absolute;
+  top: var(--space-16);
+  right: var(--space-16);
+  display: grid;
+  place-items: center;
+  width: var(--space-48);
+  height: var(--space-48);
+  padding: 0;
+  border: var(--hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
 }

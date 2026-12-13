@@ -29,7 +29,7 @@ export function Work() {
           <p className={styles.intro}>{t.intro}</p>
         </SectionHeading>
 
-        <Gallery photos={photos} />
+        <Gallery photos={photos} labels={t.lightbox} />
 
         {/* Logo depois de ver as obras: ligar (principal) ou ver mais no Instagram */}
         <div className={styles.actions}>

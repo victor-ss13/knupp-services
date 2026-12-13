@@ -1,5 +1,7 @@
-"use client"; // o lightbox vai precisar de estado e eventos
+"use client"; // o lightbox precisa de estado e eventos
 
+import { useRef, useState, type MouseEvent } from "react";
+import { CloseIcon } from "@/components/CloseIcon";
 import type { WorkPhoto } from "@/data/work";
 import { workSrc, workSrcSet } from "@/lib/images";
 import styles from "./Work.module.scss";
@@ -9,31 +11,81 @@ export type GalleryPhoto = WorkPhoto & { alt: string; caption: string };
 
 type GalleryProps = {
   photos: readonly GalleryPhoto[]; // como um @Input()
+  labels: { title: string; open: string; close: string; previous: string; next: string };
 };
 
-export function Gallery({ photos }: GalleryProps) {
+export function Gallery({ photos, labels }: GalleryProps) {
+  const [index, setIndex] = useState(0); // qual foto o diálogo mostra
+  const dialogRef = useRef<HTMLDialogElement>(null); // como um @ViewChild
+  const current = photos[index];
+
+  function openPhoto(position: number) {
+    setIndex(position);
+    dialogRef.current?.showModal(); // modal: o resto da página fica inerte
+  }
+
+  // Só fecha se o clique foi no próprio diálogo (fora da foto e dos botões)
+  function closeOnOutside(event: MouseEvent<HTMLDialogElement>) {
+    if (event.target === event.currentTarget) event.currentTarget.close();
+  }
+
   return (
-    <ul className={styles.grid}>
-      {/* map = *ngFor; key = trackBy */}
-      {photos.map((photo) => (
-        <li key={photo.key} className={styles.item} data-reveal="fade">
-          <figure className={styles.figure}>
-            {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: srcSet montado à mão */}
-            <img
-              className={styles.photo}
-              src={workSrc(photo.file, 1200)}
-              srcSet={workSrcSet(photo.file)}
-              sizes={photo.sizes}
-              width={photo.width}
-              height={photo.height}
-              alt={photo.alt}
-              loading="lazy" // abaixo da dobra: só baixa perto de aparecer
-              decoding="async"
-            />
-            <figcaption className={styles.chip}>{photo.caption}</figcaption>
-          </figure>
-        </li>
-      ))}
-    </ul>
+    <>
+      <ul className={styles.grid}>
+        {/* map = *ngFor; key = trackBy */}
+        {photos.map((photo, position) => (
+          <li key={photo.key} className={styles.item} data-reveal="fade">
+            <figure className={styles.figure}>
+              <button type="button" className={styles.zoom} onClick={() => openPhoto(position)}>
+                {/* Nome do botão: este texto + o alt da foto */}
+                <span className="sr-only">{labels.open} </span>
+                {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: srcSet montado à mão */}
+                <img
+                  className={styles.photo}
+                  src={workSrc(photo.file, 1200)}
+                  srcSet={workSrcSet(photo.file)}
+                  sizes={photo.sizes}
+                  width={photo.width}
+                  height={photo.height}
+                  alt={photo.alt}
+                  loading="lazy" // abaixo da dobra: só baixa perto de aparecer
+                  decoding="async"
+                />
+              </button>
+              <figcaption className={styles.chip}>{photo.caption}</figcaption>
+            </figure>
+          </li>
+        ))}
+      </ul>
+
+      <dialog
+        ref={dialogRef}
+        className={styles.lightbox}
+        aria-label={labels.title}
+        onClick={closeOnOutside}
+      >
+        <button
+          type="button"
+          className={styles.close}
+          onClick={() => dialogRef.current?.close()}
+          aria-label={labels.close}
+        >
+          <CloseIcon />
+        </button>
+        {/* eslint-disable-next-line @next/next/no-img-element -- mesmo motivo da grade */}
+        <img
+          key={current.key} // foto nova = <img> novo, sem piscar a anterior
+          className={styles.large}
+          src={workSrc(current.file, 1600)}
+          srcSet={workSrcSet(current.file)}
+          sizes="100vw"
+          width={current.width}
+          height={current.height}
+          alt={current.alt}
+          loading="lazy" // com o diálogo fechado, não baixa
+        />
+        <p>{current.caption}</p>
+      </dialog>
+    </>
   );
 }

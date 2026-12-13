@@ -10,6 +10,12 @@
 html {
   // Âncoras (#main, #work...) param abaixo do header fixo
   scroll-padding-top: calc(var(--header-h) + var(--space-16));
+  scrollbar-gutter: stable; // evita o "pulo" quando a barra de rolagem some
+}
+
+// Lightbox aberto: trava a rolagem
+html:has(dialog[open]) {
+  overflow: hidden;
 }
 
 // Rolagem suave só para quem não pediu menos movimento
