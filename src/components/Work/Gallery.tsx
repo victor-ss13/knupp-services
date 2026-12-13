@@ -24,6 +24,8 @@ export function Gallery({ photos, labels }: GalleryProps) {
   const swipeStart = useRef<{ x: number; y: number } | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null); // como um @ViewChild
   const current = photos[index];
+  // Largura máxima da foto ampliada: a tela toda, ou a altura × a proporção dela
+  const largeSizes = `min(100vw, ${Math.round((current.width / current.height) * 100)}vh)`;
 
   function openPhoto(position: number) {
     setIndex(position);
@@ -116,7 +118,7 @@ export function Gallery({ photos, labels }: GalleryProps) {
           className={styles.large}
           src={workSrc(current.file, 1600)}
           srcSet={workSrcSet(current.file)}
-          sizes="100vw"
+          sizes={largeSizes}
           width={current.width}
           height={current.height}
           alt={current.alt}

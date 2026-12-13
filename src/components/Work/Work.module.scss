@@ -267,7 +267,57 @@
 
 // Desktop: as setas saem da linha e vão para as laterais
 @include from(lg) {
+
   // No desktop o contador volta para baixo da legenda
+  .nav {
+    position: static;
+  }
+
+  .previous,
+  .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .previous {
+    left: var(--space-16);
+  }
+
+  .next {
+    right: var(--space-16);
+  }
+}
+
+// Celular deitado: a foto usa a altura toda e o resto vai para as laterais
+@media (orientation: landscape) and (max-height: 500px) {
+  .lightbox {
+    gap: 0;
+  }
+
+  .large {
+    max-width: calc(100% - var(--space-96) * 2); // sobra para setas e textos
+    max-height: calc(100dvh - var(--space-32)); // só o padding do diálogo
+  }
+
+  // Legenda no canto de cima, contador no canto de baixo
+  .caption,
+  .counter {
+    position: absolute;
+    left: var(--space-16);
+    display: flex;
+    align-items: center;
+    min-height: var(--space-48);
+  }
+
+  .caption {
+    top: var(--space-16);
+  }
+
+  .counter {
+    bottom: var(--space-16);
+  }
+
   .nav {
     position: static;
   }
