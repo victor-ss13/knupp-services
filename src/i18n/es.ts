@@ -97,7 +97,7 @@ export const es: Dictionary = {
     intro: "Reseñas reales de Google.",
     ratingSource: "en Google",
     ratingCount: "reseñas",
-    source: "Reseña de Google",
+    source: en.reviews.source,
     outOf: "de",
     readAll: "Ver todas las reseñas en Google",
     originalNote: "Textos originales, en inglés.",

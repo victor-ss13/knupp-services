@@ -96,7 +96,7 @@ export const en = {
     // Linha da nota: "4.7" + "ON GOOGLE · 3 REVIEWS" (o número e a contagem vêm de reviewsSummary)
     ratingSource: "on Google",
     ratingCount: "reviews",
-    source: "Google review", // rodapé do cartão: "GOOGLE REVIEW · 4 OF 5"
+    source: "Google", // rodapé do cartão: "GOOGLE · 4 OF 5"
     outOf: "of", // montado no componente: `${rating} ${outOf} 5`
     readAll: "Read all reviews on Google",
     originalNote: "", // só PT e ES avisam que as avaliações estão no original em inglês
