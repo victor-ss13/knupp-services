@@ -133,7 +133,7 @@ export function Gallery({ photos, labels }: GalleryProps) {
             <ChevronLeftIcon />
           </button>
           {/* aria-live: o leitor de tela anuncia a troca de foto */}
-          <p className={styles.counter} aria-live="polite">
+          <p className={styles.counter} aria-live="polite" aria-atomic="true">
             {index + 1} / {photos.length}
             <span className="sr-only">: {current.alt}</span>
           </p>
