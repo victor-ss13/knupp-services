@@ -34,7 +34,7 @@ export const en = {
     titleStart: "Finished work,",
     titleEmphasis: "up close",
     titleEnd: ".",
-    intro: "Showers, kitchens, floors and details from recent jobs.",
+    intro: "Showers, kitchens, floors and details from our jobs.",
     instagramLink: "More on Instagram",
     lightbox: {
       title: "Photo viewer", // nome do diálogo para leitor de tela
@@ -64,7 +64,7 @@ export const en = {
       },
       kitchen: {
         caption: "Kitchen",
-        alt: "Kitchen with a tile backsplash and plank flooring",
+        alt: "Kitchen with a blue subway tile backsplash and a stainless steel range hood",
       },
     },
   },
