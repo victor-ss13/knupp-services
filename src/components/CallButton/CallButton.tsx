@@ -8,7 +8,9 @@ export function CallButton({ label }: { label: string }) {
   return (
     <a href={site.phone.href} className={styles.button}>
       <PhoneIcon />
-      {`${label} ${site.phone.display}`}
+      <span>
+        {label} <span className={styles.number}>{site.phone.display}</span>
+      </span>
     </a>
   );
 }

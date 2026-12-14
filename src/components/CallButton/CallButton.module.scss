@@ -9,3 +9,8 @@
     background: var(--color-gold-soft);
   }
 }
+
+// O telefone nunca quebra no meio
+.number {
+  white-space: nowrap;
+}
