@@ -18,3 +18,13 @@ export const locales: Record<Locale, LocaleInfo> = {
   pt: { dict: pt, htmlLang: "pt-BR", ogLocale: "pt_BR", path: "/pt", name: "Português" },
   es: { dict: es, htmlLang: "es", ogLocale: "es_US", path: "/es", name: "Español" },
 };
+
+// Idiomas com prefixo na URL (todos menos o inglês, que fica na raiz)
+export type PrefixedLocale = Exclude<Locale, "en">;
+
+export const prefixedLocales = (Object.keys(locales) as Locale[]).filter(
+  (locale): locale is PrefixedLocale => locale !== "en",
+);
+
+export const isPrefixedLocale = (value: string): value is PrefixedLocale =>
+  (prefixedLocales as string[]).includes(value);
