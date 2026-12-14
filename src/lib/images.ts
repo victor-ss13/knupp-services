@@ -14,4 +14,11 @@ export const heroPhoto = {
   widths: [480, 828, 1200, 1600, 1780],
   width: 1780,
   height: 1335,
+  // Recorte central de mesma altura, para celular em pé. A proporção (0,7) precisa ser
+  // maior ou igual à da tela da media query, senão o cover amplia a foto
+  portrait: {
+    file: "knupp-floor-pattern-01-portrait",
+    width: 934,
+    media: "(max-width: 767px) and (max-aspect-ratio: 7/10)",
+  },
 } as const;

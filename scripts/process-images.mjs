@@ -29,6 +29,11 @@ const ADJUSTMENTS = {
   "knupp-floor-pattern-01": { angle: 2.8, center: { x: 890, y: 715 } },
 };
 
+// Recorte em retrato do hero, para celular em pé: mesma altura, só perde as laterais
+// (que o object-fit: cover já cortava), com o encontro das peças no centro.
+// A largura precisa ter a mesma paridade da foto (1780) para o centro não andar 1 px.
+const PORTRAIT = { name: "knupp-floor-pattern-01", width: 934, quality: 65 };
+
 // Marcadores que não podem sobrar no arquivo final
 const FORBIDDEN = ["Exif", "c2pa", "jumb", "http://ns.adobe.com/xap", "ICC_PROFILE"];
 
@@ -80,6 +85,33 @@ async function centerOn(source, center, aspect) {
     .toBuffer();
 }
 
+// Conferência: o arquivo gerado não pode ter metadados
+async function assertClean(target) {
+  const buffer = await readFile(target);
+  const found = FORBIDDEN.filter((marker) => buffer.includes(marker));
+  if (found.length > 0) {
+    throw new Error(`${target} still has metadata: ${found.join(", ")}`);
+  }
+}
+
+// Só recorta: não redimensiona, então nunca amplia
+async function portraitCrop(source, baseName) {
+  const meta = await sharp(source).metadata();
+  const target = path.join(OUTPUT_DIR, `${baseName}-portrait-${PORTRAIT.width}.webp`);
+  const info = await sharp(source)
+    .extract({
+      left: Math.round((meta.width - PORTRAIT.width) / 2),
+      top: 0,
+      width: PORTRAIT.width,
+      height: meta.height,
+    })
+    .webp({ quality: PORTRAIT.quality, effort: 6 })
+    .toFile(target);
+
+  await assertClean(target);
+  return `portrait ${info.width}x${info.height} ${Math.round(info.size / 1024)}KB`;
+}
+
 async function processFile(baseName) {
   const original = path.join(INPUT_DIR, `${baseName}.jpg`);
   const adjustment = ADJUSTMENTS[baseName];
@@ -108,15 +140,12 @@ async function processFile(baseName) {
       .webp({ quality: QUALITY })
       .toFile(target);
 
-    // Conferência: o arquivo gerado não pode ter metadados
-    const buffer = await readFile(target);
-    const found = FORBIDDEN.filter((marker) => buffer.includes(marker));
-    if (found.length > 0) {
-      throw new Error(`${target} still has metadata: ${found.join(", ")}`);
-    }
+    await assertClean(target);
 
     results.push(`${info.width}x${info.height} ${Math.round(info.size / 1024)}KB`);
   }
+
+  if (baseName === PORTRAIT.name) results.push(await portraitCrop(source, baseName));
 
   console.log(`${baseName}: ${results.join(" | ")}`);
 }
