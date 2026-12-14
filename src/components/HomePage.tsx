@@ -19,7 +19,7 @@ export function HomePage({ locale }: { locale: Locale }) {
   return (
     // <> </> é um Fragment: agrupa sem criar elemento, como o <ng-container>
     <>
-      <Header t={dict.header}>
+      <Header t={dict.header} showNav>
         <LanguageSwitcher locale={locale} label={dict.a11y.language} />
       </Header>
       <main id="main">

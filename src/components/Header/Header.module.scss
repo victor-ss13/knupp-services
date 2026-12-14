@@ -16,6 +16,7 @@
   justify-content: space-between;
   gap: var(--space-16);
   height: 100%;
+  container-type: inline-size; // o menu de seções mede esta largura
 
   // Celular estreito: menos espaço para a marca caber em 2 linhas ao lado do seletor
   @media (width < 26.25em) {
@@ -62,6 +63,48 @@
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+}
+
+// Menu de seções: só a partir de 1024px, e só se couber em uma linha.
+// 51em = o menu mais longo (PT) com marca e ações. Em em e pelo container, que para
+// em 1360px: com a fonte do navegador maior, o menu some antes de apertar o resto
+.nav {
+  display: none;
+
+  @include from(lg) {
+    @container (min-width: 51em) {
+      display: block;
+    }
+  }
+}
+
+.navList {
+  display: flex;
+  gap: var(--space-16); // justo: a marca não pode parecer mais um item do menu
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @container (min-width: 60em) {
+    gap: var(--space-24);
+  }
+}
+
+// Discreto: rótulo de 13px em peso 500, para o telefone continuar em destaque
+.navLink {
+  @include label;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--space-48);
+  color: var(--color-text);
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    color: var(--color-gold-soft);
   }
 }
 

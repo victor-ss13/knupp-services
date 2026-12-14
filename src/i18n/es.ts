@@ -20,6 +20,14 @@ export const es: Dictionary = {
   header: {
     brand: en.header.brand,
     call: "Llamar",
+    // Menu de seções (só a partir de 1024px)
+    nav: {
+      label: "Secciones de la página", // nome do <nav> para leitor de tela
+      work: "Trabajos",
+      services: "Servicios",
+      reviews: "Reseñas",
+      contact: "Contacto",
+    },
   },
   hero: {
     titleStart: "Cuidamos cada",

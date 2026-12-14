@@ -5,15 +5,19 @@ import type { ReactNode } from "react";
 import styles from "./Header.module.scss";
 import { BrandMark } from "@/components/BrandMark";
 
+// Na ordem em que as seções aparecem na página. O nome é o id da <section>
+const SECTIONS = ["work", "services", "reviews", "contact"] as const;
+
 // Server Component (sem "use client"): sem estado e sem eventos, então vira
 // HTML puro no build. Nenhum JavaScript vai para o navegador por causa dele.
 type HeaderProps = {
   t: Dictionary["header"];
   homeHref?: string;
+  showNav?: boolean; // âncoras das seções: só a home tem as seções
   children?: ReactNode; // o seletor de idioma (a 404 não tem)
 };
 
-export function Header({ t, homeHref = "#top", children }: HeaderProps) {
+export function Header({ t, homeHref = "#top", showNav = false, children }: HeaderProps) {
   return (
     <header className={styles.header}>
       {/* "container" é a classe global; styles.inner é só deste módulo */}
@@ -25,6 +29,20 @@ export function Header({ t, homeHref = "#top", children }: HeaderProps) {
           <BrandMark className={styles.mark} />
           <span className={styles.wordmark}>{t.brand}</span>
         </a>
+
+        {showNav && (
+          <nav className={styles.nav} aria-label={t.nav.label}>
+            <ul className={styles.navList}>
+              {SECTIONS.map((id) => (
+                <li key={id}>
+                  <a className={styles.navLink} href={`#${id}`}>
+                    {t.nav[id]}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
 
         <div className={styles.actions}>
           {children}

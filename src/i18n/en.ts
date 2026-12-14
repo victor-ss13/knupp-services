@@ -19,6 +19,14 @@ export const en = {
   header: {
     brand: "Knupp Services", // maiúsculas via CSS (leitor de tela lê normal)
     call: "Call", // botão do mobile; o número vem do site.ts
+    // Menu de seções (só a partir de 1024px)
+    nav: {
+      label: "Page sections", // nome do <nav> para leitor de tela
+      work: "Work",
+      services: "Services",
+      reviews: "Reviews",
+      contact: "Contact",
+    },
   },
   hero: {
     // Título em 3 partes para a palavra em itálico virar um <em>
