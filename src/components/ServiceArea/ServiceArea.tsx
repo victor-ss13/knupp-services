@@ -33,7 +33,7 @@ export function ServiceArea({
                 <span className={styles.clock}>
                   <ClockIcon />
                 </span>
-                {t.hours}
+                {t.hours(site.hours.opens, site.hours.closes)}
               </p>
 
               <ExternalLink

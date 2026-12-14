@@ -1,3 +1,4 @@
+import { to12h } from "@/lib/formatHour";
 import { en, type Dictionary } from "./en";
 
 // Espanhol neutro dos EUA, com "usted". Nomes, marcas e slogan não são traduzidos: vêm do en.
@@ -124,7 +125,8 @@ export const es: Dictionary = {
     titleStart: "Atendemos el sur de",
     titleEmphasis: "Florida",
     titleEnd: ".",
-    hours: "Todos los días, de 9 a.m. a 5 p.m.",
+    hours: (opens, closes) =>
+      `Todos los días, de ${to12h(opens, "a.m.", "p.m.")} a ${to12h(closes, "a.m.", "p.m.")}`,
     mapsLink: "Ver en Google Maps",
   },
   contact: {

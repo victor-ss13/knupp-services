@@ -9,6 +9,8 @@ export const site = {
     display: "772-985-2631", // como aparece na tela
     href: "tel:+17729852631", // formato E.164: +1 (EUA) + número sem traços
   },
+  // Horário de funcionamento, todos os dias, em horas cheias de 0 a 23
+  hours: { opens: 9, closes: 17 },
   instagram: {
     handle: "@knuppservices",
     href: "https://www.instagram.com/knuppservices/",

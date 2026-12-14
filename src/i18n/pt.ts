@@ -128,7 +128,7 @@ export const pt: Dictionary = {
     titleStart: "Atendemos o sul da",
     titleEmphasis: "Flórida",
     titleEnd: ".",
-    hours: "Todos os dias, das 9h às 17h.",
+    hours: (opens, closes) => `Todos os dias, das ${opens}h às ${closes}h.`,
     mapsLink: "Ver no Google Maps",
   },
   contact: {

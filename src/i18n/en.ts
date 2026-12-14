@@ -1,4 +1,6 @@
 // Todo texto visível do site mora aqui, nunca dentro dos componentes.
+import { to12h } from "@/lib/formatHour";
+
 export const en = {
   meta: {
     title: "Knupp Services — Tile, marble and flooring in South Florida",
@@ -125,7 +127,9 @@ export const en = {
     titleStart: "Serving South",
     titleEmphasis: "Florida",
     titleEnd: ".",
-    hours: "Open every day, 9 AM to 5 PM.",
+    // Função: as horas vêm de config/site.ts
+    hours: (opens: number, closes: number) =>
+      `Open every day, ${to12h(opens, "AM", "PM")} to ${to12h(closes, "AM", "PM")}.`,
     mapsLink: "View on Google Maps",
   },
   contact: {
