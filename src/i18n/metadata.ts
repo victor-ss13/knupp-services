@@ -14,8 +14,8 @@ export function pageMetadata(locale: Locale): Metadata {
     metadataBase: new URL(site.url), // torna absolutas as URLs abaixo
     title,
     description,
-    // Prévia: fora dos buscadores até o dono aprovar.
-    robots: { index: false, follow: false },
+    // Prévia fica fora dos buscadores (config/site.ts)
+    robots: site.preview ? { index: false, follow: false } : undefined,
     openGraph: {
       type: "website",
       siteName: site.name,

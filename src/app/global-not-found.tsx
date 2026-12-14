@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { CallButton } from "@/components/CallButton/CallButton";
 import { Header } from "@/components/Header/Header";
 import { RootDocument } from "@/components/RootDocument";
+import { site } from "@/config/site";
 import { en } from "@/i18n/en";
 import styles from "./global-not-found.module.scss";
 
 export const metadata: Metadata = {
   title: en.notFound.metaTitle,
-  robots: { index: false, follow: false },
+  robots: site.preview ? { index: false, follow: false } : undefined,
 };
 
 // Vira o out/404.html no build. Com um root layout por idioma, a 404 não usa layout

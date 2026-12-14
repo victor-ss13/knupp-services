@@ -3,7 +3,7 @@ import { site } from "@/config/site";
 import type { Dictionary } from "@/i18n/en";
 import styles from "./Footer.module.scss";
 
-// Rodapé: dados do negócio, links e aviso de prévia. Server Component.
+// Rodapé: dados do negócio, links e, na prévia, o aviso. Server Component.
 export function Footer({ t, common }: { t: Dictionary["footer"]; common: Dictionary["common"] }) {
   return (
     <footer className={styles.footer}>
@@ -48,7 +48,7 @@ export function Footer({ t, common }: { t: Dictionary["footer"]; common: Diction
           </ul>
         </div>
 
-        <p className={styles.notice}>{t.previewNotice}</p>
+        {site.preview && <p className={styles.notice}>{t.previewNotice}</p>}
       </div>
     </footer>
   );
