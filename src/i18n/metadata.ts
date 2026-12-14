@@ -1,12 +1,31 @@
 import type { Metadata } from "next";
-import type { Dictionary } from "./en";
+import { site } from "@/config/site";
+import { locales, type Locale } from "./locales";
 
-// Título e descrição de cada idioma
-export function pageMetadata(dict: Dictionary): Metadata {
+// Mesma imagem nos três idiomas (sem texto); gerada por scripts/make-share-image.mjs
+const shareImage = { url: "/images/knupp-share.jpg", width: 1200, height: 630 };
+
+// Título, descrição e prévia do link (Open Graph) de cada idioma
+export function pageMetadata(locale: Locale): Metadata {
+  const { dict, path, ogLocale } = locales[locale];
+  const { title, description, shareImageAlt } = dict.meta;
+
   return {
-    title: dict.meta.title,
-    description: dict.meta.description,
+    metadataBase: new URL(site.url), // torna absolutas as URLs abaixo
+    title,
+    description,
     // Prévia: fora dos buscadores até o dono aprovar.
     robots: { index: false, follow: false },
+    openGraph: {
+      type: "website",
+      siteName: site.name,
+      title,
+      description,
+      url: path,
+      locale: ogLocale,
+      images: [{ ...shareImage, alt: shareImageAlt }],
+    },
+    // O Next preenche título, descrição e imagem do Twitter com os do openGraph
+    twitter: { card: "summary_large_image" },
   };
 }

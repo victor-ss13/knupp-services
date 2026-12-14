@@ -4,7 +4,7 @@ import { pageMetadata } from "@/i18n/metadata";
 
 const { dict, htmlLang } = locales.en;
 
-export const metadata = pageMetadata(dict);
+export const metadata = pageMetadata("en");
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

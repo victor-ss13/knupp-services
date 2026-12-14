@@ -4,6 +4,7 @@ export const en = {
     title: "Knupp Services — Tile, marble and flooring in South Florida",
     description:
       "Tile, marble and flooring for South Florida homes, from preparation to the final detail.",
+    shareImageAlt: "Gold Knupp Services K mark over a patterned tile floor",
   },
   a11y: {
     skipToContent: "Skip to content",

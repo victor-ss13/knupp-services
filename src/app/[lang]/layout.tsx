@@ -13,7 +13,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: LayoutProps<"/[lang]">) {
   const { lang } = await params;
   if (lang !== "pt" && lang !== "es") notFound();
-  return pageMetadata(locales[lang].dict);
+  return pageMetadata(lang);
 }
 
 export default async function RootLayout({ children, params }: LayoutProps<"/[lang]">) {

@@ -6,6 +6,8 @@ export const pt: Dictionary = {
     title: "Knupp Services — Pisos, revestimentos e mármore no sul da Flórida",
     description:
       "Reforma de banheiros, cozinhas e pisos no sul da Flórida, do preparo ao acabamento. Orçamento gratuito.",
+    shareImageAlt:
+      "Símbolo K da Knupp Services, em dourado, sobre um piso de revestimento estampado",
   },
   a11y: {
     skipToContent: "Ir para o conteúdo",

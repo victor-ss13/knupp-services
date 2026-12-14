@@ -1,6 +1,8 @@
 // Dados do negócio (não são traduções). Parecido com um environment.ts do
 // Angular, mas versionado: o telefone é público, não é segredo.
 export const site = {
+  url: "https://knupp-services.vercel.app", // endereço de produção, base das URLs da prévia do link
+  name: "Knupp Services", // nome do negócio (não é traduzido)
   phone: {
     display: "772-985-2631", // como aparece na tela
     href: "tel:+17729852631", // formato E.164: +1 (EUA) + número sem traços
