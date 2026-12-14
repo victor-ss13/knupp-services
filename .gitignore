@@ -29,7 +29,7 @@ design/assets/
 design/*.png
 
 # internal material: kept locally, never tracked
-images/
+/images/
 knupp-instagram.png
 CONSIDERACOES.txt
 Claude outputs/
