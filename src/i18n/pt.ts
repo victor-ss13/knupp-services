@@ -63,7 +63,7 @@ export const pt: Dictionary = {
       },
       kitchen: {
         caption: "Cozinha",
-        alt: "Cozinha com parede da pia em azulejo metrô azul e coifa de inox",
+        alt: "Cozinha com backsplash de azulejo metrô azul e coifa de inox",
       },
     },
   },

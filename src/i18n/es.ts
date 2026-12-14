@@ -63,7 +63,7 @@ export const es: Dictionary = {
       },
       kitchen: {
         caption: "Cocina",
-        alt: "Cocina con salpicadero de azulejo tipo metro azul y campana de acero inoxidable",
+        alt: "Cocina con backsplash de azulejo tipo metro azul y campana de acero inoxidable",
       },
     },
   },
