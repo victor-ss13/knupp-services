@@ -1,8 +1,8 @@
 // Gera cópias das fotos para o site, SEM metadados (EXIF, ICC, XMP, C2PA).
-// Entrada: images/work/*.jpg (originais, fora do git)
+// Entrada: images/work/<nome>.jpg (originais, fora do git), só as fotos de PHOTOS
 // Saída:   public/images/work/<nome>-<largura>.webp (vai para o git)
 // Uso:     npm run images
-import { readdir, mkdir, readFile } from "node:fs/promises";
+import { mkdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
@@ -10,6 +10,17 @@ const INPUT_DIR = "images/work";
 const OUTPUT_DIR = "public/images/work";
 const WIDTHS = [480, 828, 1200, 1600, 2048]; // limitadas à largura da foto
 const QUALITY = 78;
+
+// Só estas fotos viram cópias para o site: a do hero e as da galeria
+// (src/data/work.ts). Foto nova no site entra aqui também.
+const PHOTOS = [
+  "knupp-floor-pattern-01", // hero
+  "knupp-bathroom-tub-01",
+  "knupp-shower-01",
+  "knupp-shower-niche-01",
+  "knupp-floor-marble-02",
+  "knupp-kitchen-backsplash-01",
+];
 
 // NOVO: ajustes por foto. Só endireitar e recortar (nada de retoque no trabalho).
 // angle: graus no sentido horário. O recorte tira as bordas da rotação.
@@ -69,9 +80,8 @@ async function centerOn(source, center, aspect) {
     .toBuffer();
 }
 
-async function processFile(fileName) {
-  const baseName = path.parse(fileName).name;
-  const original = path.join(INPUT_DIR, fileName);
+async function processFile(baseName) {
+  const original = path.join(INPUT_DIR, `${baseName}.jpg`);
   const adjustment = ADJUSTMENTS[baseName];
   let source = original;
   if (adjustment) {
@@ -113,13 +123,12 @@ async function processFile(fileName) {
 
 async function main() {
   await mkdir(OUTPUT_DIR, { recursive: true });
-  const files = (await readdir(INPUT_DIR)).filter((name) => /\.jpe?g$/i.test(name));
 
-  for (const fileName of files) {
-    await processFile(fileName);
+  for (const baseName of PHOTOS) {
+    await processFile(baseName);
   }
 
-  console.log(`Done: ${files.length} photos.`);
+  console.log(`Done: ${PHOTOS.length} photos.`);
 }
 
 main().catch((error) => {
