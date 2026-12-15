@@ -16,7 +16,7 @@ Next.js (App Router) + TypeScript + SCSS Modules, static export, no backend.
 - Business data lives in `src/config/site.ts`, including opening hours and `preview` (`noindex` on every page plus the footer notice).
 - Prefixed routes come from `src/i18n/locales.ts`; do not list `pt` and `es` in route files.
 - Image file names, widths and the hero data live in `src/lib/images.ts`.
-- Node 22. CI (`.github/workflows/ci.yml`) runs lint, format check, build and `tsc --noEmit` on every push and pull request.
+- Node 26. CI (`.github/workflows/ci.yml`) runs lint, format check, build and `tsc --noEmit` on every push and pull request.
 
 ## Source of truth
 `DESIGN.md` wins over the mockups in `design/`.
