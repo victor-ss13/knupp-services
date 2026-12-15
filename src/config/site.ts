@@ -1,7 +1,7 @@
 // Dados do negócio (não são traduções). Parecido com um environment.ts do
 // Angular, mas versionado: o telefone é público, não é segredo.
 export const site = {
-  url: "https://knupp-services.vercel.app", // endereço de produção, base das URLs da prévia do link
+  url: "https://knupp-services.vsampaio-dev.workers.dev", // endereço de aprovação, base das URLs da prévia do link
   name: "Knupp Services", // nome do negócio (não é traduzido)
   // Interruptor de prévia: true = noindex em todas as páginas e aviso no rodapé
   preview: true as boolean,

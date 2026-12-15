@@ -57,7 +57,7 @@ Run `tsc` after the build, which generates the route types. GitHub Actions runs 
 
 ## Publish
 
-Every push to `main` publishes the site. Work on a branch, check that CI passes, then merge.
+The site is published on Cloudflare from `main`. Work on a branch, check that CI passes, then merge.
 
 ## Set up another computer
 

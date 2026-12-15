@@ -33,3 +33,6 @@ design/*.png
 knupp-instagram.png
 CONSIDERACOES.txt
 Claude outputs/
+
+# cloudflare
+.wrangler/
