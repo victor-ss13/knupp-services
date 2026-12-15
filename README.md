@@ -6,7 +6,7 @@ Next.js (App Router), TypeScript and SCSS Modules, exported as static files. No 
 
 ## Run
 
-Requires Node.js 22.
+Requires Node.js 26.
 
 ```sh
 npm ci
