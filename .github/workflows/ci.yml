@@ -19,6 +19,7 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run format:check
+      - run: npm test
       - run: npm run build
       # Depois do build: é ele que gera os tipos das rotas
       - run: npx tsc --noEmit

@@ -47,6 +47,7 @@ If the hero photo changes, also rebuild the link preview image with `node script
 ```sh
 npm run lint
 npm run format:check
+npm test
 npm run build
 npx tsc --noEmit
 ```
@@ -54,6 +55,8 @@ npx tsc --noEmit
 Run `tsc` after the build, which generates the route types. GitHub Actions runs the same steps on every push and pull request.
 
 `npm run format` fixes formatting.
+
+Unit tests use Vitest and live in `tests/`. `npm run test:watch` reruns them on every save. They also check that every photo in `src/data/work.ts` and the hero has its files in `public/images/work/`, so run `npm run images` before them when a photo changes.
 
 ## Publish
 
