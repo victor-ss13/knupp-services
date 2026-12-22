@@ -38,20 +38,19 @@
   }
 }
 
-// Marca "K": 40px de altura no mobile, 48px a partir de 768. A largura segue a proporção
-.mark {
+// Selo redondo: 48px no header de 72px, 64px no de 96px (a partir de 1024)
+.seal {
   flex: none;
-  width: auto;
-  height: var(--space-40);
-  aspect-ratio: 1870 / 1345; // a mesma do viewBox
-  color: var(--color-gold);
+  width: var(--space-48);
+  height: var(--space-48);
 
-  @include from(md) {
-    height: var(--space-48);
+  @include from(lg) {
+    width: var(--space-64);
+    height: var(--space-64);
   }
 }
 
-// Abaixo de 360px fica só o "K"; o nome continua para o leitor de tela.
+// Abaixo de 360px fica só o selo; o nome continua para o leitor de tela.
 // Em em: com a fonte do navegador maior, o nome também some antes de apertar
 .wordmark {
   @include label;
