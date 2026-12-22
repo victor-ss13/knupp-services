@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { workPhotos } from "@/data/work";
-import { WORK_WIDTHS, heroPhoto, workSrc, workSrcSet } from "@/lib/images";
+import { WORK_WIDTHS, brandSeal, heroPhoto, workSrc, workSrcSet } from "@/lib/images";
 
 // "/images/work/x.webp" -> caminho real dentro de public/
 const publicFile = (src: string) => fileURLToPath(new URL(`../public${src}`, import.meta.url));
@@ -38,6 +38,10 @@ describe("arquivos das fotos", () => {
       }
     },
   );
+
+  it("selo do header existe", () => {
+    expect(existsSync(publicFile(brandSeal.src))).toBe(true);
+  });
 
   it("hero: todas as larguras e o recorte em pé existem", () => {
     for (const width of heroPhoto.widths) {

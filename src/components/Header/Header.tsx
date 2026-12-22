@@ -3,7 +3,7 @@ import { site } from "@/config/site";
 import type { Dictionary } from "@/i18n/en";
 import type { ReactNode } from "react";
 import styles from "./Header.module.scss";
-import { BrandMark } from "@/components/BrandMark";
+import { brandSeal } from "@/lib/images";
 
 // Na ordem em que as seções aparecem na página. O nome é o id da <section>
 const SECTIONS = ["work", "services", "reviews", "contact"] as const;
@@ -25,8 +25,15 @@ export function Header({ t, homeHref = "#top", showNav = false, children }: Head
         {/* #top (padrão): âncora nativa, volta ao topo sem JavaScript.
             A 404 passa "/", porque lá o logo leva para a home */}
         <a className={styles.brand} href={homeHref}>
-          {/* A marca é decorativa: o leitor de tela lê só "Knupp Services" */}
-          <BrandMark className={styles.mark} />
+          {/* alt vazio: o selo é decorativo, o leitor de tela lê só "Knupp Services" */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- export estático com images.unoptimized: um arquivo só, já no tamanho certo */}
+          <img
+            className={styles.seal}
+            src={brandSeal.src}
+            width={brandSeal.size}
+            height={brandSeal.size}
+            alt=""
+          />
           <span className={styles.wordmark}>{t.brand}</span>
         </a>
 
