@@ -20,11 +20,12 @@ Items marked **TO CONFIRM** are not verified yet.
 
 ## Logo and monogram
 - Original Knupp seal: origin **TO CONFIRM**. It appears to be AI-generated.
-- Brand mark (`src/components/BrandMark.tsx`, `src/app/icon.svg`, `src/app/apple-icon.png`): vector redraw made by Claude from the Knupp seal used on the company's Instagram. The favicon is a simplified variant. The owner has not approved it yet (TO CONFIRM).
+- Header seal (`public/images/knupp-seal.webp`, 256x256, no metadata): the seal cut out of its black background and edited by Claude with a script to look matte. Light flares and metallic shine removed, gold flattened to a mid tone of the seal's own gold, stone texture darkened, rings redrawn as flat circles. Lettering, "K" and laurels keep the original shapes. The owner has not approved it yet (TO CONFIRM).
+- Brand mark, used in the favicon and the link preview image (`src/components/BrandMark.tsx`, `src/app/icon.svg`, `src/app/apple-icon.png`): vector redraw made by Claude from the Knupp seal used on the company's Instagram. The favicon is a simplified variant. The owner has not approved it yet (TO CONFIRM).
 
 ## AI-generated material
 - `images/` (kept locally, not tracked): the company's Instagram artwork and flyer (`Gemini_*.jpeg`, `image-1.jpeg`) and the seal (`knupp-logo.png`). Their C2PA metadata declares AI generation. None of these files is used as a site image.
-- Site images that have gone through AI will be listed here.
+- `public/images/knupp-seal.webp`: the seal shown in the header, cut out from the company's artwork.
 
 ## Copy sources
 - Phone and opening hours: Google Business profile (collected 2026-12-10). Hours **TO CONFIRM**.
