@@ -119,9 +119,10 @@ Radius: 2px images/cards, 4px buttons. No pills.
 - Eyebrow: "01 ── THE WORK" (number gold, 40px hairline gold-hairline, label muted).
 - Primary button: gold fill, bg-colored label, 4px radius, min height 48px. Hover: gold-soft.
 - Secondary button: 1px line-strong border, text label; hover: border gold. Over a photo, the secondary button border uses text (#f1ece4) instead of line-strong, because line-strong drops below 3:1 over a darkened photo (2.2 on #3a352d).
-- Header: fixed at the top at every width, bg at 95% with a 1px line bottom border; 72px tall below 1024px, 96px from 1024px. Round company seal (full color, transparent background; 48px, 64px from 1024px) + "KNUPP SERVICES" on the left; language selector and phone action on the right. From 768px the action is the phone number as a text link; below 768px it is the gold "Call" button (min height 48px). No bottom bar. A dark scrim also covers the top of the hero so the header stays legible. Section links (home only, not on the 404): Work, Services, Reviews, Contact, in page order, in a `nav` between the brand and the actions. Shown only from 1024px and only while they fit in one line (a container query in em, so a larger browser font hides them); below that the header is unchanged, with no menu button. Label size at weight 500 in text color, gold-soft on hover, 48px click height, 16px between links (24px when the header is wider). Plain anchors: no client JavaScript and no active-section highlight.
-- Compact header (narrow screens; in em, so a larger browser font triggers it too): below 420px the gaps tighten and the "Call" button drops its icon; the brand name may wrap to two lines; below 360px only the seal shows and the name stays available to screen readers.
+- Header: fixed at the top at every width, bg at 95% with a 1px line bottom border; 88px tall below 1024px, 112px from 1024px. Vertical company logo on the left (vector, transparent background, recolored to the palette: "K" and name in text, laurels and thin rules in gold; 72px tall, 96px from 1024px), with no separate brand text; language selector and phone action on the right. From 768px the action is the phone number as a text link; below 768px it is the gold "Call" button (min height 48px). No bottom bar. A dark scrim also covers the top of the hero so the header stays legible. Section links (home only, not on the 404): Work, Services, Reviews, Contact, in page order, in a `nav` between the brand and the actions. Shown only from 1024px and only while they fit in one line (a container query in em, so a larger browser font hides them); below that the header is unchanged, with no menu button. Label size at weight 500 in text color, gold-soft on hover, 48px click height, 16px between links (24px when the header is wider). Plain anchors: no client JavaScript and no active-section highlight.
+- Compact header (narrow screens; in em, so a larger browser font triggers it too): below 420px the gaps tighten and the "Call" button drops its icon. The logo keeps its size at every width.
 - Language selector: a native `details` element, no JavaScript. The button shows the current code (EN, PT, ES), at least 48x48px, 1px line-strong border (gold on hover and while open). The list opens below the header, right-aligned with the header actions: surface background, 1px line-strong border, 4px radius, one 48px row per language written in its own name, gold check on the current one. The 404 page has no selector.
+- Services list: 1 column, 2 from 768px, 3 from 1024px. The last item, alone on its row, is centered and keeps the width of one column.
 - Gallery tile: sharp 2px corners, bottom-left chip with job type only (e.g. SHOWER).
 - Chip: background bg at 85% or #2a251e.
 - Hero: full-bleed photo; veil from rgba(20,17,13,0.70) at top to bg at the bottom; text lower-left.
@@ -147,7 +148,7 @@ No "Licensed & Insured", prices, specific cities, invented reviews, badges or aw
 
 ### Don't:
 - Forbidden pairs: muted over photos; gold-hairline as text; gold text on surface under 16px.
-- Don't use the navy from the logo.
+- Don't use the navy from the original logo; the site uses the recolored version.
 - Don't use pure black, gold body text, metallic shine, or any gradient except the dark veil over photos.
 - Don't use shadows or pills.
 - Don't use line as the only border of a control.
