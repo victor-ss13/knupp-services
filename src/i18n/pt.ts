@@ -99,6 +99,10 @@ export const pt: Dictionary = {
         text: "O revestimento acima da bancada que dá o toque final à cozinha.",
       },
       { title: "Rodapés", text: "O arremate que deixa o piso com cara de pronto." },
+      {
+        title: "Projetos personalizados e mais",
+        text: "Soluções sob medida para o seu espaço, com a mesma dedicação à qualidade e aos detalhes.",
+      },
     ],
   },
   reviews: {

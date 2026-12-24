@@ -52,3 +52,19 @@
 .line {
   color: var(--color-muted); // permitido: fundo sólido
 }
+
+// 7º serviço: sozinho na última linha, tanto em 2 quanto em 3 colunas. Fica centralizado,
+// com a mesma largura dos outros
+.item:last-child:nth-child(3n + 1) {
+  @include from(md) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - var(--space-40)) / 2); // uma das 2 colunas
+  }
+
+  @include from(lg) {
+    grid-column: 2; // a do meio
+    justify-self: stretch;
+    width: auto;
+  }
+}

@@ -86,7 +86,7 @@ export const en = {
     titleStart: "What we",
     titleEmphasis: "tile",
     titleEnd: ", lay and finish.",
-    // Ordem = numeração na tela (01 a 06). "Flooring" sem "commercial" até o primo confirmar
+    // Ordem = numeração na tela (01 a 07). "Flooring" sem "commercial" até o primo confirmar
     items: [
       { title: "Showers & bathrooms", text: "Walk-in showers, tub surrounds, niches and floors." },
       { title: "Kitchen transformations", text: "New surfaces that change how the room feels." },
@@ -94,6 +94,10 @@ export const en = {
       { title: "Flooring", text: "LVP and tile floors." },
       { title: "Backsplashes", text: "The detail that ties a kitchen together." },
       { title: "Baseboards", text: "The clean finish at the edge of every floor." },
+      {
+        title: "Custom projects & more",
+        text: "Tailored solutions for your space, with the same dedication to quality and detail.",
+      },
     ],
   },
   reviews: {
