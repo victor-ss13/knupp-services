@@ -67,9 +67,9 @@ export const es: Dictionary = {
         caption: "Nicho",
         alt: "Nicho de ducha revestido con mosaico",
       },
-      marble: {
-        caption: "Mármol",
-        alt: "Piso de azulejo tipo mármol con vetas grises",
+      fireplace: {
+        caption: "Chimenea",
+        alt: "Chimenea eléctrica lineal en una pared revestida de piso a techo con azulejo azul tipo piedra",
       },
       kitchen: {
         caption: "Cocina",
@@ -96,6 +96,10 @@ export const es: Dictionary = {
       { title: "Pisos", text: "Instalación de pisos de vinilo (LVP) y de losetas." },
       { title: "Backsplash", text: "El toque final que une toda la cocina." },
       { title: "Zócalos", text: "El remate que deja cada piso bien terminado." },
+      {
+        title: "Proyectos personalizados y más",
+        text: "Soluciones a la medida de su espacio, con la misma dedicación a la calidad y al detalle.",
+      },
     ],
   },
   reviews: {

@@ -1,7 +1,8 @@
 // Gera cópias das fotos para o site, SEM metadados (EXIF, ICC, XMP, C2PA).
 // Entrada: images/work/<nome>.jpg (originais, fora do git), só as fotos de PHOTOS
 // Saída:   public/images/work/<nome>-<largura>.webp (vai para o git)
-// Uso:     npm run images
+// Uso:     npm run images                          (todas)
+//          npm run images -- knupp-fireplace-01    (só as citadas)
 import { mkdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
@@ -18,15 +19,18 @@ const PHOTOS = [
   "knupp-bathroom-tub-01",
   "knupp-shower-01",
   "knupp-shower-niche-01",
-  "knupp-floor-marble-02",
+  "knupp-fireplace-01",
   "knupp-kitchen-backsplash-01",
 ];
 
 // NOVO: ajustes por foto. Só endireitar e recortar (nada de retoque no trabalho).
 // angle: graus no sentido horário. O recorte tira as bordas da rotação.
 // center: ponto (em px da foto já endireitada) que deve ficar no meio.
+// crop: recorte direto, em px do original, sem endireitar.
 const ADJUSTMENTS = {
   "knupp-floor-pattern-01": { angle: 2.8, center: { x: 890, y: 715 } },
+  // 4:3 sem o topo e a lateral direita: na galeria do celular a legenda não cobre o fogo
+  "knupp-fireplace-01": { crop: { left: 0, top: 917, width: 3290, height: 2467 } },
 };
 
 // Recorte em retrato do hero, para celular em pé: mesma altura, só perde as laterais
@@ -116,7 +120,9 @@ async function processFile(baseName) {
   const original = path.join(INPUT_DIR, `${baseName}.jpg`);
   const adjustment = ADJUSTMENTS[baseName];
   let source = original;
-  if (adjustment) {
+  if (adjustment?.crop) {
+    source = await sharp(original).extract(adjustment.crop).png().toBuffer();
+  } else if (adjustment) {
     // Proporção da original (4:3), mantida no recorte final
     const { width, height } = await sharp(original).metadata();
     source = await straighten(original, adjustment.angle);
@@ -153,11 +159,19 @@ async function processFile(baseName) {
 async function main() {
   await mkdir(OUTPUT_DIR, { recursive: true });
 
-  for (const baseName of PHOTOS) {
+  // Nomes passados na linha de comando; sem nenhum, processa todas
+  const requested = process.argv.slice(2);
+  const unknown = requested.filter((name) => !PHOTOS.includes(name));
+  if (unknown.length > 0) {
+    throw new Error(`Not in PHOTOS: ${unknown.join(", ")}`);
+  }
+  const names = requested.length > 0 ? requested : PHOTOS;
+
+  for (const baseName of names) {
     await processFile(baseName);
   }
 
-  console.log(`Done: ${PHOTOS.length} photos.`);
+  console.log(`Done: ${names.length} photos.`);
 }
 
 main().catch((error) => {

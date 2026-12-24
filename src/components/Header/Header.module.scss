@@ -18,7 +18,7 @@
   height: 100%;
   container-type: inline-size; // o menu de seções mede esta largura
 
-  // Celular estreito: menos espaço para a marca caber em 2 linhas ao lado do seletor
+  // Celular estreito: menos espaço entre a marca e as ações
   @media (width < 26.25em) {
     gap: var(--space-8);
   }
@@ -26,43 +26,14 @@
 
 .brand {
   display: inline-flex;
+  flex: none; // a logo nunca encolhe
   align-items: center;
-  gap: var(--space-12);
-  min-width: 0; // deixa a marca quebrar em 2 linhas numa tela de 320px
-  min-height: var(--space-48);
-  color: var(--color-text);
-  text-decoration: none;
-
-  @media (width < 26.25em) {
-    gap: var(--space-4);
-  }
 }
 
-// Selo redondo: 48px no header de 72px, 64px no de 96px (a partir de 1024)
-.seal {
-  flex: none;
-  width: var(--space-48);
-  height: var(--space-48);
-
-  @include from(lg) {
-    width: var(--space-64);
-    height: var(--space-64);
-  }
-}
-
-// Abaixo de 360px fica só o selo; o nome continua para o leitor de tela.
-// Em em: com a fonte do navegador maior, o nome também some antes de apertar
-.wordmark {
-  @include label;
-
-  @media (width < 22.5em) {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
+// Logo vertical: 72px no header de 88px, 96px no de 112px (a partir de 1024)
+.logo {
+  width: auto;
+  height: var(--logo-h);
 }
 
 // Menu de seções: só a partir de 1024px, e só se couber em uma linha.

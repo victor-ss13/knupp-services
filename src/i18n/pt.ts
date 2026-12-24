@@ -67,9 +67,9 @@ export const pt: Dictionary = {
         caption: "Nicho",
         alt: "Nicho de box revestido com pastilhas",
       },
-      marble: {
-        caption: "Mármore",
-        alt: "Piso em revestimento imitando mármore, com veios cinza",
+      fireplace: {
+        caption: "Lareira",
+        alt: "Lareira elétrica linear em parede revestida do piso ao teto com peças azuis que imitam pedra",
       },
       kitchen: {
         caption: "Cozinha",
@@ -99,6 +99,10 @@ export const pt: Dictionary = {
         text: "O revestimento acima da bancada que dá o toque final à cozinha.",
       },
       { title: "Rodapés", text: "O arremate que deixa o piso com cara de pronto." },
+      {
+        title: "Projetos personalizados e mais",
+        text: "Soluções sob medida para o seu espaço, com a mesma dedicação à qualidade e aos detalhes.",
+      },
     ],
   },
   reviews: {

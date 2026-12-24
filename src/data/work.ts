@@ -36,10 +36,10 @@ export const workPhotos: readonly WorkPhoto[] = [
     sizes: "(min-width: 1024px) 30vw, 50vw",
   },
   {
-    key: "marble",
-    file: "knupp-floor-marble-02",
+    key: "fireplace",
+    file: "knupp-fireplace-01",
     width: 2048,
-    height: 2731,
+    height: 1536,
     sizes: "(min-width: 1024px) 40vw, 50vw",
   },
   {
