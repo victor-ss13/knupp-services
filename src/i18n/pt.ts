@@ -67,9 +67,9 @@ export const pt: Dictionary = {
         caption: "Nicho",
         alt: "Nicho de box revestido com pastilhas",
       },
-      marble: {
-        caption: "Mármore",
-        alt: "Piso em revestimento imitando mármore, com veios cinza",
+      fireplace: {
+        caption: "Lareira",
+        alt: "Lareira elétrica linear em parede revestida do piso ao teto com peças azuis que imitam pedra",
       },
       kitchen: {
         caption: "Cozinha",

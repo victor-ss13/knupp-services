@@ -67,9 +67,9 @@ export const es: Dictionary = {
         caption: "Nicho",
         alt: "Nicho de ducha revestido con mosaico",
       },
-      marble: {
-        caption: "Mármol",
-        alt: "Piso de azulejo tipo mármol con vetas grises",
+      fireplace: {
+        caption: "Chimenea",
+        alt: "Chimenea eléctrica lineal en una pared revestida de piso a techo con azulejo azul tipo piedra",
       },
       kitchen: {
         caption: "Cocina",

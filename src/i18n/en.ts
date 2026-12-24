@@ -70,9 +70,9 @@ export const en = {
         caption: "Niche",
         alt: "Shower niche lined with mosaic tile",
       },
-      marble: {
-        caption: "Marble",
-        alt: "Marble-look tile floor with gray veining",
+      fireplace: {
+        caption: "Fireplace",
+        alt: "Linear electric fireplace set in a floor-to-ceiling wall of blue stone-look tile",
       },
       kitchen: {
         caption: "Kitchen",
