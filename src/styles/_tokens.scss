@@ -65,8 +65,9 @@
   --focus-width: 2px;
   --focus-offset: 3px;
 
-  // Header fixo: 12 + botão 48 + 12
-  --header-h: 72px;
+  // Header fixo: 8 + logo + 8. Para mudar o tamanho da logo, basta --logo-h
+  --logo-h: 72px;
+  --header-h: calc(var(--logo-h) + var(--space-16)); // 88px
 
   // Layout (mobile)
   --container-max: 1360px;
@@ -85,6 +86,6 @@
   @include from(lg) {
     --gutter: var(--space-40);
     --section-pad: var(--space-128);
-    --header-h: 96px; // 24 + botão 48 + 24
+    --logo-h: 96px; // header de 112px
   }
 }

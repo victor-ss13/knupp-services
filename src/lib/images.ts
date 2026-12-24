@@ -8,10 +8,12 @@ export const workSrc = (file: string, width: number) => `/images/work/${file}-${
 export const workSrcSet = (file: string, widths: readonly number[] = WORK_WIDTHS) =>
   widths.map((w) => `${workSrc(file, w)} ${w}w`).join(", ");
 
-// Selo da empresa no header: fundo transparente. 256 px cobre os 64 px em telas de até 4x
-export const brandSeal = {
-  src: "/images/knupp-seal.webp",
-  size: 256,
+// Logo do header: vetor com fundo transparente. width e height são os do viewBox;
+// a altura na tela vem de --logo-h (_tokens.scss)
+export const brandLogo = {
+  src: "/images/knupp-logo.svg",
+  width: 740,
+  height: 784,
 } as const;
 
 // Foto do hero: recortada pelo script, então a maior largura é a real dela (1780)
