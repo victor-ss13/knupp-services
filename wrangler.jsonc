@@ -1,6 +1,11 @@
 {
   "name": "knupp-services",
   "compatibility_date": "2026-12-15",
+  // Só o domínio oficial responde em produção. As prévias das branches continuam em
+  // workers.dev, onde a Cloudflare já envia noindex
+  "routes": [{ "pattern": "knuppservices.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": true,
   "previews": {},
   "assets": {
     "directory": "./out",
