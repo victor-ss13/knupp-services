@@ -23,6 +23,7 @@ The dev server runs at http://localhost:3000. `npm run build` writes the static 
 | Languages and their paths                 | `src/i18n/locales.ts`                |
 | Phone, links, opening hours, preview mode | `src/config/site.ts`                 |
 | Reviews and gallery photos                | `src/data/`                          |
+| Search data (sitemap, robots, JSON-LD)    | `src/app/`, `src/lib/businessJsonLd.ts` |
 | Design rules                              | `DESIGN.md`                          |
 | Credits and sources                       | `CREDITS.md`                         |
 
