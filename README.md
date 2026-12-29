@@ -61,7 +61,7 @@ Unit tests use Vitest and live in `tests/`. `npm run test:watch` reruns them on 
 
 ## Publish
 
-The site is published on Cloudflare from `main`. Work on a branch, check that CI passes, then merge.
+The site is published at https://knuppservices.com, on the owner's Cloudflare account, from `main`. The domain is set in `wrangler.jsonc` and in `src/config/site.ts`. Work on a branch, check that CI passes, then merge.
 
 ## Set up another computer
 

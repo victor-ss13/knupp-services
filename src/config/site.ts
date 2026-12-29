@@ -1,10 +1,10 @@
 // Dados do negócio (não são traduções). Parecido com um environment.ts do
 // Angular, mas versionado: o telefone é público, não é segredo.
 export const site = {
-  url: "https://knupp-services.vsampaio-dev.workers.dev", // endereço de aprovação, base das URLs da prévia do link
+  url: "https://knuppservices.com", // domínio oficial, sem barra no fim: base do canonical, do sitemap e da prévia do link
   name: "Knupp Services", // nome do negócio (não é traduzido)
   // Interruptor de prévia: true = noindex em todas as páginas e aviso no rodapé
-  preview: true as boolean,
+  preview: false as boolean,
   phone: {
     display: "772-985-2631", // como aparece na tela
     href: "tel:+17729852631", // formato E.164: +1 (EUA) + número sem traços
