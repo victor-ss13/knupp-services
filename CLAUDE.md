@@ -5,7 +5,7 @@ Knupp Services one-page site (tile, marble, flooring; South Florida).
 - Main goal: tap-to-call 772-985-2631.
 - Three languages: English at `/`, Brazilian Portuguese at `/pt`, neutral US Spanish ("usted") at `/es`. Static HTML; no redirect by browser language, no cookie, no `localStorage`.
 - The site stays noindex until the owner approves.
-- Pending for when noindex is removed: add `hreflang` alternates for the three languages.
+- Search data comes from `src/config/site.ts` and `src/i18n/locales.ts`: canonical and `hreflang` (`src/i18n/metadata.ts`), `src/app/sitemap.ts`, `src/app/robots.ts` and the business JSON-LD (`src/lib/businessJsonLd.ts`). The JSON-LD only repeats what the page shows, with no rating, reviews or street address.
 
 ## Stack
 Next.js (App Router) + TypeScript + SCSS Modules, static export, no backend.

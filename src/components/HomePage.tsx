@@ -8,6 +8,7 @@ import { RevealOnScroll } from "@/components/RevealOnScroll";
 import { Reviews } from "@/components/Reviews/Reviews";
 import { ServiceArea } from "@/components/ServiceArea/ServiceArea";
 import { Services } from "@/components/Services/Services";
+import { StructuredData } from "@/components/StructuredData";
 import { Work } from "@/components/Work/Work";
 import { locales, type Locale } from "@/i18n/locales";
 
@@ -33,6 +34,7 @@ export function HomePage({ locale }: { locale: Locale }) {
       </main>
       <Footer t={dict.footer} common={common} />
       <RevealOnScroll />
+      <StructuredData />
     </>
   );
 }
